@@ -1,0 +1,72 @@
+[
+  {
+    "gate": "G0",
+    "question": "Does a consequential problem exist independently of a quantum method?",
+    "required_evidence": "Stakeholder or scientific need, target population or system, current workflow, measurable loss, and outcome threshold.",
+    "failure_or_rescope_condition": "The problem disappears under better specification, lacks a measurable consequence, or is already solved within the required envelope.",
+    "preserved_output": "Problem definition and limits of applicability."
+  },
+  {
+    "gate": "G1",
+    "question": "Which mathematical obstruction prevents the present solution?",
+    "required_evidence": "Formal task, representation, access model, lower bound or empirical obstruction, and boundary cases.",
+    "failure_or_rescope_condition": "No obstruction remains after representation, preprocessing, or comparator correction.",
+    "preserved_output": "Refined mathematical boundary."
+  },
+  {
+    "gate": "G2",
+    "question": "Does a distinct quantum mechanism address the obstruction?",
+    "required_evidence": "Object-resource-operation chain, mechanism ablation, formal consequence, and falsifiable prediction.",
+    "failure_or_rescope_condition": "The mechanism is a reparameterization, module composition, or classical analogue without a surviving separation.",
+    "preserved_output": "Equivalence map and rejected mechanism."
+  },
+  {
+    "gate": "G3",
+    "question": "Can the mechanism be prepared, controlled, and measured?",
+    "required_evidence": "Resource estimate, control model, noise envelope, observable, precision, and implementation consistency.",
+    "failure_or_rescope_condition": "Required state, oracle, channel, measurement, or precision has no credible construction within the program horizon.",
+    "preserved_output": "Feasibility bound and dominant resource."
+  },
+  {
+    "gate": "G4",
+    "question": "Does the effect survive strong alternatives?",
+    "required_evidence": "Dated closest-work search, matched classical frontier, negative controls, budget matching, and statistical plan.",
+    "failure_or_rescope_condition": "The effect vanishes under a stronger baseline, equal tuning, equal data, or full resource accounting.",
+    "preserved_output": "Comparator result and dequantized region."
+  },
+  {
+    "gate": "G5",
+    "question": "Can the component be integrated into a complete system?",
+    "required_evidence": "Interfaces, compiler or protocol, control, error management, classical co-processing, energy, latency, and failure recovery.",
+    "failure_or_rescope_condition": "Integration overhead can reverse the component-level benefit or violate reliability and safety requirements.",
+    "preserved_output": "System bottleneck and interface specification."
+  },
+  {
+    "gate": "G6",
+    "question": "Does the result scale within the stated envelope?",
+    "required_evidence": "Multi-axis scaling in size, precision, noise, data, shots, time, and hardware resources with uncertainty.",
+    "failure_or_rescope_condition": "A predicted trend reverses, a dominant cost grows faster than allowed, or tail failures violate the objective.",
+    "preserved_output": "Empirical scaling law and stopping boundary."
+  },
+  {
+    "gate": "G7",
+    "question": "Does the result transfer beyond the development setting?",
+    "required_evidence": "Held-out instances, time windows, devices, laboratories, or application sites with locked analysis.",
+    "failure_or_rescope_condition": "Performance depends on one calibration, dataset, hardware instance, or hidden adaptation.",
+    "preserved_output": "External-validity boundary."
+  },
+  {
+    "gate": "G8",
+    "question": "Can the conclusion be independently reproduced?",
+    "required_evidence": "Executable provenance, source data or counts, configuration, resource logs, conformance profile, and tolerance.",
+    "failure_or_rescope_condition": "An independent rerun cannot reproduce the bounded conclusion and the discrepancy cannot be explained.",
+    "preserved_output": "Reproduction record and discrepancy diagnosis."
+  },
+  {
+    "gate": "G9",
+    "question": "Does the system cross a meaningful utility threshold?",
+    "required_evidence": "Prospective or replay evaluation against the complete alternative under matched accuracy, time, energy, cost, risk, and security.",
+    "failure_or_rescope_condition": "No operational threshold is crossed after integration and uncertainty are included.",
+    "preserved_output": "Final utility boundary and redesign options."
+  }
+]

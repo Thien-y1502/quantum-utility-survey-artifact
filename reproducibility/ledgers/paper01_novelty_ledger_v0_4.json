@@ -1,0 +1,60 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "version": "0.4",
+  "status_date": "2026-10-15",
+  "candidate_contribution": "Exact scalar causal image in the free rank-two step-three group, explicit four-factor realization, and factorwise-linear-CPTP rough Lindblad compiler for canonical time augmentations.",
+  "obstruction": "The degree-three joint logarithm that retains noncommuting rough information is not generally a GKSL generator, while conservative low-order physical splits discard ordered information.",
+  "technical_object": "The right-normal scalar causal Cartan cone parameterized by duration, endpoint, mean, variance and one ordered time moment.",
+  "mechanism": "A gauge transform removes the signed differential and exposes an ordinary time-driven adjoint orbit whose truncated Magnus coordinates are moments of the control position. A sharp covariance bound and a two-mode orthonormal construction give necessity, sufficiency and a fixed physical word.",
+  "algorithmic_consequence": "Two positive-time mixed-GKSL factors plus two unitary boundary factors exactly realize every feasible step-three increment and match arbitrary bounded linear response through degree three.",
+  "documented_search_boundary": "Foundational through 2026-10-15; 33 nearest primary works inspected at method level across Cartan/sub-Finsler control, Lie semigroups, signature inversion/varieties, rough Euler/log-ODE methods, positive splitting, Lindblad reachability and recent CPTP/Kraus/contact integrators.",
+  "highest_risk_prior": {
+    "source": "Ardentov, Le Donne and Sachkov, arXiv:1810.03869",
+    "overlap": "Same Cartan algebra; fixed-time singular attainable set for an l_infinity-bounded control problem with u2=1; semialgebraic description and bounded switching.",
+    "surviving_distinction": "Unbounded signed-control/BV-closure all-path image in explicit right-normal moment coordinates, a fixed two-interior-segment realization, and the linear factorwise-CPTP rough quantum consequence.",
+    "required_disclosure": "Present the exact coordinate bridge and describe the result as related to an unbounded-control causal-signature limit; never imply the Cartan geometry or positive-time reachability is new."
+  },
+  "equivalence_attacks": {
+    "coordinate_reparameterization": "PASS_AFTER_EXPLICIT_BRIDGE_AND_20000_PATH_AUDIT",
+    "application_only": "PASS_BOUNDED: exact real image theorem is independent of quantum substitution",
+    "module_composition": "PASS_BOUNDED: obstruction-to-cone-to-word-to-CPTP-to-falsifiable-response chain is coherent; scalar significance remains a venue risk",
+    "factor_count": "PASS: primary PL4 comparator is factor matched",
+    "extra_information": "PASS_FOR_PRIMARY: PL4 receives more raw within-block access; NPI smooth comparator is separately labeled richer-access",
+    "compute_confounding": "PASS_WITH_NARROW_COST_CLAIM: equal exponent count versus PL4; no universal wall-time claim",
+    "rough_enhancement": "FAILED_THEN_REPAIRED: arbitrary enhanced planar rough paths removed; canonical causal lifts only"
+  },
+  "falsifiable_predictions": [
+    "Every feasible right-normal target is exactly reconstructed through tensor degree three.",
+    "Any target outside either sharp inequality is rejected unless explicit projection is requested.",
+    "The compiler is CPTP factor by factor under the stated GKSL/Hamiltonian assumptions.",
+    "The factor-matched gain disappears for commuting generators and straight paths.",
+    "Exact degree-three matching beats a perturbed four-factor construction under paired rough paths.",
+    "The numerical continuum conclusion must fail if adjacent reference change is not below the frozen tolerance."
+  ],
+  "executed_outcomes": {
+    "algebra": "PASS",
+    "cartan_coordinate_bridge": "PASS",
+    "release_compiler": "PASS",
+    "finite_grid_primary": "PASS",
+    "cluster_bootstrap": "PASS",
+    "physicality": "PASS",
+    "negative_controls": "PASS",
+    "mechanism_ablation": "PASS",
+    "robustness": "PASS",
+    "smooth_recent_comparator": "PASS_WITH_DIFFERENT_INFORMATION_MODEL",
+    "full_clean_confirmatory_replay": "PASS_SCIENTIFIC_FIELDS_IDENTICAL_TIMING_FIELDS_EXCLUDED",
+    "numerical_continuum_rule": "FAIL_CLAIM_NARROWED"
+  },
+  "allowed_novelty_statement": "Within the documented search boundary, no prior work was found that combines the exact right-normal moment characterization of the scalar nondecreasing-time step-three signature image, its explicit four-factor realization, and a factorwise-linear-CPTP rough Lindblad propagation consequence.",
+  "forbidden_novelty_statements": [
+    "first Cartan reachable set",
+    "first exact signature realization",
+    "first high-order CPTP Lindblad solver",
+    "globally minimal word",
+    "full physical signature cone",
+    "universal rough quantum integrator"
+  ],
+  "reviewer_round_1": "CONDITIONAL_PASS_AFTER_PATH_CLASS_AND_NUMERICAL_POLICY_REPAIRS",
+  "reviewer_round_2": "CONDITIONAL_PASS_FOR_DRAFTING_AFTER_CLUSTER_BOOTSTRAP_AND_CLAIM_NARROWING",
+  "release_status": "SCIENTIFIC_CORE_FROZEN_FOR_HUMAN_REVIEW_NOT_SUBMISSION_READY"
+}

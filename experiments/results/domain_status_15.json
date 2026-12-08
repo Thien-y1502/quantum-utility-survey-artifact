@@ -1,0 +1,92 @@
+[
+  {
+    "domain": "Quantum foundations",
+    "established_boundary": "Operational reconstructions and nonclassical-correlation measures clarify what distinguishes quantum information [r137_Clifton2003_Characterizing,r047_Modi2012_classicalquantum].",
+    "remaining_gap": "No single correlation measure predicts computational, sensing, or communication usefulness.",
+    "next_decisive_evidence": "Map a formal resource to allowed operations, conversion laws, and a task-level monotone."
+  },
+  {
+    "domain": "Thermodynamics",
+    "established_boundary": "Resource theories and engine bounds constrain work extraction and efficiency [r066_Horodecki2013_Fundamental,r153_Niedenzu2018_Quantum].",
+    "remaining_gap": "Finite-time, coherent-control, measurement, and implementation costs remain separated from ideal bounds.",
+    "next_decisive_evidence": "Test a complete cycle with inclusive energy and control accounting."
+  },
+  {
+    "domain": "Hardware",
+    "established_boundary": "High-fidelity gates and new modalities continue to improve [r073_Evered2023_Highfidelity,r185_Hrmo2023_Native].",
+    "remaining_gap": "Uniformity, parallel calibration, wiring, loss, and long-horizon stability limit scale.",
+    "next_decisive_evidence": "Demonstrate repeated workload operation with drift and maintenance included."
+  },
+  {
+    "domain": "QEC/FTQC",
+    "established_boundary": "Below-threshold memories, logical processors, leakage control, and learned decoding have been demonstrated [r008_Source2025_Quantum,r021_Bluvstein2024_Logical,r176_Miao2023_Overcoming,r052_Bausch2024_Learning].",
+    "remaining_gap": "Useful logical computation still needs factories, routing, real-time decoding, rare-event control, and complete error budgets.",
+    "next_decisive_evidence": "Execute a nontrivial logical workload that beats all physical and mitigated alternatives under equal resources."
+  },
+  {
+    "domain": "Quantum algorithms",
+    "established_boundary": "Established primitives and chemistry/simulation constructions are mathematically mature [r051_Martyn2021_Grand,r031_Su2021_FaultTolerant].",
+    "remaining_gap": "Input, precision, fault tolerance, output, and comparator assumptions often dominate deployment cost.",
+    "next_decisive_evidence": "Publish end-to-end resource surfaces rather than a single qubit or gate count."
+  },
+  {
+    "domain": "Variational computing",
+    "established_boundary": "Hardware experiments and broad method families establish feasibility [r004_Cerezo2021_Variational,r128_Harrigan2021_Quantum].",
+    "remaining_gap": "Trainability, measurement, optimizer access, drift, and classical competition remain task-dependent.",
+    "next_decisive_evidence": "Use matched wall-clock, shot, tuning, and accuracy budgets with negative controls."
+  },
+  {
+    "domain": "QML/QDL",
+    "established_boundary": "Expressivity, generalization, trainability, generative modeling, and transfer have been developed [r024_Benedetti2019_Parameterized,r096_Caro2022_Generalization,r097_Wang2021_Noiseinduced].",
+    "remaining_gap": "A broad, reproducible quantum learning advantage has not been established across realistic datasets and costs.",
+    "next_decisive_evidence": "Target quantum-native data or a proved access separation and validate against modern classical models."
+  },
+  {
+    "domain": "AI for Quantum",
+    "established_boundary": "Learning supports control, decoding, calibration, design, and tomography [r007_Alexeev2025_Artificial,r252_Torlai2023_Quantum].",
+    "remaining_gap": "Distribution shift, safety, interpretability, and intervention overhead remain undercharacterized.",
+    "next_decisive_evidence": "Require worst-case safeguards and sustained closed-loop hardware evaluation."
+  },
+  {
+    "domain": "Networks",
+    "established_boundary": "Multinode entanglement and distributed gates have been demonstrated [r060_Pompili2021_Realization,r092_Main2025_Distributed].",
+    "remaining_gap": "Rates, memories, routing, synchronization, availability, and application semantics remain coupled.",
+    "next_decisive_evidence": "Evaluate sustained end-to-end services rather than isolated links."
+  },
+  {
+    "domain": "QKD/security",
+    "established_boundary": "Composable theory and practical protocol families are mature [r003_Pirandola2020_Advances,r039_Xu2020_Secure].",
+    "remaining_gap": "Device behavior, side channels, authentication, denial of service, and migration remain operational gaps.",
+    "next_decisive_evidence": "Bind security proofs to measured implementation behavior and red-team evidence."
+  },
+  {
+    "domain": "Sensing/metrology",
+    "established_boundary": "Fisher-information frameworks and networked interferometry expose possible precision gains [r154_Khabiboulline2019_Optical,r200_Barbieri2022_Optical].",
+    "remaining_gap": "Loss, calibration, estimator bias, dynamic range, and field constraints can remove ideal gains.",
+    "next_decisive_evidence": "Compare complete sensors under equal physical resources in blind field tests."
+  },
+  {
+    "domain": "Quantum simulation",
+    "established_boundary": "Digital, analogue, and hybrid routes support scientifically relevant models [r138_Altman2021_Quantum,r214_Maskara2025_Programmable].",
+    "remaining_gap": "Verification and the moving classical frontier limit broad advantage statements.",
+    "next_decisive_evidence": "Predict held-out observables and update comparisons against optimized classical methods."
+  },
+  {
+    "domain": "Software",
+    "established_boundary": "Lifecycle, control, validation, and runtime concerns have been organized [r014_Murillo2025_Quantum,r118_Ball2021_Software].",
+    "remaining_gap": "Reproducibility, portability, dynamic calibration, and hybrid observability remain weak.",
+    "next_decisive_evidence": "Use executable provenance and cross-platform conformance tests."
+  },
+  {
+    "domain": "Applications",
+    "established_boundary": "Finance, chemistry, health, optimization, and industrial use cases have been surveyed [r006_Herman2023_Quantum,r026_Sajjan2022_Quantum,r083_Gupta2025_systematic].",
+    "remaining_gap": "Most evidence remains proxy-, simulation-, or small-instance-centered.",
+    "next_decisive_evidence": "Predefine operational utility and perform prospective comparison with production classical workflows."
+  },
+  {
+    "domain": "Standards and governance",
+    "established_boundary": "Standardization needs and quality-oriented benchmarks are emerging [r226_vanDeventer2022_Towards,r298_Aguirre2026_QuSquare].",
+    "remaining_gap": "Rapid hardware change and heterogeneous metrics can make standards either vague or prematurely rigid.",
+    "next_decisive_evidence": "Use versioned profiles, reference traces, uncertainty, and independently implemented conformance tests."
+  }
+]

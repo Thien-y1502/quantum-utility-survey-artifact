@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "Finite numerical checks of explicitly stated analytic examples only",
+  "python": "3.14.3",
+  "numpy": "2.5.1",
+  "checks": 28384,
+  "tolerance": 1e-11,
+  "max_absolute_residual": 1.3766765505351941e-14,
+  "eta_grid_size": 101,
+  "angles_tested": 68,
+  "n_grid": [
+    0,
+    100
+  ],
+  "example": {
+    "theta": 0.15707963267948966,
+    "n": 20,
+    "single_use": 0.0061558297024311365,
+    "coherent_20": 1.0,
+    "stochastic_20": 0.10972696510942959
+  },
+  "negative_controls": [
+    "A separable product state can have XX expectation 1",
+    "Equal one-use X statistics do not identify a channel"
+  ],
+  "matlab_execution": "NOT_EXECUTED",
+  "not_established": [
+    "hardware performance",
+    "new theorem",
+    "survey novelty",
+    "complete manuscript correctness",
+    "submission readiness"
+  ],
+  "script_sha256": "db8b7bee6fa31db612cdae1cee8655874dd3a39f253e73a7a3a94ff23d24d2f9"
+}

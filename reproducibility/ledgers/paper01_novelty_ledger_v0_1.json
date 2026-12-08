@@ -1,0 +1,76 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "novelty_state": "ADVERSARIAL_SEARCHED",
+  "candidate_contribution": "Rejected current candidate: a finite-dimensional universal CP rough-cocycle classification coupled to a level-two operational witness, diamond-norm continuity, an exactly physical drift-split log-signature step, and an area/covariance generator dictionary.",
+  "technical_obstruction": "For noncommuting multichannel rough dynamics, omitting level-two and time-rough information loses solution fidelity, while exponentiating the joint log generator can leave the CP cone; splitting into CP/group factors restores physicality but imposes a convergence-order ceiling unless a stronger construction is found.",
+  "new_technical_object": "No new object survives for release in the current stack. The reusable internal object is a CP/CPTP rough propagator with a documented physicality-order obstruction.",
+  "mechanism": "Signed universal directions lie in the reversible edge of the CP-generator cone; antisymmetric area acts through Lie brackets, symmetric covariance yields a Kossakowski/GKSL correction, and time-rough commutators need not remain CP-generating.",
+  "algorithmic_consequence": "The rough-only drift-split factorization is exactly CP/CPTP in exact arithmetic but has an identified order ceiling; joint-log correction can improve local fidelity but is not automatically CP.",
+  "gap_types": ["mathematical_equivalence_collision", "significance_gap", "physicality_order_obstruction", "competitive_evidence_gap", "instrument_normalization_gap"],
+  "closest_work_ids": ["P03", "P06", "P08", "P11", "P12", "P13", "P14", "P15", "P21", "P25", "P35", "P36", "P37", "P39", "P40", "P41", "P42", "P43", "P44", "P45", "P46"],
+  "collision_searches": [
+    {
+      "type": "exact",
+      "query": "rough differential equations reduced rough paths Lie bracket characterization; universal CP rough cocycle; CPTP rough log-ODE",
+      "outcome": "A direct generic collision was found for antisymmetric-area necessity in P42. No exact paper with the full quantum wording was found, but wording-level absence does not preserve novelty because the components are mathematically equivalent to prior results."
+    },
+    {
+      "type": "mathematical_equivalence",
+      "query": "RDE invariance on convex cones; CP-semigroup generator edge; CP-invertible maps; GKSL Lie wedge; log-ODE and CPTP integrators",
+      "outcome": "T1 is a specialization/corollary of P41+P35+P39; T2 is near-exact prior art in P46; T4 is a standard Ito-Lyons application; T5 physicality follows by composition and has strong numerical competitors P44-P45."
+    },
+    {
+      "type": "terminology",
+      "query": "quantum path signatures; completely positive quantum trajectories; quantum stochastic positive evolutions; rough stochastic filtering",
+      "outcome": "Terminology variants do not create a distinct technical object."
+    },
+    {
+      "type": "historical",
+      "query": "Belavkin CP flows; Clark pathwise quantum filters; quantum Wong-Zakai; random Hamiltonian Lindblad correction",
+      "outcome": "Foundational pathwise, stochastic-flow, and correction mechanisms are established."
+    },
+    {
+      "type": "representation",
+      "query": "CP inverse maps; complete order automorphisms; stochastic Hamiltonian versus SSE and stochastic Liouville representations",
+      "outcome": "Congruence/Hamiltonian edge classification is prior structure; pathwise CP remains distinct from law-level instrument normalization."
+    },
+    {
+      "type": "update_rule",
+      "query": "higher-order CPTP Kraus maps; W-map; low-rank Lindblad integrators; rough log-ODE",
+      "outcome": "High-order CPTP methods already exist. The current rough split preserves structure but has no established competitive accuracy-cost advantage."
+    },
+    {
+      "type": "cross_domain",
+      "query": "positive exponential decompositions; time-rough cross iterated integrals; constrained rough paths",
+      "outcome": "A plausible physicality-order obstruction survives as internal evidence, but no audited new theorem or construction has yet been released."
+    }
+  ],
+  "reviewer2_attack": [
+    "The main classification is a direct finite-dimensional specialization of established invariance, CP-generator, and CP-inverse results.",
+    "The Hamiltonian CPTP edge is already present in quantum Lie-wedge theory.",
+    "The generic need for antisymmetric area is directly characterized by P42; the qubit diamond witness is incremental alone.",
+    "Diamond continuity is a standard finite-dimensional Ito-Lyons application unless a sharp certification theorem is added.",
+    "The exact-CP split has no full convergence theorem, matched-budget benchmark, or superiority evidence.",
+    "Joint time-rough log terms can break CP, while omitting them creates an order ceiling.",
+    "Pathwise CP does not define a normalized physical instrument for arbitrary colored/non-semimartingale records.",
+    "A bundle of correct known ingredients is not a conceptual advance suitable for the stated venue aspiration."
+  ],
+  "surviving_differentiator": "NONE FOR CURRENT RELEASE. The physicality-order obstruction is retained only as an internal seed for a new candidate reconstruction cycle; it is not yet a novelty claim or recommendation.",
+  "feasibility_checks": [
+    {"check": "universal_cp_classification_proof", "status": "COHERENT_PENDING_FORMAL_DETAILS", "evidence": "research/22_internal_paper01_proof_equivalence_audit_v0_1.md"},
+    {"check": "generic_area_novelty", "status": "COLLIDED", "evidence": "P42 proves the generic Lie-bracket characterization."},
+    {"check": "signed_dissipator_no_go", "status": "CLOSED_FORM_COUNTEREXAMPLE", "evidence": "work/paper01_proof_sandbox.py returned minimum Choi eigenvalue -0.2214027582 for the backward amplitude-damping instance."},
+    {"check": "finite_step_cp_split", "status": "BOUNDED_PASS", "evidence": "Exact factor proof plus numerical Choi/TP consistency checks."},
+    {"check": "joint_log_cp", "status": "COUNTEREXAMPLE_FOUND", "evidence": "work/paper01_convergence_cost_sandbox.py returned minimum Choi eigenvalue -0.0308334691 for the time-rough cross-area witness."},
+    {"check": "competitive_accuracy_cost", "status": "NOT_SUPPORTED", "evidence": "No matched-budget comparison; P44-P45 are direct high-order CPTP competitors."}
+  ],
+  "documented_search_boundary": "46 primary or primary-linked records refreshed through 2026-10-15; 14 high-risk seeds were snowballed backward and forward where index graphs existed. See data/ledgers/paper01_literature_ledger_v0_1.json and data/ledgers/paper01_snowball_log_v0_1.json.",
+  "unresolved_collision_risks": [
+    "The preserved physicality-order obstruction may itself have an exact no-go or geometric-integration equivalent outside the current index boundary.",
+    "Any redesigned construction must be checked against recent structure-preserving Lindblad and constrained-geometric integration work.",
+    "Citation lag for 2025-2026 papers prevents an exhaustive forward-citation claim."
+  ],
+  "audit_artifacts": ["research/22_internal_paper01_proof_equivalence_audit_v0_1.md", "research/23_internal_paper01_convergence_cost_audit_v0_1.md", "research/24_internal_paper01_final_redteam_v0_1.md", "data/ledgers/paper01_snowball_log_v0_1.json"],
+  "release_status": "BLOCKED_REDIRECT_TO_REDESIGN",
+  "decision": "REDESIGN"
+}

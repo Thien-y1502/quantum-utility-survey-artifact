@@ -1,0 +1,133 @@
+source_id,cite_key,title,evidence_role,principal_evidence_domains
+1,r001_Barral2025_Review,Review of Distributed Quantum Computing: From single QPU to High Performance Quantum Computing,context,"algorithms and complexity, classical frontier, evidence and benchmarking, hardware and control, quantum networks, software and compilers, standards and certification"
+2,r002_Gill2022_Quantum,"Quantum computing: A taxonomy, systematic review and future directions",context,"algorithms and complexity, classical frontier, evidence and benchmarking, hardware and control, quantum networks, quantum simulation, software and compilers, standards and certification, applications and translation"
+3,r003_Pirandola2020_Advances,Advances in quantum cryptography,context,cross-domain evidence
+4,r004_Cerezo2021_Variational,Variational quantum algorithms,core-candidate,"algorithms and complexity, software and compilers"
+5,r005_Cerezo2022_Challenges,Challenges and opportunities in quantum machine learning,context,"AI for Quantum, QML and QDL, quantum simulation, applications and translation"
+6,r006_Herman2023_Quantum,Quantum computing for finance,context,"AI for Quantum, algorithms and complexity, classical frontier, evidence and benchmarking, QML and QDL, quantum simulation, software and compilers, standards and certification, applications and translation"
+7,r007_Alexeev2025_Artificial,Artificial intelligence for quantum computing,context,"AI for Quantum, classical frontier, evidence and benchmarking, QEC and FTQC, QML and QDL, quantum simulation, standards and certification, applications and translation"
+8,r008_Source2025_Quantum,Quantum error correction below the surface code threshold,anchor-core,"AI for Quantum, QEC and FTQC, QML and QDL"
+9,r009_Dunjko2018_Machine,Machine learning and artificial intelligence in the quantum domain: a review,context,"AI for Quantum, QML and QDL"
+10,r010_FernandezCarames2020_Towards,Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Computing Attacks,context,"classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+12,r012_Cacciapuoti2020_Entanglement,When Entanglement Meets Classical Communications: Quantum Teleportation for the Quantum Internet,context,"classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+13,r013_Blekos2024_review,A review on Quantum Approximate Optimization Algorithm and Variants,context,"algorithms and complexity, software and compilers"
+14,r014_Murillo2025_Quantum,Quantum Software Engineering: Roadmap and Challenges Ahead,context,"algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+15,r015_FernandezCarames2020_PreQuantum,From Pre-Quantum to Post-Quantum IoT Security: A Survey on Quantum-Resistant Cryptosystems for the Internet of Things,context,"classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+18,r018_Sidhu2021_Advances,Advances in space quantum communications,context,"classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+19,r019_Hempel2018_Quantum,Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator,core-candidate,"algorithms and complexity, hardware and control, quantum simulation, software and compilers, applications and translation"
+21,r021_Bluvstein2024_Logical,Logical quantum processor based on reconfigurable atom arrays,anchor-core,"hardware and control, QEC and FTQC"
+24,r024_Benedetti2019_Parameterized,Parameterized quantum circuits as machine learning models,core-candidate,"AI for Quantum, QML and QDL"
+26,r026_Sajjan2022_Quantum,Quantum machine learning for chemistry and physics,context,"AI for Quantum, QML and QDL"
+29,r029_Krantz2019_quantum,A quantum engineer's guide to superconducting qubits,context,hardware and control
+30,r030_Long2025_Hybrid,Hybrid quantum-classical-quantum convolutional neural networks,core-candidate,"algorithms and complexity, QEC and FTQC, QML and QDL, software and compilers"
+31,r031_Su2021_FaultTolerant,Fault-Tolerant Quantum Simulations of Chemistry in First Quantization,core-candidate,"algorithms and complexity, QEC and FTQC, software and compilers"
+32,r032_Luo2023_Recent,Quantum photonic chips for quantum communication and internet,context,"hardware and control, quantum networks"
+33,r033_Broadbent2016_Quantum,Quantum cryptography beyond quantum key distribution,context,cross-domain evidence
+35,r035_Krelina2021_Quantum,Quantum technology for military applications,context,"classical frontier, evidence and benchmarking, standards and certification"
+36,r036_Ciliberto2018_Quantum,Quantum machine learning: a classical perspective,context,"AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+37,r037_Bravyi2024_Highthreshold,High-threshold and low-overhead fault-tolerant quantum memory,core-candidate,QEC and FTQC
+38,r038_Bourassa2021_Blueprint,Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer,core-candidate,QEC and FTQC
+39,r039_Xu2020_Secure,Secure quantum key distribution with realistic devices,context,cross-domain evidence
+40,r040_Chamberland2022_Building,Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes,core-candidate,QEC and FTQC
+41,r041_Lodahl2017_Chiral,Chiral quantum optics,context,quantum networks
+42,r042_Katabarwa2024_Early,Early Fault-Tolerant Quantum Computing,core-candidate,QEC and FTQC
+43,r043_Slussarenko2019_Photonic,Photonic quantum information processing: A concise review,context,hardware and control
+45,r045_Azuma2023_Quantum,Quantum repeaters: From quantum networks to the quantum internet,context,quantum networks
+46,r046_Schuld2022_Quantum,Reframing utility goals for quantum machine learning,context,"AI for Quantum, QML and QDL, quantum simulation, applications and translation"
+47,r047_Modi2012_classicalquantum,The classical-quantum boundary for correlations: Discord and related measures,context,cross-domain evidence
+49,r049_Yarkoni2022_Quantum,Quantum annealing for industry applications: introduction and review,context,"quantum simulation, applications and translation"
+50,r050_Krenn2023_Artificial,Artificial intelligence and machine learning for quantum technologies,context,"AI for Quantum, QML and QDL"
+51,r051_Martyn2021_Grand,Grand Unification of Quantum Algorithms,core-candidate,"algorithms and complexity, software and compilers"
+52,r052_Bausch2024_Learning,Learning high-accuracy error decoding for quantum processors,core-candidate,"AI for Quantum, QML and QDL"
+54,r054_Huggins2019_Towards,Towards quantum machine learning with tensor networks,core-candidate,cross-domain evidence
+55,r055_Nautrup2019_Optimizing,Optimizing Quantum Error Correction Codes with Reinforcement Learning,core-candidate,"AI for Quantum, QEC and FTQC, QML and QDL"
+56,r056_Babbush2018_LowDepth,Low-Depth Quantum Simulation of Materials,core-candidate,"algorithms and complexity, software and compilers"
+58,r058_Gambetta2017_Building,Building logical qubits in a superconducting quantum computing system,context,"hardware and control, QEC and FTQC"
+59,r059_King2025_Beyondclassical,Beyond-classical computation in quantum simulation,core-candidate,"algorithms and complexity, software and compilers"
+60,r060_Pompili2021_Realization,Realization of a multinode quantum network of remote solid-state qubits,core-candidate,quantum networks
+62,r062_Yang2024_Survey,A Survey and Comparison of Post-Quantum and Quantum Blockchains,context,"classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+66,r066_Horodecki2013_Fundamental,Fundamental limitations for quantum and nanoscale thermodynamics,context,cross-domain evidence
+71,r071_Almheiri2015_locality,Bulk locality and quantum error correction in AdS/CFT,core-candidate,QEC and FTQC
+72,r072_Bermudez2017_Assessing,Assessing trapped-ion processors toward fault-tolerant quantum computation,core-candidate,QEC and FTQC
+73,r073_Evered2023_Highfidelity,High-fidelity parallel entangling gates on a neutral-atom quantum computer,core-candidate,hardware and control
+74,r074_Marengo2025_Quantum,Quantum algorithms and complexity in healthcare applications: a systematic review with machine learning-optimized analysis,context,"AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+75,r075_Diamanti2016_Practical,Practical challenges in quantum key distribution,context,cross-domain evidence
+76,r076_Wang2024_comprehensive,A comprehensive review of quantum machine learning: from NISQ to fault tolerance,context,"AI for Quantum, QML and QDL"
+80,r080_Larsen2021_FaultTolerant,Fault-Tolerant Continuous-Variable Measurement-based Quantum Computation Architecture,core-candidate,QEC and FTQC
+81,r081_Jerbi2023_Quantum,Quantum machine learning beyond kernel methods,anchor-core,"AI for Quantum, QML and QDL"
+82,r082_Corli2025_Quantum,Quantum machine learning algorithms for anomaly detection: A review,context,"AI for Quantum, QML and QDL"
+83,r083_Gupta2025_systematic,A systematic review of quantum machine learning for digital health,context,"AI for Quantum, classical frontier, evidence and benchmarking, QML and QDL, standards and certification"
+84,r084_Chae2024_elementary,An elementary review on basic principles and developments of qubits for quantum computing,context,"hardware and control, quantum simulation, applications and translation"
+86,r086_AghaeeRad2025_Scaling,Scaling and networking a modular photonic quantum computer,core-candidate,"hardware and control, QEC and FTQC"
+87,r087_Dahlberg2022_NetQASMa,NetQASM—a low-level instruction set architecture for hybrid quantum-classical programs in a quantum internet,core-candidate,"algorithms and complexity, classical frontier, evidence and benchmarking, quantum simulation, software and compilers, standards and certification, applications and translation"
+88,r088_AbuGhanem2025_quantum,"IBM quantum computers: evolution, performance, and future directions",context,"quantum networks, quantum simulation, applications and translation"
+92,r092_Main2025_Distributed,Distributed quantum computing across an optical network link,core-candidate,quantum networks
+94,r094_Zhang2025_Quantum,Quantum Algorithms for Quantum Molecular Systems: A Survey,context,"algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+95,r095_West2023_Towards,Towards quantum enhanced adversarial robustness in machine learning,core-candidate,"AI for Quantum, QML and QDL"
+96,r096_Caro2022_Generalization,Generalization in quantum machine learning from few training data,anchor-core,"AI for Quantum, QML and QDL"
+97,r097_Wang2021_Noiseinduced,Noise-induced barren plateaus in variational quantum algorithms,anchor-core,"algorithms and complexity, software and compilers"
+102,r102_McArdle2019_Variational,Variational ansatz-based quantum simulation of imaginary time evolution,core-candidate,"algorithms and complexity, software and compilers"
+104,r104_Abobeih2022_Faulttolerant,Fault-tolerant operation of a logical qubit in a diamond quantum processor,core-candidate,QEC and FTQC
+105,r105_ShenoyHejamadi2018_Quantum,Quantum Cryptography: Key Distribution and Beyond,context,cross-domain evidence
+108,r108_Hauschild2018_Efficient,Efficient numerical simulations with Tensor Networks: Tensor Network Python (TeNPy),context,cross-domain evidence
+116,r116_Krutyanskiy2023_Entanglement,Entanglement of Trapped-Ion Qubits Separated by 230 Meters,core-candidate,hardware and control
+117,r117_Wintersperger2023_Neutral,Neutral atom quantum computing hardware: performance and end-user perspective,context,hardware and control
+118,r118_Ball2021_Software,Software tools for quantum control: improving quantum computer performance through noise and error suppression,core-candidate,"algorithms and complexity, software and compilers"
+120,r120_Wu2022_Erasure,Erasure conversion for fault-tolerant quantum computing in alkaline earth Rydberg atom arrays,core-candidate,QEC and FTQC
+128,r128_Harrigan2021_Quantum,Quantum approximate optimization of non-planar graph problems on a planar superconducting processor,core-candidate,"quantum simulation, applications and translation"
+129,r129_Takeda2022_Quantum,Quantum error correction with silicon spin qubits,core-candidate,QEC and FTQC
+132,r132_Belenchia2022_Quantum,Quantum physics in space,context,"classical frontier, evidence and benchmarking, standards and certification"
+137,r137_Clifton2003_Characterizing,Characterizing Quantum Theory in Terms of Information-Theoretic Constraints,context,cross-domain evidence
+138,r138_Altman2021_Quantum,Quantum Simulators: Architectures and Opportunities,context,cross-domain evidence
+143,r143_Bova2021_Commercial,Commercial applications of quantum computing,context,"quantum simulation, applications and translation"
+147,r147_Brown2016_Codesigning,Co-designing a scalable quantum computer with trapped atomic ions,context,hardware and control
+149,r149_Cao2022_Evolution,The Evolution of Quantum Key Distribution Networks: On the Road to the Qinternet,context,QEC and FTQC
+151,r151_Benedetti2019_generative,A generative modeling approach for benchmarking and training shallow quantum circuits,core-candidate,"quantum simulation, applications and translation"
+153,r153_Niedenzu2018_Quantum,Quantum engine efficiency bound beyond the second law of thermodynamics,context,cross-domain evidence
+154,r154_Khabiboulline2019_Optical,Optical Interferometry with Quantum Networks,core-candidate,quantum networks
+158,r158_Romero2021_Variational,Variational Quantum Generators: Generative Adversarial Quantum Machine Learning for Continuous Distributions,core-candidate,"AI for Quantum, QML and QDL"
+159,r159_Vandersypen2017_Interfacing,"Interfacing spin qubits in quantum dots and donors—hot, dense, and coherent",context,hardware and control
+160,r160_Bukkarayasamudram2025_Quantum,"Quantum computing revolution in healthcare: a systematic review of applications, issues and future directions",context,"classical frontier, evidence and benchmarking, quantum simulation, standards and certification, applications and translation"
+163,r163_McCaskey2018_Validating,Validating quantum-classical programming models with tensor network simulations,core-candidate,"algorithms and complexity, software and compilers"
+169,r169_Bozzio2022_Enhancing,Enhancing quantum cryptography with quantum dot single-photon sources,context,cross-domain evidence
+170,r170_Coopmans2021_NetSquid,"NetSquid, a NETwork Simulator for QUantum Information using Discrete events",core-candidate,quantum networks
+172,r172_Rudolph2023_Synergistic,Synergistic pretraining of parametrized quantum circuits via tensor networks,core-candidate,classical frontier
+176,r176_Miao2023_Overcoming,Overcoming leakage in quantum error correction,core-candidate,QEC and FTQC
+177,r177_Radanliev2024_Artificial,Artificial intelligence and quantum cryptography,context,cross-domain evidence
+183,r183_Devadas2025_Quantum,Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements,context,"AI for Quantum, QML and QDL"
+185,r185_Hrmo2023_Native,Native qudit entanglement in a trapped ion quantum processor,core-candidate,hardware and control
+190,r190_Du2022_Quantum,Quantum circuit architecture search for variational quantum algorithms,anchor-core,"algorithms and complexity, software and compilers"
+191,r191_Huang2021_Efficient,Efficient parallelization of tensor network contraction for simulating quantum computation,core-candidate,classical frontier
+200,r200_Barbieri2022_Optical,Optical Quantum Metrology,context,cross-domain evidence
+201,r201_Erdman2022_Identifying,Identifying optimal cycles in quantum thermal machines with reinforcement-learning,core-candidate,"AI for Quantum, QML and QDL"
+203,r203_Clinton2021_Hamiltonian,Hamiltonian simulation algorithms for near-term quantum hardware,core-candidate,"algorithms and complexity, software and compilers"
+211,r211_DeChiara2018_Genuine,Genuine quantum correlations in quantum many-body systems: a review,context,cross-domain evidence
+213,r213_Silvi2019_Tensor,The Tensor Networks Anthology: Simulation techniques for many-body quantum lattice systems,context,cross-domain evidence
+214,r214_Maskara2025_Programmable,Programmable simulations of molecules and materials with reconfigurable quantum processors,core-candidate,"algorithms and complexity, quantum simulation, software and compilers"
+219,r219_Dwivedi2024_Quantum,Quantum software engineering and quantum software development lifecycle: a survey,context,"algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+221,r221_Sivak2026_Reinforcement,Reinforcement learning control of quantum error correction,core-candidate,"AI for Quantum, QEC and FTQC, QML and QDL"
+222,r222_Ramakrishnan2023_Quantum,The Quantum Internet: A Hardware Review,context,"hardware and control, quantum networks"
+226,r226_vanDeventer2022_Towards,Towards European standards for quantum technologies,context,"classical frontier, evidence and benchmarking, standards and certification, applications and translation"
+236,r236_Xu2023_Autonomous,Autonomous quantum error correction and fault-tolerant quantum computation with squeezed cat qubits,core-candidate,QEC and FTQC
+241,r241_Schrder2019_Tensor,Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation,core-candidate,cross-domain evidence
+252,r252_Torlai2023_Quantum,Quantum process tomography with unsupervised learning and tensor networks,core-candidate,cross-domain evidence
+253,r253_Spreeuw2001_Classical,Classical wave-optics analogy of quantum-information processing,core-candidate,cross-domain evidence
+255,r255_Gardas2016_Nonhermitian,Non-hermitian quantum thermodynamics,context,cross-domain evidence
+257,r257_Watkins2023_Quantum,Quantum machine learning with differential privacy,core-candidate,"AI for Quantum, QML and QDL"
+258,r258_Fauseweh2024_Quantum,Quantum many-body simulations on digital quantum computers: State-of-the-art and future challenges,context,hardware and control
+264,r264_Grzesiak2020_Efficient,Efficient arbitrary simultaneously entangling gates on a trapped-ion quantum computer,core-candidate,hardware and control
+268,r268_Cortes2022_Quantum,Quantum Krylov subspace algorithms for ground- and excited-state energy estimation,core-candidate,"algorithms and complexity, software and compilers"
+269,r269_Gokhale2026_review,"A review of quantum machine learning algorithms, applications, and emerging advantages",context,"AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+270,r270_Clinton2024_Towards,Towards near-term quantum simulation of materials,core-candidate,"algorithms and complexity, software and compilers"
+277,r277_Gyongyosi2017_EntanglementGradient,Entanglement-Gradient Routing for Quantum Networks,core-candidate,quantum networks
+278,r278_Rietsche2022_Quantum,Quantum computing,context,quantum networks
+281,r281_Gircha2023_Hybrid,Hybrid quantum-classical machine learning for generative chemistry and drug design,core-candidate,"AI for Quantum, QML and QDL"
+290,r290_Zoufal2021_Variational,Variational quantum Boltzmann machines,core-candidate,"AI for Quantum, QML and QDL"
+291,r291_HibatAllah2024_framework,Practical comparison framework for quantum versus classical generative models,core-candidate,"classical frontier, evidence and benchmarking, quantum simulation, standards and certification, applications and translation"
+292,r292_MartnPrez2026_Hybrid,Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits,core-candidate,"quantum simulation, applications and translation"
+293,r293_Mamun2026_Postquantum,Post-quantum cryptography for intelligent transportation systems: An implementation-focused review,context,cross-domain evidence
+294,r294_Lisan2026_Quantum,Quantum machine learning in predictive maintenance: A comprehensive state-of-the-art review,context,"AI for Quantum, QML and QDL"
+295,r295_Sakamoto2026_quantum,On the quantum computational complexity of classical linear dynamics with geometrically local interactions: Dequantization and universality,core-candidate,"AI for Quantum, classical frontier, evidence and benchmarking, QML and QDL, standards and certification"
+296,r296_Source2023_Seeking,Evaluating practical expectations for quantum machine learning,context,"AI for Quantum, QML and QDL"
+297,r297_Magann2026_Fastfeedback,Fast-feedback protocols for calibration and drift control in quantum computers,core-candidate,"AI for Quantum, hardware and control"
+298,r298_Aguirre2026_QuSquare,QuSquare: scalable quality-oriented benchmark suite for pre-fault-tolerant quantum devices,context,"hardware and control, standards and certification"

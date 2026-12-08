@@ -1,0 +1,10 @@
+stage_id,stage_name,layer_group,description
+S1,Problem & Endpoint,Core Chain,"Scientific problem, target observable, or operational service goal"
+S2,Mathematical Object,Core Chain,"Hilbert/operator space, bounds, and explicit assumptions"
+S3,Quantum Mechanism,Core Chain,"Accessible resource, channel, encoding, or protocol"
+S4,Engineered Stack,Core Chain,"Hardware, control, QEC/FTQC, compiler, and runtime"
+S5,Comparative Audit,Core Chain,"Access-matched baseline, total cost C_total, and uncertainty"
+S6,Bounded Utility,Core Chain,"Verified regime, failure mode, and falsifiable boundary"
+A1,Classical & Dequantized Frontier,Audit Input,"Tensor networks, low-rank surrogates, and access-matched classical solvers"
+A2,Cross-Layer Evidence Controls,Audit Input,"Access boundary, noise/leakage tails, scaling, and standards provenance"
+F1,Falsification Feedback,Return Loop,Negative outcomes refine problem scope and mathematical boundary

@@ -1,0 +1,146 @@
+[
+  {
+    "bridge_id": "1",
+    "mathematical_object_and_source": "Optimization/convex analysis (optimization) [r004_Cerezo2021_Variational]",
+    "operational_quantum_bridge": "VQA cost $C(\\theta)$ is estimated by measuring a parameterized ansatz and minimized classically (variational cost formulation).",
+    "application_task_and_locator": "cost optimization / search landscape; PDF p.2.; Locator: PDF p.2: Equations (2)-(3), VQA cost expressed from observables and parameterized unitary."
+  },
+  {
+    "bridge_id": "2",
+    "mathematical_object_and_source": "Hamiltonian methods (dynamics) [r004_Cerezo2021_Variational]",
+    "operational_quantum_bridge": "Parameterized terms $\\exp(-i\\theta_m H_m)$ with Hermitian generators $H_m$ (generator layer formulation).",
+    "application_task_and_locator": "Hamiltonian operators / energy evolution; PDF p.3.; Locator: PDF p.3: parameterized layers $\\exp(-i\\theta_m H_m)$ with Hermitian generators."
+  },
+  {
+    "bridge_id": "3",
+    "mathematical_object_and_source": "Unitary methods (dynamics) [r004_Cerezo2021_Variational]",
+    "operational_quantum_bridge": "Ansatz composition $U(\\theta)=U_L\\cdots U_1$ with parameterized local unitaries.",
+    "application_task_and_locator": "unitary parameterized transformations; PDF p.3.; Locator: PDF pp.2-3: $U(\\theta)$ cost model and product ansatz $U_L\\cdots U_1$."
+  },
+  {
+    "bridge_id": "4",
+    "mathematical_object_and_source": "Probability/statistics (inference) [r008_Source2025_Quantum]",
+    "operational_quantum_bridge": "Below-threshold logical error scaling and suppression lambda; approximate threshold relation Equation (1).",
+    "application_task_and_locator": "probability and measurement/estimation statistics; PDF p.1.; Locator: PDF p.1: below-threshold logical-error suppression factor Lambda and approximate threshold relation."
+  },
+  {
+    "bridge_id": "5",
+    "mathematical_object_and_source": "Unitary methods (representation) [r024_Benedetti2019_Parameterized]",
+    "operational_quantum_bridge": "Parameterized circuit U_theta and encoder U_phi(x) prepare U_theta U_phi(x)|0>, Figure framework.",
+    "application_task_and_locator": "unitary parameterized transformations; PDF p.4.; Locator: PDF pp.3-4: unitary state preparation and parameterized/encoding circuit framework."
+  },
+  {
+    "bridge_id": "6",
+    "mathematical_object_and_source": "Hilbert spaces (foundation) [r024_Benedetti2019_Parameterized]",
+    "operational_quantum_bridge": "n-qubit pure state lives in complex vector space $\\mathbb{C}^{2^n}$, section II framework.",
+    "application_task_and_locator": "Hilbert-space states, inner products and observables; PDF p.3.; Locator: PDF p.3: n-qubit state as a unit vector in a complex inner-product space of dimension $2^n$."
+  },
+  {
+    "bridge_id": "7",
+    "mathematical_object_and_source": "Hilbert spaces (representation) [r081_Jerbi2023_Quantum]",
+    "operational_quantum_bridge": "Data re-uploading models represented as explicit linear models in enlarged quantum Hilbert spaces (main result).",
+    "application_task_and_locator": "Hilbert-space states, inner products and observables; PDF p.3.; Locator: PDF pp.2-4: explicit, implicit and data-reuploading models as linear models in quantum feature spaces."
+  },
+  {
+    "bridge_id": "8",
+    "mathematical_object_and_source": "Kernel methods (inference) [r081_Jerbi2023_Quantum]",
+    "operational_quantum_bridge": "Reproducing-kernel Hilbert-space description and correspondence of explicit/implicit quantum models.",
+    "application_task_and_locator": "kernel/feature map learning models; PDF p.4.; Locator: PDF p.4: reproducing-kernel Hilbert-space characterization of linear quantum models."
+  },
+  {
+    "bridge_id": "9",
+    "mathematical_object_and_source": "Probability/statistics (inference) [r096_Caro2022_Generalization]",
+    "operational_quantum_bridge": "Theorem 1 gives generalization upper bound scaling with T, N (log factors in full theorem).",
+    "application_task_and_locator": "probability and measurement/estimation statistics; PDF p.3.; Locator: PDF p.3: Theorem 1 generalization bound and sample-complexity implication under stated assumptions."
+  },
+  {
+    "bridge_id": "10",
+    "mathematical_object_and_source": "Optimization/convex analysis (optimization) [r096_Caro2022_Generalization]",
+    "operational_quantum_bridge": "Supervised loss defined via expectation of a loss observable, Equation (1).",
+    "application_task_and_locator": "cost optimization / search landscape; PDF p.2.; Locator: PDF p.2: supervised empirical/true risk defined through a loss observable."
+  },
+  {
+    "bridge_id": "11",
+    "mathematical_object_and_source": "Optimization/convex analysis (optimization) [r097_Wang2021_Noiseinduced]",
+    "operational_quantum_bridge": "Theorem 1 bounds gradient magnitude under specified local noise; gradient vanishes in relevant regime.",
+    "application_task_and_locator": "cost optimization / search landscape; PDF p.4.; Locator: PDF pp.2-4: local-noise model and Theorem 1 gradient-magnitude upper bound."
+  },
+  {
+    "bridge_id": "12",
+    "mathematical_object_and_source": "Unitary methods (dynamics) [r097_Wang2021_Noiseinduced]",
+    "operational_quantum_bridge": "Variational unitary/circuit and repeated local noise channels establish training-landscape setting.",
+    "application_task_and_locator": "unitary parameterized transformations; PDF p.2.; Locator: PDF p.2: parameterized variational unitary with repeated local noise channels."
+  },
+  {
+    "bridge_id": "13",
+    "mathematical_object_and_source": "Optimization/convex analysis (optimization) [r190_Du2022_Quantum]",
+    "operational_quantum_bridge": "Defines circuit architecture search set S and optimization scheme for trainable VQAs.",
+    "application_task_and_locator": "cost optimization / search landscape; PDF p.2.; Locator: PDF p.2: circuit-architecture search space S and joint optimization over parameters and architecture."
+  },
+  {
+    "bridge_id": "14",
+    "mathematical_object_and_source": "Unitary methods (dynamics) [r190_Du2022_Quantum]",
+    "operational_quantum_bridge": "Circuit architectures U(theta,a) are explored under noisy hardware gate constraints.",
+    "application_task_and_locator": "unitary parameterized transformations; PDF p.2.; Locator: PDF p.2: ansatz U(theta,a) selected from S under architecture-dependent quantum noise channel."
+  },
+  {
+    "bridge_id": "15",
+    "mathematical_object_and_source": "Trace distance and composable-security error decomposition (security definition) [r003_Pirandola2020_Advances]",
+    "operational_quantum_bridge": "Trace distance bounds distinguishability and decomposes QKD correctness and secrecy errors.",
+    "application_task_and_locator": "Quantum key distribution security; Locator: PDF p.6"
+  },
+  {
+    "bridge_id": "16",
+    "mathematical_object_and_source": "Shannon/von Neumann entropy and mutual information (resource and correlation measure) [r047_Modi2012_classicalquantum]",
+    "operational_quantum_bridge": "Mutual information is defined from classical or von Neumann entropy and then decomposed into classical and quantum correlations.",
+    "application_task_and_locator": "Discord and nonclassical-correlation analysis; Locator: PDF p.3, Equation (1)"
+  },
+  {
+    "bridge_id": "17",
+    "mathematical_object_and_source": "Polynomial approximation, block encoding, and singular-value transformation (algorithm design) [r051_Martyn2021_Grand]",
+    "operational_quantum_bridge": "A linear operator is embedded in a unitary block encoding so a polynomial transformation can act on singular values.",
+    "application_task_and_locator": "Search, phase estimation, Hamiltonian simulation, matrix inversion; Locator: PDF pp.1,6, Equations (19)-(21)"
+  },
+  {
+    "bridge_id": "18",
+    "mathematical_object_and_source": "Relative entropy, thermo-majorization, and generalized free energies (resource theory) [r066_Horodecki2013_Fundamental]",
+    "operational_quantum_bridge": "Thermal operations turn state conversion and work extraction into resource-order and relative-entropy questions.",
+    "application_task_and_locator": "Quantum thermodynamics and nanoscale work extraction; Locator: PDF p.2, Equations (1)-(2)"
+  },
+  {
+    "bridge_id": "19",
+    "mathematical_object_and_source": "Schmidt decomposition and matrix-product states (classical simulation and compression) [r108_Hauschild2018_Efficient]",
+    "operational_quantum_bridge": "Schmidt spectra expose bipartite entanglement and motivate low-bond-dimension tensor-network representations.",
+    "application_task_and_locator": "Many-body simulation, DMRG, TEBD, and the classical frontier; Locator: PDF p.3, Equation (1); MPS construction pp.6-8"
+  },
+  {
+    "bridge_id": "20",
+    "mathematical_object_and_source": "C*-algebras, commutativity, and no-broadcasting constraints (foundational characterization) [r137_Clifton2003_Characterizing]",
+    "operational_quantum_bridge": "Information-theoretic impossibility constraints are connected to noncommutative observable algebras and entangled states.",
+    "application_task_and_locator": "Operational reconstruction of quantum theory; Locator: PDF pp.2,10"
+  },
+  {
+    "bridge_id": "21",
+    "mathematical_object_and_source": "Fisher-information matrix for distributed phase/visibility estimation (statistical estimation) [r154_Khabiboulline2019_Optical]",
+    "operational_quantum_bridge": "A Fisher-information matrix quantifies extractable information about complex visibility in entanglement-assisted interferometry.",
+    "application_task_and_locator": "Networked optical interferometry; Locator: PDF p.3"
+  },
+  {
+    "bridge_id": "22",
+    "mathematical_object_and_source": "Discrete-event stochastic simulation (systems simulation) [r170_Coopmans2021_NetSquid]",
+    "operational_quantum_bridge": "Event-time ordering and stochastic component models connect physical-layer noise, control protocols, and network-level performance.",
+    "application_task_and_locator": "Quantum repeater and distributed-system design; Locator: PDF pp.1-2"
+  },
+  {
+    "bridge_id": "23",
+    "mathematical_object_and_source": "Classical and quantum Fisher information; Cramer-Rao bounds (metrology limit) [r200_Barbieri2022_Optical]",
+    "operational_quantum_bridge": "Fisher information links measurement statistics to estimator variance; quantum Fisher information optimizes over measurements.",
+    "application_task_and_locator": "Optical quantum sensing and precision estimation; Locator: PDF pp.4,7, Equation (11)"
+  },
+  {
+    "bridge_id": "24",
+    "mathematical_object_and_source": "Complexity reduction and dequantization of geometrically local linear dynamics (classical frontier) [r295_Sakamoto2026_quantum]",
+    "operational_quantum_bridge": "Local structure is analyzed to determine when a nominal quantum computation admits an efficient classical counterpart.",
+    "application_task_and_locator": "Classical linear dynamics and quantum-complexity boundaries; Locator: PDF pp.1-4"
+  }
+]

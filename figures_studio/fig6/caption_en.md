@@ -1,0 +1,1 @@
+Exact X-minus outcome probabilities after n identical channel uses for fixed rotation theta=pi/20 and matched one-use stochastic phase-flip probability p=sin^2(theta/2)=0.006156 from initial state |+>. Although one-use statistics coincide at n=1, multi-use composition diverges to 1.000 vs 0.1097 at n=20 and exhibits exact coherent revival at n=40.

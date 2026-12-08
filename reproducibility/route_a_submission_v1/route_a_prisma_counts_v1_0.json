@@ -1,0 +1,25 @@
+{
+  "identified_rows": 3041,
+  "within_source_repeats_removed": 241,
+  "records_entering_global_merge": 2800,
+  "cross_source_exact_duplicates_removed": 242,
+  "unique_work_families_screened": 2558,
+  "dual_reviewer_title_abstract": 600,
+  "single_automation_assisted_landscape": 1958,
+  "landscape_decisions": {
+    "INCLUDE_MAP": 2193,
+    "EXCLUDE": 327,
+    "INCLUDE_MAP_BRIDGE": 38
+  },
+  "reports_sought_for_retrieval": 300,
+  "reports_not_retrieved_or_deferred": 167,
+  "full_text_reports_assessed": 133,
+  "full_text_reports_excluded": 1,
+  "central_fulltext_included": 132,
+  "central_tiers": {
+    "CONTEXT": 67,
+    "CORE_CANDIDATE": 59,
+    "ANCHOR_CORE": 6
+  },
+  "methodological_disclosure": "The complete 2,558-family landscape was screened. The calibrated 600-record priority set received two independent returned title/abstract decisions; the remaining 1,958 records received a conservative, reproducible automation-assisted map-level screen. Only 133 retrieved reports underwent returned full-text assessment, with 132 retained for the claim-bearing evidence set. Automation labels are not represented as human review."
+}

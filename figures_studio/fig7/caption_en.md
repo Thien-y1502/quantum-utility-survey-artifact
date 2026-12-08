@@ -1,0 +1,1 @@
+Overlapping domain-coverage signals across the 16 registered quantum domains. Light bars show mapped work families in the 2,231-family pool, and dark bars show central full-text sources in the 132-source synthesis corpus. Counts reflect retrieval and coding coverage rather than scientific importance or saturation.

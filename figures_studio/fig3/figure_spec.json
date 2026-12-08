@@ -1,0 +1,13 @@
+{
+  "figure_id": "fig3",
+  "title": "Automation-assisted scoping selection flow for the 132 central sources",
+  "research_question": "RQ1 (PRISMA-ScR Corpus Consolidation & Screening Transparency)",
+  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig3_prisma_scoping.csv",
+  "source_sha256": "e0825b610fd4ad15a005dc179282a93e823c12ef65341508c7e95a69365b94d6",
+  "palette": "Okabe-Ito",
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ]
+}

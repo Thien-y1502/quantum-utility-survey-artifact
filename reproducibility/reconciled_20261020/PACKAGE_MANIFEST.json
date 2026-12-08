@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-20",
+  "status": "WORKING_CHECKPOINT_NOT_SUBMISSION_READY",
+  "distribution": "Clean working draft and mathematical examples; not a full PRISMA replay",
+  "flat_archive": true,
+  "copyrighted_fulltexts_included": false,
+  "systematic_all_domain_refresh": false,
+  "files": [
+    {
+      "name": "main.tex",
+      "bytes": 342991,
+      "sha256": "a2a7ff704360c11f96cf9499ced4594213a1ddd37701dcb0299a6019988529c5"
+    },
+    {
+      "name": "main.pdf",
+      "bytes": 568295,
+      "sha256": "ff4a666b9f841a333e0592c6b96f031b61bf8eefcc3e42ce8d55b8038ad9989e"
+    },
+    {
+      "name": "sn-jnl.cls",
+      "bytes": 53507,
+      "sha256": "b376d04478b878a4ab0292c2abd56e5cf92ea2ec24c3a09c07852ef4280e7435"
+    },
+    {
+      "name": "README_RECONCILED_VI.txt",
+      "bytes": 6200,
+      "sha256": "c5dd5bac772baec5469eed18a9d5d5a05e27a8880457d8203423e35e7a673f49"
+    },
+    {
+      "name": "fig_state_channel_preview.pdf",
+      "bytes": 38035,
+      "sha256": "d9ca6a98c86c808b66c5702b8b4464ab86970c8a8f620cd4384db5887e736e8f"
+    },
+    {
+      "name": "fig_domain_coverage.pdf",
+      "bytes": 22638,
+      "sha256": "fe7e4a170a38f13760bf1f7f12de744c73c75ed1147379b54a0a1b7741a40142"
+    },
+    {
+      "name": "fig_joint_state_preview.pdf",
+      "bytes": 27021,
+      "sha256": "bda6b0d44688d093cff45acbabc5d2e34906932a5be2f1e1af4eca4edea218da"
+    },
+    {
+      "name": "fig_composition_preview.pdf",
+      "bytes": 21513,
+      "sha256": "1bd23b1ebd0f997f01642fdc6c33e5e4a9757c2fe935de0354204ca762528188"
+    },
+    {
+      "name": "fig_joint_state_preview.svg",
+      "bytes": 30917,
+      "sha256": "d7599702c320ed3ae82e6cf1261371fbcaa51a01652c7910d68e8d0d8db76a66"
+    },
+    {
+      "name": "fig_composition_preview.svg",
+      "bytes": 21832,
+      "sha256": "29bc5ecbdfe2e894df04298a0d63a3655bb976e651aeab0934828cd8cbe951cd"
+    },
+    {
+      "name": "verify_state_channel.py",
+      "bytes": 7151,
+      "sha256": "9012ca27c96fc2b05ab78322a835ba9f3cef043bb7fb61ea9c0ffd4e4cbcb30e"
+    },
+    {
+      "name": "state_channel_matlab.m",
+      "bytes": 5955,
+      "sha256": "758de2bdcef2321fd8cb0230ede0f21ad0788246ab3ed67f1d930c4af6627700"
+    },
+    {
+      "name": "numeric_checks.json",
+      "bytes": 1193,
+      "sha256": "fffada3092111b3e954b2cce35ad13cfe0618ce82a7cd6a12abc0c9b4600f939"
+    },
+    {
+      "name": "state_channel_curves.csv",
+      "bytes": 7113,
+      "sha256": "667c14f2023287630098c866e164e54661a2c30d97d15f41149da59e40addd8b"
+    },
+    {
+      "name": "state_channel_geometry.csv",
+      "bytes": 35152,
+      "sha256": "b187992f94ab1703325f9a19dc7d6f83c51204bfdce4f3d3944ca19043c97ab8"
+    },
+    {
+      "name": "state_channel_spectrum.csv",
+      "bytes": 92,
+      "sha256": "77e57aabe8983b65f60d8e1605f095e1c7985828ff54fae14bc423e2e5e671b9"
+    },
+    {
+      "name": "fig_state_channel_preview.svg",
+      "bytes": 72558,
+      "sha256": "b696bc73f829cc9345af112b823edf937452be01b5097a66505ce4d987fb11a5"
+    },
+    {
+      "name": "verify_added_examples.py",
+      "bytes": 4045,
+      "sha256": "db8b7bee6fa31db612cdae1cee8655874dd3a39f253e73a7a3a94ff23d24d2f9"
+    },
+    {
+      "name": "check_added_examples.m",
+      "bytes": 3358,
+      "sha256": "fd0e823b1118902b454af3cfe5e027f5c2934a7e51d21d58a8dbcdecdb359f26"
+    },
+    {
+      "name": "added_examples_checks.json",
+      "bytes": 962,
+      "sha256": "e56a7f147349798a58415a27883617c4bb1a18c6ba773b30a541d185a3462f18"
+    },
+    {
+      "name": "render_added_examples.py",
+      "bytes": 4301,
+      "sha256": "56a97aa182e94e0ec6789c81641068fba18367cb3e1ae52535f75caa952af26a"
+    },
+    {
+      "name": "composition_curves.csv",
+      "bytes": 2615,
+      "sha256": "d136cea43f05ab24cf4b1e9467f22d9c4e6177bfffb647d34aec23cb7f727b4e"
+    },
+    {
+      "name": "joint_state_curves.csv",
+      "bytes": 3396,
+      "sha256": "0b77c4a61d2f81ae8c21746bc87ab55b33cbe6d9aa1dc294885fdca2042daaae"
+    },
+    {
+      "name": "added_figures_manifest.json",
+      "bytes": 1808,
+      "sha256": "24af8b00fe4076b73284bd20299bc2c5541a993794168b1cddcfc40e3b3ef527"
+    },
+    {
+      "name": "visual_QA_reconciled_20261020.txt",
+      "bytes": 1927,
+      "sha256": "a71878cd6a2a6c1bb75e48ee89869c313a733d1159e6f0b7ce77fd793e38a7f3"
+    },
+    {
+      "name": "release_checks.json",
+      "bytes": 1019,
+      "sha256": "367832fc05b4d441b1f02725d511a9edc40de9ce63a25bf24ccd0fa504cac26f"
+    },
+    {
+      "name": "revision_status_20261020.json",
+      "bytes": 3872,
+      "sha256": "82e86ab522e25a687affb197d00821059d4d7f116843ee5a153dc14f4d59377c"
+    }
+  ]
+}

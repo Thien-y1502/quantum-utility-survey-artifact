@@ -1,0 +1,27 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "central_question": "Which scalar time-monotone step-three signatures admit a positive-time four-factor realization, and what physicality, response and approximation guarantees does that realization provide for autonomous open quantum dynamics?",
+  "argument_chain": ["PROBLEM", "GAP", "METHOD", "THEORY", "EXPERIMENT", "EVIDENCE", "CONCLUSION"],
+  "contributions": [
+    {"id": "CONTRIB1", "claim_id": "C1", "section": "theory", "evidence_refs": ["research/30, Sections 3-5", "research/31, exact Cartan comparison"]},
+    {"id": "CONTRIB2", "claim_id": "C2", "section": "theory", "evidence_refs": ["research/30, Sections 5-7", "research/38, C1-C10; supporting convergence, not generic-theory novelty"]},
+    {"id": "CONTRIB3", "claim_id": "C4", "section": "results", "evidence_refs": ["primary raw and cluster_forensics_v0_3_2", "negative controls", "cost audit v0.5", "failed reference ladder"]}
+  ],
+  "section_claims": {
+    "abstract": ["C1", "C2"],
+    "introduction": ["C1", "C2"],
+    "related_work": ["C7"],
+    "theory": ["C1", "C2", "C3"],
+    "methods": ["C2", "C5", "C6", "C8"],
+    "results": ["C4", "C5"],
+    "discussion": ["C3", "C4", "C5", "C6", "C7"],
+    "conclusion": ["C1", "C2", "C3"]
+  },
+  "forbidden_claim_ids": ["C9", "C10"],
+  "writing_order": ["formal problem and notation", "cone proof", "construction and CPTP proof", "corrected convergence proof", "methods and access boundary", "results including negative evidence and inclusive cost", "closest-work comparison", "discussion", "introduction", "abstract and title"],
+  "format": "English academic prose; eventual one main.tex; no artificial page target; no more than four subsections per main section; exact journal format remains unselected.",
+  "scope_separation": "This original theoretical/numerical research article is not the 120-134-reference quantum survey. PRISMA inclusion counts and the full private PhD roadmap must not be copied into Paper01.",
+  "human_verification": "NOT_RECORDED; do not treat assistant source checks as human author verification",
+  "release_status": "NOT_READY",
+  "bounded_next_step": "Draft the supported theory/methods/results sections using the linked claims; no submission or final full-paper readiness declaration."
+}

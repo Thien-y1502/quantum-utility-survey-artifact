@@ -1,0 +1,10 @@
+node_id,angle_deg,domain_label,role
+C0,center,"Mathematics, Information & Resources",Foundational Core
+D1,90,"Hardware, Control & Characterization",Domain Layer
+D2,45,QEC & Fault Tolerance,Domain Layer
+D3,0,Algorithms & Simulation,Domain Layer
+D4,-45,"QML, QDL & AI for Quantum",Domain Layer
+D5,-90,"Sensing, Chemistry & Applications",Domain Layer
+D6,-135,"Networks, QKD & Security",Domain Layer
+D7,180,"Software, Compilers & Standards",Domain Layer
+D8,135,"Evidence, Utility & Classical Frontier",Domain Layer

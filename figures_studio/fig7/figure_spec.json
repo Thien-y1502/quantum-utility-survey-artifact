@@ -1,0 +1,13 @@
+{
+  "figure_id": "fig7",
+  "title": "Overlapping coverage signals across the 16 registered quantum domains",
+  "research_question": "RQ3 (Corpus Distribution Across 16 Registered Domains)",
+  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig7_domain_coverage.csv",
+  "source_sha256": "af2fc4444e5b4ff487c29e27603760e91d13862e38f0c2f9a2269a48aea9bb50",
+  "palette": "Okabe-Ito",
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ]
+}

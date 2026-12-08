@@ -1,0 +1,13 @@
+{
+  "figure_id": "fig5",
+  "title": "Exact properties of the dephased Bell-state family",
+  "research_question": "RQ2 (Local Marginals vs Joint Correlations and Entanglement Witness)",
+  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig5_joint_state_worked.csv",
+  "source_sha256": "0b77c4a61d2f81ae8c21746bc87ab55b33cbe6d9aa1dc294885fdca2042daaae",
+  "palette": "Okabe-Ito",
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ]
+}

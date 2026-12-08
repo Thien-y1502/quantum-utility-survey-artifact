@@ -1,0 +1,50 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "run_date": "2026-10-15",
+  "purpose": "Forward/backward snowballing for the highest-risk proof-equivalence and numerical-method neighborhoods.",
+  "engines": [
+    "Firecrawl paper search and related-paper graph",
+    "arXiv primary abstracts/HTML",
+    "DOI and publisher metadata where accessible"
+  ],
+  "selection_rule": "Inspect both references and citers for each seed, prioritize theorem/method equivalence over keyword similarity, and retain negative collisions.",
+  "seed_runs": [
+    {"seed": "arXiv:0811.3906", "topic": "GKSL Lie wedge and Hamiltonian edge", "backward": "completed", "forward": "completed", "key_outcome": "CPTP reversible edge/Hamiltonian boundary is prior art."},
+    {"seed": "arXiv:quant-ph/0412114", "topic": "pathwise stochastic master equation", "backward": "completed", "forward": "completed", "key_outcome": "Prior pathwise work is scalar/commuting and explicitly leaves noncommuting multichannel extension open."},
+    {"seed": "arXiv:math-ph/0511046", "topic": "quantum Wong-Zakai", "backward": "completed", "forward": "completed", "key_outcome": "Quantum limiting correction and stochastic-flow context are established."},
+    {"seed": "arXiv:2012.05635", "topic": "CP quantum stochastic cocycles", "backward": "completed", "forward": "completed", "key_outcome": "CP cocycle generator/dilation neighborhood is mature; rough-path replacement alone is insufficient novelty."},
+    {"seed": "arXiv:2003.12626", "topic": "Runge-Kutta methods for RDEs", "backward": "completed", "forward": "completed", "key_outcome": "RDE numerical order literature supplies nonphysical baselines and later convergence work."},
+    {"seed": "arXiv:2307.12590", "topic": "adaptive log-ODE", "backward": "completed", "forward": "completed", "key_outcome": "Local error and degree/cost structure for log-ODE are established."},
+    {"seed": "arXiv:2103.01194", "topic": "structure-preserving Lindblad integration", "backward": "completed", "forward": "completed", "key_outcome": "Multiple later CPTP and low-rank integrator families were found."},
+    {"seed": "arXiv:2408.14105", "topic": "higher-order CPTP W-maps", "backward": "completed", "forward": "completed", "key_outcome": "Higher-order CPTP numerical integration predates the candidate."},
+    {"seed": "arXiv:2409.08898", "topic": "Kraus is King", "backward": "completed", "forward": "completed", "key_outcome": "High-order low-rank CPTP construction is a direct algorithmic competitor."},
+    {"seed": "arXiv:1601.03535", "topic": "RDE invariance", "backward": "completed", "forward": "completed", "key_outcome": "The universal CP preservation proof is a finite-dimensional specialization of general invariance machinery plus CP structure."},
+    {"seed": "arXiv:2512.00674", "topic": "reduced rough paths and Lie bracket characterization", "backward": "index returned no graph", "forward": "index returned no graph", "key_outcome": "Primary theorem directly collides with generic area-necessity novelty."},
+    {"seed": "arXiv:quant-ph/0605041", "topic": "invertible quantum operations", "backward": "completed", "forward": "completed", "key_outcome": "CP inverse classification supports the edge proof and removes standalone novelty."},
+    {"seed": "arXiv:physics/0312005", "topic": "positive splitting decompositions", "backward": "index returned no graph", "forward": "index returned no graph", "key_outcome": "Forward high-order splitting barrier with negative coefficients/extra commutators informs the physicality-order obstruction."},
+    {"seed": "arXiv:2511.12012", "topic": "arbitrary high-order low-rank CPTP integration", "backward": "index returned no graph", "forward": "index returned no graph", "key_outcome": "Very recent direct competitor prevents broad high-order novelty wording."}
+  ],
+  "retained_new_records": [
+    "Li and Gao 2026 reduced rough paths theorem",
+    "Coutin and Marie RDE invariance",
+    "Nayak and Sen invertible quantum operations",
+    "Chin positive-coefficient decomposition barrier",
+    "Kraus is King high-order CPTP scheme",
+    "arbitrary high-order low-rank CPTP scheme",
+    "later log-ODE/RDE convergence work"
+  ],
+  "saturation_assessment": {
+    "foundational_cp_edge": "saturated for the finite-dimensional theorem claimed here",
+    "generic_area_dependence": "direct collision found; further snowballing cannot restore broad novelty",
+    "rough_numerics": "major closest families covered; implementation-level benchmarking remains unexecuted",
+    "instrument_law": "broad claim rejected; no need to inflate search to rescue it",
+    "global_exhaustiveness": false
+  },
+  "access_and_index_limits": [
+    "Three very recent or older seeds returned no related-paper graph from the selected index; their primary texts were inspected directly.",
+    "Citation databases are not exhaustive and citation lag affects 2025-2026 works.",
+    "This log documents a search boundary; it does not prove absence of unindexed work."
+  ],
+  "completion_status": "COMPLETE_FOR_HIGH_RISK_SEEDS_WITH_DOCUMENTED_INDEX_LIMITS",
+  "novelty_effect": "The current coupled theorem stack does not survive; decision REDESIGN."
+}

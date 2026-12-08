@@ -1,0 +1,28 @@
+{
+  "stem": "fig7",
+  "preset": "springer_snjnl",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T17:48:27.546922+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig7.pdf",
+      "sha256": "4391a3fe0b3e7e5eddaba01558b177c41d2677ff30c72f1f114e286c018b4324"
+    },
+    "svg": {
+      "file": "fig7.svg",
+      "sha256": "e365e085e33804bd8840626ae1b63310ad0d2ab83c4f6741f255af5d3f259766"
+    },
+    "png": {
+      "file": "fig7.png",
+      "sha256": "b8de86c671259372bf0d69aeb55d0e28d7ce90f3d37e800038b22254551ed52d"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "af2fc4444e5b4ff487c29e27603760e91d13862e38f0c2f9a2269a48aea9bb50"
+    }
+  ],
+  "notes": "V2 cmr10 Springer 16-domain coverage horizontal bar chart."
+}

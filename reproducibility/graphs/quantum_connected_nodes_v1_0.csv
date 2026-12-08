@@ -1,0 +1,498 @@
+﻿node_id,title,primary_id,graph_domains,graph_sources,semantic_status,abstract_available
+W4408791114,Review of Distributed Quantum Computing: From single QPU to High Performance Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3095846505,"Quantum computing: A taxonomy, systematic review and future directions",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2948602808,Advances in quantum cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4383879098,Quantum computing for finance,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3008629526,Advances in Quantum Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3111162498,Variational quantum algorithms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416906933,Artificial intelligence for quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4404567563,"Quantum Computing: Navigating the Future of Computation, Challenges, and Technological Breakthroughs",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4296126438,Challenges and opportunities in quantum machine learning,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4406957844,Quantum Software Engineering: Roadmap and Challenges Ahead,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3000833961,Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Computing Attacks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4413739622,"Quantum Computing: Foundations, Architecture and Applications",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4322628972,Quantum Computing for Healthcare: A Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2792315573,Machine learning & artificial intelligence in the quantum domain: a review of recent progress,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2959720248,When Entanglement Meets Classical Communications: Quantum Teleportation for the Quantum Internet,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3137525307,Advances in space quantum communications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2995835799,From Pre-Quantum to Post-Quantum IoT Security: A Survey on Quantum-Resistant Cryptosystems for the Internet of Things,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4367841521,Quantum Simulation for High-Energy Physics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4392877631,A review on Quantum Approximate Optimization Algorithm and its variants,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4390831829,Quantum Machine Learning Revolution in Healthcare: A Systematic Review of Emerging Perspectives and Applications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3195862557,2022 Roadmap on integrated quantum photonics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2794503138,Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4285802213,Quantum machine learning for chemistry and physics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4378222347,Quantum Machine Learning—An Overview,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3165437982,Fault-Tolerant Quantum Simulations of Chemistry in First Quantization,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4405183524,Quantum error correction below the surface code threshold,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4389373471,Logical quantum processor based on reconfigurable atom arrays,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W1513904472,Post-quantum cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4413785294,Hybrid quantum-classical-quantum convolutional neural networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3211557186,Quantum technology for military applications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4213212652,Noisy intermediate-scale quantum algorithms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2980446414,Parameterized quantum circuits as machine learning models,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4384277454,Recent progress in quantum photonic chips for quantum communication and internet,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4288051764,Practical quantum advantage in quantum simulation,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4414128368,"A Survey of Quantum Machine Learning: Foundations, Algorithms, Frameworks, Data and Applications",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3111561052,Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W1762828224,Quantum cryptography beyond quantum key distribution,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3092581746,Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4399735989,Early Fault-Tolerant Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2929612105,Quantum Machine Learning for 6G Communication Networks: State-of-the-Art and Vision for the Future,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2736592352,Quantum machine learning: a classical perspective,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4313462484,Artificial intelligence and machine learning for quantum technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2950805899,A quantum engineer's guide to superconducting qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4410497852,Quantum Algorithms for Quantum Molecular Systems: A Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4221051274,Quantum Error Mitigation as a Universal Error Reduction Technique: Applications from the NISQ to the Fault-Tolerant Quantum Computing Eras,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4392165561,QUANTUM CRYPTOGRAPHY AND U.S. DIGITAL SECURITY: A COMPREHENSIVE REVIEW: INVESTIGATING THE POTENTIAL OF QUANTUM TECHNOLOGIES IN CREATING UNBREAKABLE ENCRYPTION AND THEIR FUTURE IN NATIONAL SECURITY,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416420821,Overview of Quantum Machine Learning for 6G,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2794556148,The Impact of Quantum Computing on Present Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4387789909,A Survey and Comparison of Post-Quantum and Quantum Blockchains,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4408363016,Beyond-classical computation in quantum simulation,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4404566610,Learning high-accuracy error decoding for quantum processors,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4387877340,The quantum internet: A synergy of quantum information technologies and 6G networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3212407938,NetQASM—a low-level instruction set architecture for hybrid quantum–classical programs in a quantum internet,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4200630323,Quantum annealing for industry applications: introduction and review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4304630556,The Quantum Governance Stack: Models of Governance for Quantum Information Technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4285390635,Is Quantum Advantage the Right Goal for Quantum Machine Learning?,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4412398574,"Quantum Internet: Technologies, Protocols, and Research Challenges",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4389990376,Quantum repeaters: From quantum networks to the quantum internet,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2981243347,Photonic quantum information processing: A concise review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3159589884,Grand Unification of Quantum Algorithms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7219925423,"A Comprehensive Survey of Quantum Computing: Principles, Progress, and Prospects for Classical-Quantum Integration",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4402824346,A comprehensive review of quantum machine learning: from NISQ to fault tolerance,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4288785604,Quantum Machine Learning Applications in the Biomedical Domain: A Systematic Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2794602324,Towards quantum machine learning with tensor networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2620582212,Low-Depth Quantum Simulation of Materials,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4323644127,A Survey of Important Issues in Quantum Computing and Communications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7162094333,"Machine Learning and Quantum Machine Learning: A Comprehensive Review of Algorithms, Applications, and Future Directions",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2995202285,Optimizing Quantum Error Correction Codes with Reinforcement Learning,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4392907838,An elementary review on basic principles and developments of qubits for quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3118307118,Fault-Tolerant Continuous-Variable Measurement-based Quantum Computation Architecture,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4403826512,Future-Proofing Security for UAVs With Post-Quantum Cryptography: A Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4214851785,Five Open Problems in Quantum Information Theory,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4410183374,Quantum algorithms and complexity in healthcare applications: a systematic review with machine learning-optimized analysis,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2612103180,Assessing the Progress of Trapped-Ion Processors Towards Fault-Tolerant Quantum Computation,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3004357554,Secure quantum key distribution with realistic devices,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4405183584,Quantum machine learning algorithms for anomaly detection: A review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2998506103,Applications of machine learning to machine fault diagnosis: A review and roadmap,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7117448161,"Quantum computing: foundations, algorithms, and emerging applications",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4378212147,Towards quantum enhanced adversarial robustness in machine learning,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4410034945,A systematic review of quantum machine learning for digital health,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4391582464,"Quantum Computing: Circuits, Algorithms, and Applications",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2488446542,Chiral quantum optics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4393234688,High-threshold and low-overhead fault-tolerant quantum memory,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4286001073,"Quantum Optimal Control in Quantum Technologies. Strategic Report on Current Status, Visions and Goals for Research in Europe",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2626289956,Quantum Cryptography: Key Distribution and Beyond,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4409126690,"IBM quantum computers: evolution, performance, and future directions",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7170142402,A review of variational quantum algorithms: Insights into fault-tolerant quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2082014836,The classical-quantum boundary for correlations: Discord and related measures,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3098165131,The role of quantum information in thermodynamics—a topical review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3127491185,Realization of a multinode quantum network of remote solid-state qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4406693713,Scaling and networking a modular photonic quantum computer,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4404021176,Quantum Artificial Intelligence: A Brief Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4407158326,Distributed quantum computing across an optical network link,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3035899097,Quantum computing with neutral atoms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3212169067,The Variational Quantum Eigensolver: A review of methods and best practices,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7155497385,"A review of quantum machine learning algorithms, applications, and emerging advantages",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4401499843,"Quantum computers, quantum computing, and quantum thermodynamics",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4387542025,High-fidelity parallel entangling gates on a neutral-atom quantum computer,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W1972316072,Quantum trajectories and open many-body quantum systems,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2963138374,Mathematics of topological quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4295014554,Quantum computing for smart grid applications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2161321725,Fundamental limitations for quantum and nanoscale thermodynamics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2947173962,Quantum Search Algorithms for Wireless Communications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2173810284,Building logical qubits in a superconducting quantum computing system,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4410434784,Practical Quantum Advantage on Partially Fault-Tolerant Quantum Computer,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4394744143,A Survey on Available Tools and Technologies Enabling Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2098838878,Bulk locality and quantum error correction in AdS/CFT,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2998868704,Software tools for quantum control: improving quantum computer performance through noise and error suppression,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7170087381,Quantum Signal Processing for Fault-Tolerant Photonic Computing and Quantum-Enhanced Scientific Intelligence,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3206221294,Machine learning for continuous quantum error correction on superconducting qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2473315843,Practical challenges in quantum key distribution,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4415453129,"Quantum computing revolution in healthcare: a systematic review of applications, issues and future directions",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3126686235,The Road Towards 6G: A Comprehensive Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4399012118,Nanowires: Exponential speedup in quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4225000412,"Accelerating materials discovery using artificial intelligence, high performance computing and robotics",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3160587957,Quantum networks based on color centers in diamond,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3189526869,Fault-tolerant operation of a logical qubit in a diamond quantum processor,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3157873136,Quantum guidelines for solid-state spin defects,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4294927679,The Quantum Internet: A Hardware Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2904368027,Validating quantum-classical programming models with tensor network simulations,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3211718387,Generalization in quantum machine learning from few training data,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3191049349,Quantum physics in space,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2188987909,Keldysh field theory for driven open quantum systems,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386114105,Quantum-inspired machine learning: a survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4286432905,Advances in the quantum internet,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3200198081,Engineering high-coherence superconducting qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4365504037,"A survey on deep learning tools dealing with data scarcity: definitions, challenges, solutions, tips, and applications",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3178213288,Standard model physics and the digital quantum revolution: thoughts about the interface,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4225985538,Erasure conversion for fault-tolerant quantum computing in alkaline earth Rydberg atom arrays,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4294320751,Entanglement of Trapped-Ion Qubits Separated by 230 Meters,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4319081409,Quantum Machine Learning: A Review and Case Studies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4411142634,Quantum Computing in Artificial Intelligence: a Review of Quantum Machine Learning Algorithms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3112944316,Compiler Design for Distributed Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4393142247,Quantum software engineering and quantum software development lifecycle: a survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2530095757,Quantum information processing with superconducting circuits: a review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386206037,Neutral atom quantum computing hardware: performance and end-user perspective,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4293004765,Quantum error correction with silicon spin qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4404140215,Benchmarking a trapped-ion quantum computer with 30 qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3144404977,"Survey on 6G Frontiers: Trends, Applications, Requirements, Technologies and Future Research",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3045606049,Noise-induced barren plateaus in variational quantum algorithms,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3209237089,Quantum machine learning beyond kernel methods,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2619071992,Quantum speed limits: from Heisenberg’s uncertainty principle to optimal quantum control,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W142413548,Single-Shot Fault-Tolerant Quantum Error Correction,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2942051472,Self-testing of quantum systems: a review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2989469896,Simulating lattice gauge theories within quantum technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4411709633,Advancements in superconducting quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2972223037,Variational ansatz-based quantum simulation of imaginary time evolution,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2771949961,High-Threshold Fault-Tolerant Quantum Computation with Analog Quantum Error Correction,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4405196506,Towards Quantum-Enhanced Cloud Platforms: Bridging Classical and Quantum Computing for Future Workloads,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2798727936,Efficient numerical simulations with Tensor Networks: Tensor Network Python (TeNPy),,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4316813348,Optimized Compiler for Distributed Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4385805359,A Survey of Post-Quantum Cryptography: Start of a New Race,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4391951331,Quantum machine learning for image classification,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3104500086,Interacting quantum observables : categorical algebra and diagrammatics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2528723621,Quantum and Information Thermodynamics: A Unifying Framework Based on Repeated Interactions,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3112217581,A Survey on Quantum Key Distribution,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4404627879,Quantum Cryptography for Future Networks Security: A Systematic Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3089495739,CMOS-based cryogenic control of silicon quantum circuits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2995897104,Development of Quantum Interconnects (QuICs) for Next-Generation Information Technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4391682405,Artificial intelligence and quantum cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3101721439,Simulating lattice gauge theories within quantum technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4408275769,Quantum Computing and Machine Learning in Medical Decision-Making: A Comprehensive Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416191573,Reinforcement learning control of quantum error correction,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4283816760,The 2022 Plasma Roadmap: low temperature plasma science and technology,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2149936758,A review of progress in the physics of open quantum systems: theory and experiment,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416914133,QRAM: A Survey and Critique,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3099751259,High-Threshold Fault-Tolerant Quantum Computation with Analog Quantum Error Correction,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2995742898,Transfer learning in hybrid classical-quantum neural networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4405187318,Quantum computer error structure probed by quantum error correction syndrome measurements,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2769838435,Quantum Simulation of Electronic Structure with Linear Depth and Connectivity,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4413527309,Does provable absence of barren plateaus imply classical simulability?,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4387378508,Overcoming leakage in quantum error correction,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386189738,A compendious review of majorization-based resource theories: quantum information and quantum thermodynamics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4224948020,Enhancing quantum cryptography with quantum dot single-photon sources,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2962743890,Rydberg atom quantum technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2096331363,Interacting quantum observables: categorical algebra and diagrammatics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3181370975,"A Survey of Microarchitectural Side-channel Vulnerabilities, Attacks, and Defenses in Cryptography",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2929993122,Optical Interferometry with Quantum Networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4304782780,Ground-State Preparation and Energy Estimation on Early Fault-Tolerant Quantum Computers via Quantum Eigenvalue Transformation of Unitary Matrices,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4362500847,Covert Communications: A Comprehensive Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2241099187,Perspective on quantum thermodynamics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3205637696,Low-overhead fault-tolerant quantum computing using long-range connectivity,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2889309821,Reconciliation of quantum local master equations with thermodynamics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3128080705,Commercial applications of quantum computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4205918897,Toward Quantum Secured Distributed Energy Resources: Adoption of Post-Quantum Cryptography (PQC) and Quantum Key Distribution (QKD),,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3140766789,Distributing Multipartite Entanglement over Noisy Quantum Networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2907512006,Variational Quantum Generators: Generative Adversarial Quantum Machine Learning for Continuous Distributions,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4388199965,Post-Quantum Security: Opportunities and Challenges,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4309737257,"Blockchain Technology: Benefits, Challenges, Applications, and Integration of Blockchain Technology with Cloud Computing",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4379384493,"Side-channel and Fault-injection attacks over Lattice-based Post-quantum Schemes (Kyber, Dilithium): Survey and New Results",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4401067482,Systematic Review on Requirements Engineering in Quantum Computing: Insights and Future Directions,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4319079672,Quantum sensors for biomedical applications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7128538550,Quantum artificial intelligence and cryptographic security from a quantum cryptography perspective,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3106887093,Machine Learning: Quantum vs Classical,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3015667706,Quantum approximate optimization of non-planar graph problems on a planar superconducting processor,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2625392185,Big Data technologies: A survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4318817188,Quantum Advantage in Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4366721991,"Innovative Trends in the 6G Era: A Comprehensive Survey of Architecture, Applications, Technologies, and Challenges",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3134126419,Quantum dots as potential sources of strongly entangled photons: Perspectives and challenges for applications in quantum networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2760965790,Quantum optimization using variational algorithms on near-term quantum devices,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2963995121,Co-designing a scalable quantum computer with trapped atomic ions,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4295934977,Decentralization Using Quantum Blockchain: A Theoretical Analysis,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4322767342,Security of device-independent quantum key distribution protocols: a review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416088411,AppQSim: Application-oriented benchmarks for Hamiltonian simulation on a quantum computer,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3101545210,Rydberg atom quantum technologies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4366448634,Native qudit entanglement in a trapped ion quantum processor,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2163734234,Characterizing Quantum Theory in Terms of Information-Theoretic Constraints,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4315641421,Review of Security Methods Based on Classical Cryptography and Quantum Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3109424834,Quantum Stochastic Processes and Quantum non-Markovian Phenomena,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3204513021,Open quantum system dynamics and the mean force Gibbs state,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2293506269,Hand-waving and interpretive dance: an introductory course on tensor networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4321093998,Quantum machine learning: from physics to software engineering,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4360602629,Software architecture for quantum computing systems — A systematic review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3082126467,Quantum information processing with bosonic qubits in circuit QED,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2765402978,Quantum engine efficiency bound beyond the second law of thermodynamics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3168775518,"Information security in the post quantum era for 5G and beyond networks: Threats to existing cryptography, and post-quantum cryptography",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4385333287,"Real-time decoding for fault-tolerant quantum computing: progress, challenges and outlook",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2913190182,Fault-Tolerant Resource Estimation of Quantum Random-Access Memories,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3119323601,Distributed Quantum Computing and Network Control for Accelerated VQE,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3117092255,Crosstalk Suppression for Fault-tolerant Quantum Error Correction with Trapped Ions,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2888094667,Error-Mitigated Digital Quantum Simulation,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2999682805,Increasing the Representation Accuracy of Quantum Simulations of Chemistry without Extra Quantum Resources,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4409406984,AI AND QUANTUM COMPUTING FOR CARBON-NEUTRAL SUPPLY CHAINS: A SYSTEMATIC REVIEW OF INNOVATIONS,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3153828653,State-of-the-Art Survey of Quantum Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2246075628,Resource Costs for Fault-Tolerant Linear Optical Quantum Computing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4385507235,Autonomous quantum error correction and fault-tolerant quantum computation with squeezed cat qubits,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2607664690,A largely self-contained and complete security proof for quantum key distribution,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4409572553,Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7131789651,A review of applications of machine learning in quantum dots research,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4400269321,Artificial intelligence in metabolomics: a current review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4210810680,Low-Overhead Fault-Tolerant Quantum Error Correction with the Surface-GKP Code,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4317737920,"Blockchain Technology: Security Issues, Healthcare Applications, Challenges and Future Trends",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3198407528,Identifying optimal cycles in quantum thermal machines with reinforcement-learning,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416505860,Quantum computing applications in biology,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4393144916,Characterizing and Utilizing the Interplay Between Quantum Technologies and Non-Terrestrial Networks,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3037022125,Quantum Computing for Finance: State-of-the-Art and Future Prospects,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4207022769,Optical Quantum Metrology,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2786295636,Reinforcement Learning with Neural Networks for Quantum Feedback,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4410041047,Quantum key distribution through quantum machine learning: a research review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4285205927,Zero Trust Architecture (ZTA): A Comprehensive Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4365446744,Effective-Hamiltonian Theory of Open Quantum Systems at Strong Coupling,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W1977205922,Quantum coding theorems,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386065204,Fermionic quantum processing with programmable neutral atom arrays,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386250641,Symmetry of Open Quantum Systems: Classification of Dissipative Quantum Chaos,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3033538967,Algorithms for Quantum Simulation at Finite Energies,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4296466709,Configurable Readout Error Mitigation in Quantum Workflows,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4416209823,"Agentic AI: a comprehensive survey of architectures, applications, and future directions",,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4390973791,Superconducting microwave cavities and qubits for quantum information systems,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4396845037,Quantum Computing: A Comprehensive Review,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4414430030,The Quantum Optimization Benchmarking Library,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386436235,Networking Architecture and Key Supporting Technologies for Human Digital Twin in Personalized Healthcare: A Comprehensive Survey,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4406710278,The Impact of Quantum Computing on Cryptographic Systems: Urgency of Quantum-Resistant Algorithms and Practical Applications in Cryptography,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W2995027688,Quantum Simulators: Architectures and Opportunities,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W3166317439,Quantum Sensing for Energy Applications: Review and Perspective,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4318426994,Nanowire‐based integrated photonics for quantum information and quantum sensing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4394843013,Quantum sensing for particle physics,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4361760691,Exploring Quantum Sensing Potential for Systems Applications,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4391809100,Room-temperature quantum optomechanics using an ultralow noise cavity,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W7220450544,ADAPTIVE REINFORCEMENT LEARNING FOR QUANTUM ERROR CORRECTION UNDER NON-STATIONARY NOISE: A CONTINUAL/META-RL FRAMEWORK FOR DRIFT-ROBUST DECODING,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+W4386069640,Extending the coherence of spin defects in hBN enables advanced qubit control and quantum sensing,,,OPENALEX_V0,UNVERIFIED_DISCOVERY_NODE,
+arxiv:2402.05474,Resources of the Quantum World,arxiv:2402.05474,PHYSICS,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:1609.02439,Quantum Coherence as a Resource,arxiv:1609.02439,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1111.3834,Fundamental limitations for quantum and nano thermodynamics,arxiv:1111.3834,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0904.4483,Theoretical framework for quantum networks,arxiv:0904.4483,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1602.08049,How to quantify coherence: Distinguishing speakable and unspeakable notions,arxiv:1602.08049,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1806.06107,Quantum Resource Theories,arxiv:1806.06107,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1808.02607,Comparison of Quantum Channels by Superchannels,arxiv:1808.02607,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1901.08127,General Resource Theories in Quantum Mechanics and Beyond: Operational Characterization via Discrimination Tasks,arxiv:1901.08127,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1209.3745,Quantifying Contextuality,arxiv:1209.3745,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1307.7171,The Resource Theory of Stabilizer Computation,arxiv:1307.7171,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1210.4583,Everything You Always Wanted to Know About LOCC (But Were Afraid to Ask),arxiv:1210.4583,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1805.04045,Using and reusing coherence to realize quantum processes,arxiv:1805.04045,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:quant-ph/0612146,Quantifying Superposition,arxiv:quant-ph/0612146,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0804.0180,Transforming quantum operations: quantum supermaps,arxiv:0804.0180,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0710.5827,A reversible theory of entanglement and its relation to the second law,arxiv:0710.5827,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0711.0043,The resource theory of quantum reference frames: manipulations and monotones,arxiv:0711.0043,PHYSICS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2411.19308,Leveraging Hardware Power through Optimal Pulse Profiling for Each Qubit Pair,arxiv:2411.19308,HARDWARE_CONTROL,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2505.16891,"Quantum Compiler Design for Qubit Mapping and Routing: A Cross-Architectural Survey of Superconducting, Trapped-Ion, and Neutral Atom Systems",arxiv:2505.16891,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2106.06446,Optimal qubit assignment and routing via integer programming,arxiv:2106.06446,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2311.15123,Atomique: A Quantum Compiler for Reconfigurable Neutral Atom Arrays,arxiv:2311.15123,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2210.14368,High-fidelity trapped-ion qubit operations with scalable photonic modulators,arxiv:2210.14368,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2412.03443,BOSS: Blocking algorithm for optimizing shuttling scheduling in Ion Trap,arxiv:2412.03443,HARDWARE_CONTROL;SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2411.11784,Reuse-Aware Compilation for Zoned Quantum Architectures Based on Neutral Atoms,arxiv:2411.11784,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2010.15876,TILT: Achieving Higher Fidelity on a Trapped-Ion Linear-Tape Quantum Computing Architecture,arxiv:2010.15876,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2004.11205,Optimized Quantum Compilation for Near-Term Algorithms with OpenPulse,arxiv:2004.11205,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1510.05618,Integrated optical addressing of an ion qubit,arxiv:1510.05618,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2004.04706,Architecting Noisy Intermediate-Scale Trapped Ion Quantum Computers,arxiv:2004.04706,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2308.06428,QECC-Synth: A Layout Synthesizer for Quantum Error Correction Codes on Sparse Hardware Architectures,arxiv:2308.06428,HARDWARE_CONTROL;QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2005.12259,Time-Sliced Quantum Circuit Partitioning for Modular Architectures,arxiv:2005.12259,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2311.16190,Q-Pilot: Field Programmable Qubit Array Compilation with Flying Ancillas,arxiv:2311.16190,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2109.05309,ADAPT: Mitigating Idling Errors in Qubits via Adaptive Dynamical Decoupling,arxiv:2109.05309,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1902.01474,Optimized Compilation of Aggregated Instructions for Realistic Quantum Computers,arxiv:1902.01474,HARDWARE_CONTROL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2203.07205,Matching and maximum likelihood decoding of a multi-round subsystem quantum error correction experiment,arxiv:2203.07205,QEC_FTQC,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2507.03678,Awesome Quantum Computing Experiments: Benchmarking Experimental Progress Towards Fault-Tolerant Quantum Computation,arxiv:2507.03678,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2305.07072,Enabling Full-Stack Quantum Computing with Changeable Error-Corrected Qubits,arxiv:2305.07072,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2410.05202,Demonstrating real-time and low-latency quantum error correction with superconducting qubits,arxiv:2410.05202,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2102.06132,Exponential suppression of bit or phase flip errors with repetitive error correction,arxiv:2102.06132,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1108.5738,Fault-tolerant quantum computing with color codes,arxiv:1108.5738,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2209.08552,Parallel window decoding enables scalable fault tolerant quantum computation,arxiv:2209.08552,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2112.03708,Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code,arxiv:2112.03708,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2107.07505,Realization of real-time fault-tolerant quantum error correction,arxiv:2107.07505,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2009.07851,The XZZX Surface Code,arxiv:2009.07851,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1302.3428,Quantum Error Correction for Quantum Memories,arxiv:1302.3428,QEC_FTQC;STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1907.09528,Topological and subsystem codes on low-degree graphs with flag qubits,arxiv:1907.09528,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1912.09410,Repeated Quantum Error Detection in a Surface Code,arxiv:1912.09410,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1612.07330,Roads towards fault-tolerant universal quantum computation,arxiv:1612.07330,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2112.13505,Realization of an Error-Correcting Surface Code with Superconducting Qubits,arxiv:2112.13505,QEC_FTQC,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmid:39393398,Quantum algorithms for scientific computing.,pmid:39393398,ALGORITHMS,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2411.14931,Towards Variational Quantum Algorithms for generalized linear and nonlinear transport phenomena,arxiv:2411.14931,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1611.04471,Adiabatic Quantum Computing,arxiv:1611.04471,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1509.04279,The theory of variational hybrid quantum-classical algorithms,arxiv:1509.04279,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2003.06886,Hamiltonian Simulation Algorithms for Near-Term Quantum Hardware,arxiv:2003.06886,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2407.16363,Variational quantum algorithm based on Lagrange polynomial encoding to solve differential equations,arxiv:2407.16363,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2305.10310,QRAM: A Survey and Critique,arxiv:2305.10310,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1507.08969,Towards Practical Quantum Variational Algorithms,arxiv:1507.08969,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1610.06546,Hamiltonian Simulation by Qubitization,arxiv:1610.06546,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2407.02989,"Numerical solution of nonlinear Schr""odinger equation by a hybrid pseudospectral-variational quantum algorithm",arxiv:2407.02989,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2402.18619,Boundary Treatment for Variational Quantum Simulations of Partial Differential Equations on Quantum Computers,arxiv:2402.18619,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1304.3061,A variational eigenvalue solver on a quantum processor,arxiv:1304.3061,ALGORITHMS;SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0811.3171,Quantum algorithm for solving linear systems of equations,arxiv:0811.3171,ALGORITHMS;SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1803.11173,Barren plateaus in quantum neural network training landscapes,arxiv:1803.11173,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1804.03023,Variational ansatz-based quantum simulation of imaginary time evolution,arxiv:1804.03023,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2312.14904,Quantum algorithms for scientific computing,arxiv:2312.14904,ALGORITHMS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmid:36191113,The Dilemma of Quantum Neural Networks.,pmid:36191113,QML_QDL,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2307.00908,Quantum Machine Learning on Near-Term Quantum Devices: Current State of Supervised and Unsupervised Techniques for Real-World Applications,arxiv:2307.00908,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2511.15969,A Primer on Quantum Machine Learning,arxiv:2511.15969,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1810.03787,Quantum Convolutional Neural Networks,arxiv:1810.03787,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1803.07128,Quantum machine learning in feature Hilbert spaces,arxiv:1803.07128,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2604.06135,Shot-based quantum encoding: a data-loading paradigm for quantum neural networks,arxiv:2604.06135,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2501.07433,Equivalence between exponential concentration in quantum machine learning kernels and barren plateaus in variational algorithms,arxiv:2501.07433,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2106.04975,The dilemma of quantum neural networks,arxiv:2106.04975,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1409.7770,Entanglement-Based Machine Learning on a Quantum Computer,arxiv:1409.7770,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1512.06069,Demonstration of quantum advantage in machine learning,arxiv:1512.06069,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.03987,Double-bracket quantum algorithms for high-fidelity ground state preparation,arxiv:2408.03987,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2609.18347,Optical Quantum Computing,arxiv:2609.18347,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1601.02036,Quantum Boltzmann Machine,arxiv:1601.02036,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1704.05018,Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets,arxiv:1704.05018,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1410.1054,Experimental Realization of Quantum Artificial Intelligence,arxiv:1410.1054,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1409.3097,An introduction to quantum machine learning,arxiv:1409.3097,QML_QDL,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2205.04829,Software tool-set for automated quantum system identification and device bring up,arxiv:2205.04829,AI_FOR_QUANTUM,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2105.01063,Pulse-efficient circuit transpilation for quantum applications on cross-resonance-based hardware,arxiv:2105.01063,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2403.00275,Crosstalk-Robust Quantum Control in Multimode Bosonic Systems,arxiv:2403.00275,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2303.02410,Pulse variational quantum eigensolver on cross-resonance based hardware,arxiv:2303.02410,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2403.00532,Introduction to Theoretical and Experimental aspects of Quantum Optimal Control,arxiv:2403.00532,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2304.01756,Comparing planar quantum computing platforms at the quantum speed limit,arxiv:2304.01756,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2412.06623,Using optimal control to guide neural-network interpolation of continuously-parameterized gates,arxiv:2412.06623,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2110.05873,qopt: An experiment-oriented Qubit Simulation and Quantum Optimal Control Package,arxiv:2110.05873,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2201.05266,Model predictive control for robust quantum state preparation,arxiv:2201.05266,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2009.09866,"Integrated tool-set for Control, Calibration and Characterization of quantum devices applied to superconducting qubits",arxiv:2009.09866,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.10726,Quantum Artificial Intelligence: A Brief Survey,arxiv:2408.10726,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2503.11492,An automated geometric space curve approach for designing dynamically corrected gates,arxiv:2503.11492,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2412.17454,Sensitivity-Adapted Closed-Loop Optimization for High-Fidelity Controlled-Z Gates in Superconducting Qubits,arxiv:2412.17454,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2304.09297,Leakage in restless quantum gate calibration,arxiv:2304.09297,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1910.02061,Subsystem-based Approach to Scalable Quantum Optimal Control,arxiv:1910.02061,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1403.0035,Optimal quantum control using randomized benchmarking,arxiv:1403.0035,AI_FOR_QUANTUM,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2409.05835,End-to-End Quantum Simulation of a Chemical System,arxiv:2409.05835,SIMULATION,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:1902.02134,Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization,arxiv:1902.02134,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2402.12434,Utilizing Resource Estimation for the Development of Quantum Computing Applications,arxiv:2402.12434,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2506.22408,Quantum-Classical Auxiliary Field Quantum Monte Carlo with Matchgate Shadows on Trapped Ion Quantum Computers,arxiv:2506.22408,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2508.19160,Architecting Distributed Quantum Computers: Design Insights from Resource Estimation,arxiv:2508.19160,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1912.10063,Machine learning logical gates for quantum error correction,arxiv:1912.10063,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1202.1852,Strong Resilience of Topological Codes to Depolarization,arxiv:1202.1852,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2312.03982,Logical quantum processor based on reconfigurable atom arrays,arxiv:2312.03982,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2306.16608,Demonstrating Bayesian Quantum Phase Estimation with Quantum Error Detection,arxiv:2306.16608,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1111.4022,Surface code quantum computing by lattice surgery,arxiv:1111.4022,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.13687,Quantum error correction below the surface code threshold,arxiv:2408.13687,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2503.12869,Quantum error detection in qubit-resonator star architecture,arxiv:2503.12869,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2412.07670,Fault-Tolerant Operation and Materials Science with Neutral Atom Logical Qubits,arxiv:2412.07670,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2411.11822,Fault-tolerant quantum computation with a neutral atom processor,arxiv:2411.11822,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1006.1362,A renormalization group decoding algorithm for topological quantum codes,arxiv:1006.1362,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1106.2190,Fault-tolerant ancilla preparation and noise threshold lower bounds for the 23-qubit Golay code,arxiv:1106.2190,SIMULATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2604.05599,PQC-Enhanced QKD Networks: A Layered Approach,arxiv:2604.05599,QKD_SECURITY,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2503.17011,Privacy Enhanced QKD Networks: Zero Trust Relay Architecture based on Homomorphic Encryption,arxiv:2503.17011,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:quant-ph/0701168,Using quantum key distribution for cryptographic purposes: a survey,arxiv:quant-ph/0701168,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2608.17539,Software Defined Networks Key Relay for Large-Scale Quantum Key Distribution Networks,arxiv:2608.17539,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2210.01636,Long-Range QKD without Trusted Nodes is Not Possible with Current Technology,arxiv:2210.01636,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmcid:PMC11183246,Optimal key forwarding strategy in QKD behaviours.,pmcid:PMC11183246,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2304.04585,Deploying hybrid quantum-secured infrastructure for applications: When quantum and post-quantum can work together,arxiv:2304.04585,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmcid:PMC13297652,Topology-Oblivious Random-Walk Key Relaying in Quantum Key Distribution Networks.,pmcid:PMC13297652,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2404.08231,Evaluation Framework for Quantum Security Risk Assessment: A Comprehensive Strategy for Quantum-Safe Transition,arxiv:2404.08231,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmcid:PMC12602569,Quantum-safe hybrid key exchanges with KEM-based authentication.,pmcid:PMC12602569,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmid:37295084,Telecom-Wavelength Quantum Repeater Node Based on a Trapped-Ion Processor.,pmid:37295084,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2307.06520,A Framework for Migrating to Post-Quantum Cryptography: Security Dependency Analysis and Case Studies,arxiv:2307.06520,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2212.02626,A Generic Methodology for the Modular Verification of Security Protocol Implementations (extended version),arxiv:2212.02626,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2305.08158,Automorphisms of the Supersingular Isogeny Graph,arxiv:2305.08158,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2308.13913,Spectral Theory of Isogeny Graphs,arxiv:2308.13913,QKD_SECURITY,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2401.13658,Quantum sensing: Beyond the classical limits of precision,arxiv:2401.13658,SENSING,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:1811.01969,Advances in Photonic Quantum Sensing,arxiv:1811.01969,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.15323,Review: Quantum Metrology and Sensing with Many-Body Systems,arxiv:2408.15323,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2212.08190,Entanglement-assisted detection of fading targets via correlation-to-coherence conversion,arxiv:2212.08190,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2008.02728,Quantum sensing of open systems: Estimation of damping constants and temperature,arxiv:2008.02728,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2110.07805,Quantum Fisher Information Perspective on Sensing in Anti-PT Symmetric Systems,arxiv:2110.07805,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2012.01525,Quantum Plasmonic Sensors,arxiv:2012.01525,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2201.08902,Transmission Estimation at the Fundamental Quantum Cram'er-Rao Bound with Macroscopic Quantum Light,arxiv:2201.08902,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1611.02427,Quantum sensing,arxiv:1611.02427,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1907.06628,A Geometric Perspective on Quantum Parameter Estimation,arxiv:1907.06628,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2506.07965,High resolution quantum enhanced phase imaging of cells,arxiv:2506.07965,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2203.11436,Evaluating the quantum Ziv-Zakai bound in noisy environments,arxiv:2203.11436,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2310.06142,Quantum advantage of time-reversed ancilla-based metrology of absorption parameters,arxiv:2310.06142,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.12016,Quantum radar with unreflected photons,arxiv:2408.12016,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1901.02994,Optimal measurements for quantum fidelity between Gaussian states and its relevance to quantum metrology,arxiv:1901.02994,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2203.00052,Gaussian quantum estimation of the lossy parameter in a thermal environment,arxiv:2203.00052,SENSING,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2510.20128,A Full Stack Framework for High Performance Quantum-Classical Computing,arxiv:2510.20128,SOFTWARE,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2505.09036,Hardware-aware Compilation for Chip-to-Chip Coupler-Connected Modular Quantum Systems,arxiv:2505.09036,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2410.09326,QOPS: A Compiler Framework for Quantum Circuit Simulation Acceleration with Profile Guided Optimizations,arxiv:2410.09326,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2510.08894,Gate Teleportation vs Circuit Cutting in Distributed Quantum Computing,arxiv:2510.08894,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2509.04955,Scalable parallel simulation of quantum circuits on CPU and GPU systems,arxiv:2509.04955,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2301.13170,Hamiltonian-Oriented Homotopy QAOA,arxiv:2301.13170,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2311.06588,Quantum computation with logical gates between hot systems,arxiv:2311.06588,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1010.5022,Layered architecture for quantum computing,arxiv:1010.5022,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1411.4028,A Quantum Approximate Optimization Algorithm,arxiv:1411.4028,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2305.17027,Robotic vectorial field alignment for spin-based quantum sensors,arxiv:2305.17027,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1506.01396,Trading classical and quantum computational resources,arxiv:1506.01396,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2402.17833,Combining quantum processors with real-time classical communication,arxiv:2402.17833,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1001.2335,Measuring Renyi Entanglement Entropy with Quantum Monte Carlo,arxiv:1001.2335,SOFTWARE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2203.01622,Towards European Standards for Quantum Technologies,arxiv:2203.01622,STANDARDS;TRANSLATION,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2507.08102,Photonic quantum information with time-bins: Principles and applications,arxiv:2507.08102,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1712.09722,Satellite-Based Continuous-Variable Quantum Communications: State-of-the-Art and a Predictive Outlook,arxiv:1712.09722,TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1609.09184,Quantum Secure Direct Communication with Quantum Memory,arxiv:1609.09184,TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1312.4104,High-rate quantum cryptography in untrusted networks,arxiv:1312.4104,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1903.09778,A Link Layer Protocol for Quantum Networks,arxiv:1903.09778,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1102.2318,Advances in Quantum Metrology,arxiv:1102.2318,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0705.4165,Entanglement purification and quantum error correction,arxiv:0705.4165,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1508.00442,"Training Schr""odinger's cat: quantum optimal control",arxiv:1508.00442,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1906.01645,Advances in Quantum Cryptography,arxiv:1906.01645,TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1712.03773,The European Quantum Technologies Roadmap,arxiv:1712.03773,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1910.02894,Challenges and Opportunities of Near-Term Quantum Computing Systems,arxiv:1910.02894,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2203.05844,Resource Allocation in Quantum Networks for Distributed Quantum Computing,arxiv:2203.05844,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2408.10994,Microsatellite-based real-time quantum key distribution,arxiv:2408.10994,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1908.04231,Analyzing the structure of basic quantum knowledge for instruction,arxiv:1908.04231,STANDARDS;TRANSLATION,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2503.04905,Systematic benchmarking of quantum computers: status and recommendations,arxiv:2503.04905,EVIDENCE,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2603.08680,Metriq: A Collaborative Platform for Benchmarking Quantum Computers,arxiv:2603.08680,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2504.09813,A Practical Framework for Assessing the Performance of Observable Estimation in Quantum Simulation,arxiv:2504.09813,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2512.19665,QuSquare: Scalable Quality-Oriented Benchmark Suite for Pre-Fault-Tolerant Quantum Devices,arxiv:2512.19665,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2110.13178,Estimating gate-set properties from random sequences,arxiv:2110.13178,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0707.0963,Randomized Benchmarking of Quantum Gates,arxiv:0707.0963,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2503.16383,"Quantum Characterization, Verification, and Validation",arxiv:2503.16383,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2405.01378,Benchmarking Quantum Annealers with Near-Optimal Minor-Embedded Instances,arxiv:2405.01378,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2508.05754,Benchmarking quantum computers with any quantum algorithm,arxiv:2508.05754,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2512.19413,Clifford Volume and Free Fermion Volume: Complementary Scalable Benchmarks for Quantum Computers,arxiv:2512.19413,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2504.12575,Featuremetric benchmarking: Quantum computer benchmarks based on circuit features,arxiv:2504.12575,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1203.4550,Efficient measurement of quantum gate error by interleaved randomized benchmarking,arxiv:1203.4550,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1104.4695,Direct Fidelity Estimation from Few Pauli Measurements,arxiv:1104.4695,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2302.00639,Extending the Q-score to an Application-level Quantum Metric Framework,arxiv:2302.00639,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1007.2648,Simulating chemistry using quantum computers,arxiv:1007.2648,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1501.01353,NMR quantum information processing,arxiv:1501.01353,EVIDENCE,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2512.13548,Tensor Network Formulation of Dequantized Algorithms for Ground State Energy Estimation,arxiv:2512.13548,CLASSICAL_FRONTIER,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2409.04161,Classical Algorithms for Hamiltonian Dynamics Mean Value and Guided Local Hamiltonian Problem,arxiv:2409.04161,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2405.03754,Early Fault-Tolerant Quantum Algorithms in Practice: Application to Ground-State Energy Estimation,arxiv:2405.03754,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2404.10223,A quantum eigenvalue solver based on tensor networks,arxiv:2404.10223,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2410.21833,Classical Algorithms for Constant Approximation of the Ground State Energy of Local Hamiltonians,arxiv:2410.21833,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2502.02139,Fault-tolerant quantum algorithms for quantum molecular systems: A survey,arxiv:2502.02139,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2402.01013,Quantum Multiple Eigenvalue Gaussian filtered Search: an efficient and versatile quantum phase estimation method,arxiv:2402.01013,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2211.09133,On the complexity of implementing Trotter steps,arxiv:2211.09133,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2410.05369,Error mitigation and circuit division for early fault-tolerant quantum phase estimation,arxiv:2410.05369,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2507.23716,Sandwich test for Quantum Phase Estimation,arxiv:2507.23716,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2603.22778,Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tolerant Regime,arxiv:2603.22778,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2302.01873,Qubit-Efficient Randomized Quantum Algorithms for Linear Algebra,arxiv:2302.01873,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2303.11204,Ground state preparation with shallow variational warm-start,arxiv:2303.11204,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2603.05475,Low-depth amplitude estimation via statistical eigengap estimation,arxiv:2603.05475,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2411.16163,A Dequantized Algorithm for the Guided Local Hamiltonian Problem,arxiv:2411.16163,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2302.02454,On low-depth algorithms for quantum phase estimation,arxiv:2302.02454,CLASSICAL_FRONTIER,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2409.04955,Quantum Geometric Machine Learning,arxiv:2409.04955,MATH,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:2404.02358,Solving the KP problem with the Global Cartan Decomposition,arxiv:2404.02358,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2406.04418,Geometric Quantum Machine Learning with Horizontal Quantum Gates,arxiv:2406.04418,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2210.07980,Representation Theory for Geometric Quantum Machine Learning,arxiv:2210.07980,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1711.01053,Shadow Tomography of Quantum States,arxiv:1711.01053,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1811.11184,Evaluating analytic gradients on quantum hardware,arxiv:1811.11184,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1909.05826,A chain rule for the quantum relative entropy,arxiv:1909.05826,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1906.11442,The Choi-Jamiolkowski isomorphism and covariant quantum channels,arxiv:1906.11442,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1210.0736,Quantum Computation and Quantum Information,arxiv:1210.0736,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1011.3245,The Computational Complexity of Linear Optics,arxiv:1011.3245,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2005.04553,Application of quantum Pinsker inequality to quantum communications,arxiv:2005.04553,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2402.08060,Information gain and measurement disturbance for quantum agents,arxiv:2402.08060,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2005.03137,A Gentle Introduction to Quantum Computing Algorithms with Applications to Universal Prediction,arxiv:2005.03137,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2107.01429,QKSA: Quantum Knowledge Seeking Agent,arxiv:2107.01429,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0810.3828,Quantum reinforcement learning,arxiv:0810.3828,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2211.03464,A Survey on Quantum Reinforcement Learning,arxiv:2211.03464,MATH,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2602.08472,A building block of quantum repeaters for scalable quantum networks,arxiv:2602.08472,NETWORKS,FIRECRAWL_SEED_V1,UNVERIFIED_DISCOVERY_SEED,
+arxiv:1712.07567,Deterministic delivery of remote entanglement on a quantum network,arxiv:1712.07567,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2208.14907,Entanglement of trapped-ion qubits separated by 230 meters,arxiv:2208.14907,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0806.4195,The Quantum Internet,arxiv:0806.4195,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1310.6045,A quantum network of clocks,arxiv:1310.6045,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2101.05097,Telecom-heralded entanglement between remote multimode solid-state quantum memories,arxiv:2101.05097,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1212.6136,Heralded entanglement between solid-state qubits separated by 3 meters,arxiv:1212.6136,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2111.15526,Entangling single atoms over 33 km telecom fibre,arxiv:2111.15526,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1903.11284,Entanglement of two quantum memories via fibers over dozens of kilometres,arxiv:1903.11284,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0807.5064,A millisecond quantum memory for scalable quantum networks,arxiv:0807.5064,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1911.10841,"High-rate, high-fidelity entanglement of qubits across an elementary quantum network",arxiv:1911.10841,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:1707.07267,Experimental realization of a multiplexed quantum memory with 225 individually accessible memory cells,arxiv:1707.07267,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2101.04945,Heralded entanglement distribution between two absorptive quantum memories,arxiv:2101.04945,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+pmcid:PMC11524177,Metropolitan-scale heralded entanglement of solid-state qubits.,pmcid:PMC11524177,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2602.09596,Device-independent quantum key distribution over 100 km with single atoms,arxiv:2602.09596,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:0803.1810,Experimental demonstration of a BDCZ quantum repeater node,arxiv:0803.1810,NETWORKS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2208.08249,"The Future Quantum Workforce: Competences, Requirements and Forecasts",arxiv:2208.08249,STANDARDS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2010.13778,Achieving a quantum smart workforce,arxiv:2010.13778,STANDARDS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True
+arxiv:2006.16444,Preparing for the quantum revolution -- what is the role of higher education?,arxiv:2006.16444,STANDARDS,FIRECRAWL_SIMILAR_V1,UNVERIFIED_DISCOVERY_NODE,True

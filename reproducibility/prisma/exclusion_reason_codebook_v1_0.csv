@@ -1,0 +1,19 @@
+﻿reason_code,stage,definition,final_exclusion,reviewer_note_required
+DUPLICATE_WORK_FAMILY,DEDUPLICATION,Duplicate metadata/query hit for the same work family,YES,YES
+SUPERSEDED_VERSION,DEDUPLICATION,Earlier version is superseded and supplies no distinct needed evidence,YES_AFTER_REVIEW,YES
+METADATA_IDENTITY_MISMATCH,IDENTITY,"DOI/identifier conflicts with title, year, or work identity",YES_AFTER_REVIEW,YES
+VENUE_Q3_Q4,VENUE,SJR 2024 Q3/Q4 journal; ineligible for the central reference core,YES_AFTER_REVIEW,YES
+NON_TOP_CONFERENCE,VENUE,Conference is not on the verified flagship/top-conference allowlist,YES_AFTER_REVIEW,YES
+VENUE_QUALITY_UNRESOLVED,VENUE,Ranking year/source or flagship status cannot be resolved,NO_DEFER,YES
+OUT_OF_SCOPE_TOPIC,TITLE_ABSTRACT,Does not address a registered quantum or math-to-quantum question,YES_AFTER_REVIEW,YES
+FOUNDATIONAL_BRIDGE_NOT_ESTABLISHED,FULLTEXT,Non-quantum foundation lacks a documented bridge to a registered quantum layer,YES_AFTER_REVIEW,YES
+ABSTRACT_UNAVAILABLE,TITLE_ABSTRACT,Abstract absent; requires full text or manual metadata route,NO_DEFER,YES
+NO_LEGAL_FULLTEXT,FULLTEXT,No legal readable full text obtained by the freeze date,NO_DEFER_OR_REPORT,YES
+PDF_PARSE_OR_OCR_REQUIRED,FULLTEXT,PDF cannot yet be reliably parsed,NO_DEFER,YES
+NO_DIRECT_SEMANTIC_SUPPORT,SEMANTIC,Full text does not directly support the coded proposition,YES_FOR_THAT_CLAIM,YES
+SECONDARY_WHEN_PRIMARY_REQUIRED,SEMANTIC,Secondary source proposed for a claim requiring inspectable primary evidence,YES_FOR_THAT_CLAIM,YES
+INCOMPARABLE_SETTING,SYNTHESIS,"Assumptions, resources, dataset, hardware, or comparator are incompatible",YES_FOR_POOLED_COMPARISON,YES
+RETRACTION_OR_MATERIAL_CORRECTION,SEMANTIC,Retraction or material correction invalidates intended use,YES_AFTER_REVIEW,YES
+INSUFFICIENT_METHOD_DETAIL,SEMANTIC,Method/evidence is too underspecified for intended technical claim,YES_FOR_THAT_CLAIM,YES
+INTERNAL_OR_PRIVATE_ARTIFACT,PUBLIC_OUTPUT,Unpublished internal roadmap/IP artifact cannot be cited or disclosed publicly,YES_PUBLIC_ONLY,YES
+FOUNDATIONAL_CONTEXT_ONLY,FINAL_ROLE,"Valid source retained as context, not central evidence",NO_ROLE_CHANGE,YES

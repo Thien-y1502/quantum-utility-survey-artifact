@@ -1,0 +1,13 @@
+stage_order,node_type,label,count,detail
+1,main,Identification rows,3041,Searches and local-library indexing
+2,main,Global merge pool,2800,241 within-source repeats consolidated
+3,main,Unique work families,2558,242 exact duplicates merged
+4,main,Map-level screening,2558,600 two AI passes; 1958 automation map
+4,excl,Map-level exclusions,327,Excluded during map screening
+5,main,Map-retained families,2231,2193 direct + 38 bridge
+5,excl,Not prioritized,1931,Retained in map only; outside central full-text queue
+6,main,Prioritized for full text,300,Priority full-text queue
+6,excl,Unavailable or deferred,167,Grouped unresolved access/deferral disposition
+7,main,Full-text assessed,133,Source-level full-text assessment
+7,excl,Excluded after full text,1,Excluded during source assessment
+8,final,Central synthesis corpus,132,6 anchor; 59 core-candidate; 67 context

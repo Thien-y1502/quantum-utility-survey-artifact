@@ -1,0 +1,183 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Universal pathwise complete positivity for the autonomous linear geometric rough equation is equivalent to a CP-semigroup drift plus rough directions in the lineality of the CP-generator cone.",
+      "type": "theoretical",
+      "status": "DERIVED",
+      "scope": "M_d(C), bounded autonomous linear superoperators, 2 <= p < 3, every geometric rough driver, CP for every propagator increment.",
+      "assumptions": ["A1", "A2", "A3", "A4", "A5", "A6"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/22_internal_paper01_proof_equivalence_audit_v0_1.md#3", "strength": "PROOF_COHERENT_PENDING_FORMAL_DETAILS"},
+        {"type": "theorem", "ref": "P41+P39+P35", "strength": "PRIOR_RESULTS_JOINTLY_SUPPORT_SPECIALIZATION"}
+      ],
+      "contradicting_evidence": ["The result is a finite-dimensional specialization/corollary of established RDE invariance, CP-generator structure, and CP-inverse classifications; standalone novelty does not survive."],
+      "uncertainty": "Correctness is coherent at review level, but Choi-vectorization, differentiable phase selection, and the exact drift-augmented Ito-Lyons theorem must be formalized. Novelty is not supported.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["first universal rough quantum theory", "proved classification", "all quantum dynamics"]
+    },
+    {
+      "id": "C2",
+      "text": "The lineality of the finite-dimensional CP-semigroup generator cone consists exactly of congruence generators A_K(X)=KX+XK^dagger.",
+      "type": "theoretical",
+      "status": "DERIVED",
+      "scope": "Full matrix algebra M_d(C), norm-continuous semigroups, CP inverse in both time directions.",
+      "assumptions": ["A1", "A7"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#3", "strength": "DIRECT_PENDING_FORMALIZATION"},
+        {"type": "theorem", "ref": "P39", "strength": "PRIMARY_CP_INVERSE_CLASSIFICATION"},
+        {"type": "derivation", "ref": "research/22_internal_paper01_proof_equivalence_audit_v0_1.md#3", "strength": "EQUIVALENCE_AUDITED"}
+      ],
+      "contradicting_evidence": ["Equivalent CP-inverse structure is established prior art; this lemma is not a new characterization."],
+      "uncertainty": "The Kraus/Choi-rank proof route is complete at sandbox level; phase differentiability remains a formal write-up obligation rather than a novelty question.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["new characterization of reversible CP maps"]
+    },
+    {
+      "id": "C3",
+      "text": "Under the universal pathwise CPTP requirement, every signed rough direction is Hamiltonian.",
+      "type": "theoretical",
+      "status": "DERIVED",
+      "scope": "Conditional on C1 and C2; finite-dimensional full matrix algebra and universal geometric rough drivers.",
+      "assumptions": ["A1", "A2", "A3", "A4", "A5", "A7"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#5", "strength": "CONDITIONAL"},
+        {"type": "theorem", "ref": "P46", "strength": "PRIOR_LIE_WEDGE_EDGE_RESULT"}
+      ],
+      "contradicting_evidence": ["The Hamiltonian edge is already present in GKSL Lie-wedge literature; no standalone novelty remains."],
+      "uncertainty": "The trace-annihilation calculation is direct and the prior edge classification is known; formal scope is finite-dimensional, autonomous, and universal over signed drivers.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["all noisy quantum trajectories are Hamiltonian"]
+    },
+    {
+      "id": "C4",
+      "text": "A nonzero amplitude-damping dissipator cannot be used as an unrestricted signed rough direction while retaining complete positivity for both signs.",
+      "type": "theoretical",
+      "status": "DERIVED",
+      "scope": "Qubit amplitude-damping counterexample at finite backward parameter -0.2; not yet a general theorem for every dissipator.",
+      "assumptions": ["A1", "A4", "A5"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#6", "strength": "CLOSED_FORM_COUNTEREXAMPLE"},
+        {"type": "experiment", "ref": "work/paper01_proof_sandbox.py:signed_dissipator", "strength": "NUMERICAL_CONSISTENCY"}
+      ],
+      "contradicting_evidence": [],
+      "uncertainty": "The qubit instance is exact; extension from this counterexample to a general dissipator theorem still depends on the edge classification.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["no dissipative rough model can ever be physical"]
+    },
+    {
+      "id": "C5",
+      "text": "For two noncommuting qubit Hamiltonian rough directions, a sequence of first-level paths converging uniformly to zero can converge to a channel separated from identity by at least 2 sin(1/2) in diamond norm.",
+      "type": "theoretical",
+      "status": "DERIVED",
+      "scope": "The specified repeated rectangular-loop construction with canonical geometric lifts and fixed total signed area.",
+      "assumptions": ["A1", "A2", "A3", "A4"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#8", "strength": "DIRECT_PENDING_REMAINDER_CHECK"},
+        {"type": "experiment", "ref": "work/paper01_proof_sandbox.py:vanishing_amplitude_fixed_area_loops", "strength": "NUMERICAL_CONSISTENCY"}
+      ],
+      "contradicting_evidence": ["P42 gives an exact generic Lie-bracket characterization of when antisymmetric area is irrelevant, so only the quantum operational witness remains distinct."],
+      "uncertainty": "BCH remainder, lift convention, and left-composition sign require formal verification. The explicit qubit diamond lower bound is retained, but generic area-necessity novelty is lost.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["first proof that quantum systems depend on path ordering", "full diamond distance equality"]
+    },
+    {
+      "id": "C6",
+      "text": "The rough propagator solution map is locally Lipschitz directly in diamond norm on bounded rough-path sets.",
+      "type": "robustness_generalization",
+      "status": "DERIVED",
+      "scope": "Finite-dimensional bounded autonomous coefficients and geometric rough paths; the constant is local and not yet made explicit.",
+      "assumptions": ["A1", "A2", "A3", "A6"],
+      "evidence": [{"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#9", "strength": "DIRECT_CONDITIONAL_ON_STANDARD_ITO_LYONS_THEOREM"}],
+      "contradicting_evidence": ["The continuity statement is a standard finite-dimensional Ito-Lyons application; no independent novelty was found."],
+      "uncertainty": "The direct Banach-space argument is clear, but an explicit useful constant and long-time/stiff scaling remain unproved.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["dimension-free stability", "explicit tight constant", "certified robust quantum dynamics"]
+    },
+    {
+      "id": "C7",
+      "text": "A drift-split log-signature step built from a CP drift and congruence-edge Lie polynomial is exactly CP in exact arithmetic, and is CPTP when the drift is trace preserving and the rough directions are Hamiltonian.",
+      "type": "algorithmic",
+      "status": "DERIVED",
+      "scope": "Finite-dimensional exact matrix exponentials, geometric rough-only log factor, drift splitting, and no unrestricted high-order convergence claim.",
+      "assumptions": ["A1", "A2", "A3", "A7", "A8"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#10", "strength": "DIRECT_CONDITIONAL"},
+        {"type": "experiment", "ref": "work/paper01_proof_sandbox.py:structure_preserving_split", "strength": "NUMERICAL_CONSISTENCY"},
+        {"type": "derivation", "ref": "research/23_internal_paper01_convergence_cost_audit_v0_1.md#2", "strength": "BOUNDED_PHYSICALITY_AND_ORDER_AUDIT"},
+        {"type": "experiment", "ref": "work/paper01_convergence_cost_sandbox.py", "strength": "EXPLORATORY_CONSISTENCY_AND_NEGATIVE_CONTROL"}
+      ],
+      "contradicting_evidence": ["A joint time-rough degree-two exponential produced minimum Choi eigenvalue -0.0308334691 in the constructed stress test; dropping cross terms preserves CP but creates an order ceiling. High-order CPTP competitors P44-P45 already exist."],
+      "uncertainty": "Exact-arithmetic split physicality is established. Finite-precision guarantees, a sharp convergence theorem, matched-cost performance, and novelty are not established.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["new log-ODE method", "superior solver", "hardware-ready"]
+    },
+    {
+      "id": "C8",
+      "text": "The structure-preserving method has competitive accuracy-cost tradeoffs against the closest CP/CPTP and standard log-ODE baselines.",
+      "type": "comparative",
+      "status": "UNVERIFIED",
+      "scope": "No experiment contract has been frozen and no matched-budget comparison has been executed.",
+      "assumptions": ["A8"],
+      "evidence": [],
+      "contradicting_evidence": ["No matched-budget benchmark was executed; current analytic audit identifies signature feature growth, dense-superoperator cost, and an order ceiling, while P44-P45 provide high-order CPTP competitors."],
+      "uncertainty": "Unsupported and currently disfavored; exploratory timings and one driver realization cannot establish competitiveness.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["outperforms", "more efficient", "state of the art"]
+    },
+    {
+      "id": "C9",
+      "text": "Pathwise complete positivity alone defines a normalized physical quantum instrument for arbitrary colored or non-semimartingale rough records.",
+      "type": "theoretical",
+      "status": "REJECTED",
+      "scope": "Arbitrary colored, fractional, or non-semimartingale drivers without a specified law and martingale normalization.",
+      "assumptions": ["A9"],
+      "evidence": [],
+      "contradicting_evidence": ["Quantum filtering requires a physical probability/change-of-measure construction; non-Markovian trajectory interpretation has known no-go boundaries."],
+      "uncertainty": "The broad claim is invalid; restricted driver-law theorems remain possible.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["physical fractional-Brownian measurement theory", "arbitrary non-Markovian quantum trajectories"]
+    },
+    {
+      "id": "C10",
+      "text": "The coupled theorem stack is novel and significant enough to seed a top-venue Paper 01.",
+      "type": "novelty_positioning",
+      "status": "REJECTED",
+      "scope": "Current coupled stack after a 46-work ledger, 14-seed forward/backward snowballing, proof-equivalence audit, convergence-cost analysis, and two final red-team passes.",
+      "assumptions": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9"],
+      "evidence": [],
+      "contradicting_evidence": ["T1 is a specialization/corollary, T2 has a Lie-wedge collision, generic T3 is directly covered by P42, T4 is standard, T5 lacks competitive evidence and faces an order-physicality obstruction, and T7 is a synthesis."],
+      "uncertainty": "The rejection applies to this coupled stack as Paper 01, not to every future redesign built from the preserved obstruction evidence.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["breakthrough", "first in the world", "top-journal ready", "submission ready"]
+    },
+    {
+      "id": "C11",
+      "text": "For Hamiltonian rough directions driven by a continuous semimartingale, the symmetric second-level covariance induces a GKSL correction with Kossakowski matrix Q, while antisymmetric area induces a reversible commutator direction.",
+      "type": "mechanism",
+      "status": "DERIVED",
+      "scope": "Finite-dimensional Stratonovich/geometric equation, real symmetric positive-semidefinite covariance Q, and Hamiltonian congruence directions.",
+      "assumptions": ["A1", "A2", "A3", "A10"],
+      "evidence": [
+        {"type": "derivation", "ref": "research/21_internal_paper01_theory_sandbox_v0_1.md#12", "strength": "DIRECT_ALGEBRAIC"},
+        {"type": "experiment", "ref": "work/paper01_proof_sandbox.py:second_level_dictionary", "strength": "NUMERICAL_CONSISTENCY_AND_NEGATIVE_CONTROL"}
+      ],
+      "contradicting_evidence": ["The constituent Ito-Stratonovich, random-Hamiltonian, Kossakowski-positivity, and area-commutator mechanisms are established; only a synthesis remains."],
+      "uncertainty": "The algebra is direct and retained as a dictionary, but standalone novelty is not supported.",
+      "manuscript_allowed": false,
+      "allowed_sections": [],
+      "stronger_prohibited_wording": ["new derivation of Lindblad dynamics", "all quantum dissipation is rough covariance", "novel Kossakowski theory"]
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+[
+  {
+    "source_id": "1",
+    "cite_key": "r001_Barral2025_Review",
+    "title": "Review of Distributed Quantum Computing: From single QPU to High Performance Quantum Computing",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, hardware and control, quantum networks, software and compilers, standards and certification"
+  },
+  {
+    "source_id": "2",
+    "cite_key": "r002_Gill2022_Quantum",
+    "title": "Quantum computing: A taxonomy, systematic review and future directions",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, hardware and control, quantum networks, quantum simulation, software and compilers, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "3",
+    "cite_key": "r003_Pirandola2020_Advances",
+    "title": "Advances in quantum cryptography",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "4",
+    "cite_key": "r004_Cerezo2021_Variational",
+    "title": "Variational quantum algorithms",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "5",
+    "cite_key": "r005_Cerezo2022_Challenges",
+    "title": "Challenges and opportunities in quantum machine learning",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL, quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "6",
+    "cite_key": "r006_Herman2023_Quantum",
+    "title": "Quantum computing for finance",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, algorithms and complexity, classical frontier, evidence and benchmarking, QML and QDL, quantum simulation, software and compilers, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "7",
+    "cite_key": "r007_Alexeev2025_Artificial",
+    "title": "Artificial intelligence for quantum computing",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, classical frontier, evidence and benchmarking, QEC and FTQC, QML and QDL, quantum simulation, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "8",
+    "cite_key": "r008_Source2025_Quantum",
+    "title": "Quantum error correction below the surface code threshold",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "AI for Quantum, QEC and FTQC, QML and QDL"
+  },
+  {
+    "source_id": "9",
+    "cite_key": "r009_Dunjko2018_Machine",
+    "title": "Machine learning and artificial intelligence in the quantum domain: a review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "10",
+    "cite_key": "r010_FernandezCarames2020_Towards",
+    "title": "Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Computing Attacks",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+  },
+  {
+    "source_id": "12",
+    "cite_key": "r012_Cacciapuoti2020_Entanglement",
+    "title": "When Entanglement Meets Classical Communications: Quantum Teleportation for the Quantum Internet",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+  },
+  {
+    "source_id": "13",
+    "cite_key": "r013_Blekos2024_review",
+    "title": "A review on Quantum Approximate Optimization Algorithm and Variants",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "14",
+    "cite_key": "r014_Murillo2025_Quantum",
+    "title": "Quantum Software Engineering: Roadmap and Challenges Ahead",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+  },
+  {
+    "source_id": "15",
+    "cite_key": "r015_FernandezCarames2020_PreQuantum",
+    "title": "From Pre-Quantum to Post-Quantum IoT Security: A Survey on Quantum-Resistant Cryptosystems for the Internet of Things",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+  },
+  {
+    "source_id": "18",
+    "cite_key": "r018_Sidhu2021_Advances",
+    "title": "Advances in space quantum communications",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+  },
+  {
+    "source_id": "19",
+    "cite_key": "r019_Hempel2018_Quantum",
+    "title": "Quantum Chemistry Calculations on a Trapped-Ion Quantum Simulator",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, hardware and control, quantum simulation, software and compilers, applications and translation"
+  },
+  {
+    "source_id": "21",
+    "cite_key": "r021_Bluvstein2024_Logical",
+    "title": "Logical quantum processor based on reconfigurable atom arrays",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "hardware and control, QEC and FTQC"
+  },
+  {
+    "source_id": "24",
+    "cite_key": "r024_Benedetti2019_Parameterized",
+    "title": "Parameterized quantum circuits as machine learning models",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "26",
+    "cite_key": "r026_Sajjan2022_Quantum",
+    "title": "Quantum machine learning for chemistry and physics",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "29",
+    "cite_key": "r029_Krantz2019_quantum",
+    "title": "A quantum engineer's guide to superconducting qubits",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "30",
+    "cite_key": "r030_Long2025_Hybrid",
+    "title": "Hybrid quantum-classical-quantum convolutional neural networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, QEC and FTQC, QML and QDL, software and compilers"
+  },
+  {
+    "source_id": "31",
+    "cite_key": "r031_Su2021_FaultTolerant",
+    "title": "Fault-Tolerant Quantum Simulations of Chemistry in First Quantization",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, QEC and FTQC, software and compilers"
+  },
+  {
+    "source_id": "32",
+    "cite_key": "r032_Luo2023_Recent",
+    "title": "Quantum photonic chips for quantum communication and internet",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control, quantum networks"
+  },
+  {
+    "source_id": "33",
+    "cite_key": "r033_Broadbent2016_Quantum",
+    "title": "Quantum cryptography beyond quantum key distribution",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "35",
+    "cite_key": "r035_Krelina2021_Quantum",
+    "title": "Quantum technology for military applications",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, standards and certification"
+  },
+  {
+    "source_id": "36",
+    "cite_key": "r036_Ciliberto2018_Quantum",
+    "title": "Quantum machine learning: a classical perspective",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+  },
+  {
+    "source_id": "37",
+    "cite_key": "r037_Bravyi2024_Highthreshold",
+    "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "38",
+    "cite_key": "r038_Bourassa2021_Blueprint",
+    "title": "Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "39",
+    "cite_key": "r039_Xu2020_Secure",
+    "title": "Secure quantum key distribution with realistic devices",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "40",
+    "cite_key": "r040_Chamberland2022_Building",
+    "title": "Building a Fault-Tolerant Quantum Computer Using Concatenated Cat Codes",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "41",
+    "cite_key": "r041_Lodahl2017_Chiral",
+    "title": "Chiral quantum optics",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "42",
+    "cite_key": "r042_Katabarwa2024_Early",
+    "title": "Early Fault-Tolerant Quantum Computing",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "43",
+    "cite_key": "r043_Slussarenko2019_Photonic",
+    "title": "Photonic quantum information processing: A concise review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "45",
+    "cite_key": "r045_Azuma2023_Quantum",
+    "title": "Quantum repeaters: From quantum networks to the quantum internet",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "46",
+    "cite_key": "r046_Schuld2022_Quantum",
+    "title": "Reframing utility goals for quantum machine learning",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL, quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "47",
+    "cite_key": "r047_Modi2012_classicalquantum",
+    "title": "The classical-quantum boundary for correlations: Discord and related measures",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "49",
+    "cite_key": "r049_Yarkoni2022_Quantum",
+    "title": "Quantum annealing for industry applications: introduction and review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "50",
+    "cite_key": "r050_Krenn2023_Artificial",
+    "title": "Artificial intelligence and machine learning for quantum technologies",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "51",
+    "cite_key": "r051_Martyn2021_Grand",
+    "title": "Grand Unification of Quantum Algorithms",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "52",
+    "cite_key": "r052_Bausch2024_Learning",
+    "title": "Learning high-accuracy error decoding for quantum processors",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "54",
+    "cite_key": "r054_Huggins2019_Towards",
+    "title": "Towards quantum machine learning with tensor networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "55",
+    "cite_key": "r055_Nautrup2019_Optimizing",
+    "title": "Optimizing Quantum Error Correction Codes with Reinforcement Learning",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QEC and FTQC, QML and QDL"
+  },
+  {
+    "source_id": "56",
+    "cite_key": "r056_Babbush2018_LowDepth",
+    "title": "Low-Depth Quantum Simulation of Materials",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "58",
+    "cite_key": "r058_Gambetta2017_Building",
+    "title": "Building logical qubits in a superconducting quantum computing system",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control, QEC and FTQC"
+  },
+  {
+    "source_id": "59",
+    "cite_key": "r059_King2025_Beyondclassical",
+    "title": "Beyond-classical computation in quantum simulation",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "60",
+    "cite_key": "r060_Pompili2021_Realization",
+    "title": "Realization of a multinode quantum network of remote solid-state qubits",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "62",
+    "cite_key": "r062_Yang2024_Survey",
+    "title": "A Survey and Comparison of Post-Quantum and Quantum Blockchains",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum networks, standards and certification"
+  },
+  {
+    "source_id": "66",
+    "cite_key": "r066_Horodecki2013_Fundamental",
+    "title": "Fundamental limitations for quantum and nanoscale thermodynamics",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "71",
+    "cite_key": "r071_Almheiri2015_locality",
+    "title": "Bulk locality and quantum error correction in AdS/CFT",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "72",
+    "cite_key": "r072_Bermudez2017_Assessing",
+    "title": "Assessing trapped-ion processors toward fault-tolerant quantum computation",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "73",
+    "cite_key": "r073_Evered2023_Highfidelity",
+    "title": "High-fidelity parallel entangling gates on a neutral-atom quantum computer",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "74",
+    "cite_key": "r074_Marengo2025_Quantum",
+    "title": "Quantum algorithms and complexity in healthcare applications: a systematic review with machine learning-optimized analysis",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+  },
+  {
+    "source_id": "75",
+    "cite_key": "r075_Diamanti2016_Practical",
+    "title": "Practical challenges in quantum key distribution",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "76",
+    "cite_key": "r076_Wang2024_comprehensive",
+    "title": "A comprehensive review of quantum machine learning: from NISQ to fault tolerance",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "80",
+    "cite_key": "r080_Larsen2021_FaultTolerant",
+    "title": "Fault-Tolerant Continuous-Variable Measurement-based Quantum Computation Architecture",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "81",
+    "cite_key": "r081_Jerbi2023_Quantum",
+    "title": "Quantum machine learning beyond kernel methods",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "82",
+    "cite_key": "r082_Corli2025_Quantum",
+    "title": "Quantum machine learning algorithms for anomaly detection: A review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "83",
+    "cite_key": "r083_Gupta2025_systematic",
+    "title": "A systematic review of quantum machine learning for digital health",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, classical frontier, evidence and benchmarking, QML and QDL, standards and certification"
+  },
+  {
+    "source_id": "84",
+    "cite_key": "r084_Chae2024_elementary",
+    "title": "An elementary review on basic principles and developments of qubits for quantum computing",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control, quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "86",
+    "cite_key": "r086_AghaeeRad2025_Scaling",
+    "title": "Scaling and networking a modular photonic quantum computer",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "hardware and control, QEC and FTQC"
+  },
+  {
+    "source_id": "87",
+    "cite_key": "r087_Dahlberg2022_NetQASMa",
+    "title": "NetQASM—a low-level instruction set architecture for hybrid quantum-classical programs in a quantum internet",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, quantum simulation, software and compilers, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "88",
+    "cite_key": "r088_AbuGhanem2025_quantum",
+    "title": "IBM quantum computers: evolution, performance, and future directions",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum networks, quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "92",
+    "cite_key": "r092_Main2025_Distributed",
+    "title": "Distributed quantum computing across an optical network link",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "94",
+    "cite_key": "r094_Zhang2025_Quantum",
+    "title": "Quantum Algorithms for Quantum Molecular Systems: A Survey",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+  },
+  {
+    "source_id": "95",
+    "cite_key": "r095_West2023_Towards",
+    "title": "Towards quantum enhanced adversarial robustness in machine learning",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "96",
+    "cite_key": "r096_Caro2022_Generalization",
+    "title": "Generalization in quantum machine learning from few training data",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "97",
+    "cite_key": "r097_Wang2021_Noiseinduced",
+    "title": "Noise-induced barren plateaus in variational quantum algorithms",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "102",
+    "cite_key": "r102_McArdle2019_Variational",
+    "title": "Variational ansatz-based quantum simulation of imaginary time evolution",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "104",
+    "cite_key": "r104_Abobeih2022_Faulttolerant",
+    "title": "Fault-tolerant operation of a logical qubit in a diamond quantum processor",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "105",
+    "cite_key": "r105_ShenoyHejamadi2018_Quantum",
+    "title": "Quantum Cryptography: Key Distribution and Beyond",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "108",
+    "cite_key": "r108_Hauschild2018_Efficient",
+    "title": "Efficient numerical simulations with Tensor Networks: Tensor Network Python (TeNPy)",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "116",
+    "cite_key": "r116_Krutyanskiy2023_Entanglement",
+    "title": "Entanglement of Trapped-Ion Qubits Separated by 230 Meters",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "117",
+    "cite_key": "r117_Wintersperger2023_Neutral",
+    "title": "Neutral atom quantum computing hardware: performance and end-user perspective",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "118",
+    "cite_key": "r118_Ball2021_Software",
+    "title": "Software tools for quantum control: improving quantum computer performance through noise and error suppression",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "120",
+    "cite_key": "r120_Wu2022_Erasure",
+    "title": "Erasure conversion for fault-tolerant quantum computing in alkaline earth Rydberg atom arrays",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "128",
+    "cite_key": "r128_Harrigan2021_Quantum",
+    "title": "Quantum approximate optimization of non-planar graph problems on a planar superconducting processor",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "129",
+    "cite_key": "r129_Takeda2022_Quantum",
+    "title": "Quantum error correction with silicon spin qubits",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "132",
+    "cite_key": "r132_Belenchia2022_Quantum",
+    "title": "Quantum physics in space",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, standards and certification"
+  },
+  {
+    "source_id": "137",
+    "cite_key": "r137_Clifton2003_Characterizing",
+    "title": "Characterizing Quantum Theory in Terms of Information-Theoretic Constraints",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "138",
+    "cite_key": "r138_Altman2021_Quantum",
+    "title": "Quantum Simulators: Architectures and Opportunities",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "143",
+    "cite_key": "r143_Bova2021_Commercial",
+    "title": "Commercial applications of quantum computing",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "147",
+    "cite_key": "r147_Brown2016_Codesigning",
+    "title": "Co-designing a scalable quantum computer with trapped atomic ions",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "149",
+    "cite_key": "r149_Cao2022_Evolution",
+    "title": "The Evolution of Quantum Key Distribution Networks: On the Road to the Qinternet",
+    "evidence_role": "context",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "151",
+    "cite_key": "r151_Benedetti2019_generative",
+    "title": "A generative modeling approach for benchmarking and training shallow quantum circuits",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "153",
+    "cite_key": "r153_Niedenzu2018_Quantum",
+    "title": "Quantum engine efficiency bound beyond the second law of thermodynamics",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "154",
+    "cite_key": "r154_Khabiboulline2019_Optical",
+    "title": "Optical Interferometry with Quantum Networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "158",
+    "cite_key": "r158_Romero2021_Variational",
+    "title": "Variational Quantum Generators: Generative Adversarial Quantum Machine Learning for Continuous Distributions",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "159",
+    "cite_key": "r159_Vandersypen2017_Interfacing",
+    "title": "Interfacing spin qubits in quantum dots and donors—hot, dense, and coherent",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "160",
+    "cite_key": "r160_Bukkarayasamudram2025_Quantum",
+    "title": "Quantum computing revolution in healthcare: a systematic review of applications, issues and future directions",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum simulation, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "163",
+    "cite_key": "r163_McCaskey2018_Validating",
+    "title": "Validating quantum-classical programming models with tensor network simulations",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "169",
+    "cite_key": "r169_Bozzio2022_Enhancing",
+    "title": "Enhancing quantum cryptography with quantum dot single-photon sources",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "170",
+    "cite_key": "r170_Coopmans2021_NetSquid",
+    "title": "NetSquid, a NETwork Simulator for QUantum Information using Discrete events",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "172",
+    "cite_key": "r172_Rudolph2023_Synergistic",
+    "title": "Synergistic pretraining of parametrized quantum circuits via tensor networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "classical frontier"
+  },
+  {
+    "source_id": "176",
+    "cite_key": "r176_Miao2023_Overcoming",
+    "title": "Overcoming leakage in quantum error correction",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "177",
+    "cite_key": "r177_Radanliev2024_Artificial",
+    "title": "Artificial intelligence and quantum cryptography",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "183",
+    "cite_key": "r183_Devadas2025_Quantum",
+    "title": "Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "185",
+    "cite_key": "r185_Hrmo2023_Native",
+    "title": "Native qudit entanglement in a trapped ion quantum processor",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "190",
+    "cite_key": "r190_Du2022_Quantum",
+    "title": "Quantum circuit architecture search for variational quantum algorithms",
+    "evidence_role": "anchor-core",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "191",
+    "cite_key": "r191_Huang2021_Efficient",
+    "title": "Efficient parallelization of tensor network contraction for simulating quantum computation",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "classical frontier"
+  },
+  {
+    "source_id": "200",
+    "cite_key": "r200_Barbieri2022_Optical",
+    "title": "Optical Quantum Metrology",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "201",
+    "cite_key": "r201_Erdman2022_Identifying",
+    "title": "Identifying optimal cycles in quantum thermal machines with reinforcement-learning",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "203",
+    "cite_key": "r203_Clinton2021_Hamiltonian",
+    "title": "Hamiltonian simulation algorithms for near-term quantum hardware",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "211",
+    "cite_key": "r211_DeChiara2018_Genuine",
+    "title": "Genuine quantum correlations in quantum many-body systems: a review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "213",
+    "cite_key": "r213_Silvi2019_Tensor",
+    "title": "The Tensor Networks Anthology: Simulation techniques for many-body quantum lattice systems",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "214",
+    "cite_key": "r214_Maskara2025_Programmable",
+    "title": "Programmable simulations of molecules and materials with reconfigurable quantum processors",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, quantum simulation, software and compilers"
+  },
+  {
+    "source_id": "219",
+    "cite_key": "r219_Dwivedi2024_Quantum",
+    "title": "Quantum software engineering and quantum software development lifecycle: a survey",
+    "evidence_role": "context",
+    "principal_evidence_domains": "algorithms and complexity, classical frontier, evidence and benchmarking, software and compilers, standards and certification"
+  },
+  {
+    "source_id": "221",
+    "cite_key": "r221_Sivak2026_Reinforcement",
+    "title": "Reinforcement learning control of quantum error correction",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QEC and FTQC, QML and QDL"
+  },
+  {
+    "source_id": "222",
+    "cite_key": "r222_Ramakrishnan2023_Quantum",
+    "title": "The Quantum Internet: A Hardware Review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control, quantum networks"
+  },
+  {
+    "source_id": "226",
+    "cite_key": "r226_vanDeventer2022_Towards",
+    "title": "Towards European standards for quantum technologies",
+    "evidence_role": "context",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "236",
+    "cite_key": "r236_Xu2023_Autonomous",
+    "title": "Autonomous quantum error correction and fault-tolerant quantum computation with squeezed cat qubits",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "QEC and FTQC"
+  },
+  {
+    "source_id": "241",
+    "cite_key": "r241_Schrder2019_Tensor",
+    "title": "Tensor network simulation of multi-environmental open quantum dynamics via machine learning and entanglement renormalisation",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "252",
+    "cite_key": "r252_Torlai2023_Quantum",
+    "title": "Quantum process tomography with unsupervised learning and tensor networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "253",
+    "cite_key": "r253_Spreeuw2001_Classical",
+    "title": "Classical wave-optics analogy of quantum-information processing",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "255",
+    "cite_key": "r255_Gardas2016_Nonhermitian",
+    "title": "Non-hermitian quantum thermodynamics",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "257",
+    "cite_key": "r257_Watkins2023_Quantum",
+    "title": "Quantum machine learning with differential privacy",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "258",
+    "cite_key": "r258_Fauseweh2024_Quantum",
+    "title": "Quantum many-body simulations on digital quantum computers: State-of-the-art and future challenges",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "264",
+    "cite_key": "r264_Grzesiak2020_Efficient",
+    "title": "Efficient arbitrary simultaneously entangling gates on a trapped-ion quantum computer",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "hardware and control"
+  },
+  {
+    "source_id": "268",
+    "cite_key": "r268_Cortes2022_Quantum",
+    "title": "Quantum Krylov subspace algorithms for ground- and excited-state energy estimation",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "269",
+    "cite_key": "r269_Gokhale2026_review",
+    "title": "A review of quantum machine learning algorithms, applications, and emerging advantages",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, algorithms and complexity, QML and QDL, software and compilers"
+  },
+  {
+    "source_id": "270",
+    "cite_key": "r270_Clinton2024_Towards",
+    "title": "Towards near-term quantum simulation of materials",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "algorithms and complexity, software and compilers"
+  },
+  {
+    "source_id": "277",
+    "cite_key": "r277_Gyongyosi2017_EntanglementGradient",
+    "title": "Entanglement-Gradient Routing for Quantum Networks",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "278",
+    "cite_key": "r278_Rietsche2022_Quantum",
+    "title": "Quantum computing",
+    "evidence_role": "context",
+    "principal_evidence_domains": "quantum networks"
+  },
+  {
+    "source_id": "281",
+    "cite_key": "r281_Gircha2023_Hybrid",
+    "title": "Hybrid quantum-classical machine learning for generative chemistry and drug design",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "290",
+    "cite_key": "r290_Zoufal2021_Variational",
+    "title": "Variational quantum Boltzmann machines",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "291",
+    "cite_key": "r291_HibatAllah2024_framework",
+    "title": "Practical comparison framework for quantum versus classical generative models",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "classical frontier, evidence and benchmarking, quantum simulation, standards and certification, applications and translation"
+  },
+  {
+    "source_id": "292",
+    "cite_key": "r292_MartnPrez2026_Hybrid",
+    "title": "Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "quantum simulation, applications and translation"
+  },
+  {
+    "source_id": "293",
+    "cite_key": "r293_Mamun2026_Postquantum",
+    "title": "Post-quantum cryptography for intelligent transportation systems: An implementation-focused review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "cross-domain evidence"
+  },
+  {
+    "source_id": "294",
+    "cite_key": "r294_Lisan2026_Quantum",
+    "title": "Quantum machine learning in predictive maintenance: A comprehensive state-of-the-art review",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "295",
+    "cite_key": "r295_Sakamoto2026_quantum",
+    "title": "On the quantum computational complexity of classical linear dynamics with geometrically local interactions: Dequantization and universality",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, classical frontier, evidence and benchmarking, QML and QDL, standards and certification"
+  },
+  {
+    "source_id": "296",
+    "cite_key": "r296_Source2023_Seeking",
+    "title": "Evaluating practical expectations for quantum machine learning",
+    "evidence_role": "context",
+    "principal_evidence_domains": "AI for Quantum, QML and QDL"
+  },
+  {
+    "source_id": "297",
+    "cite_key": "r297_Magann2026_Fastfeedback",
+    "title": "Fast-feedback protocols for calibration and drift control in quantum computers",
+    "evidence_role": "core-candidate",
+    "principal_evidence_domains": "AI for Quantum, hardware and control"
+  },
+  {
+    "source_id": "298",
+    "cite_key": "r298_Aguirre2026_QuSquare",
+    "title": "QuSquare: scalable quality-oriented benchmark suite for pre-fault-tolerant quantum devices",
+    "evidence_role": "context",
+    "principal_evidence_domains": "hardware and control, standards and certification"
+  }
+]

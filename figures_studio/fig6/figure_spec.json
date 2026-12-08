@@ -1,0 +1,13 @@
+{
+  "figure_id": "fig6",
+  "title": "Exact X-basis outcome probabilities under coherent vs stochastic composition",
+  "research_question": "RQ2 (One-Use Equivalence vs Multi-Use Composition Divergence)",
+  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig6_composition_worked.csv",
+  "source_sha256": "d136cea43f05ab24cf4b1e9467f22d9c4e6177bfffb647d34aec23cb7f727b4e",
+  "palette": "Okabe-Ito",
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Quantum Utility Full-Stack Evidence Map and Bottleneck Atlas: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
+  "description": "Reproducibility archive containing structured CSV/JSON evidence catalogues (132 studies, 82 bounded outcomes, 24 mathematical bridges, 34 mechanisms, 39 evaluation protocols, 16 gap tests, 15 domain statuses, 10 stage gates, 12 program streams) and figure scripts.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "quantum-computing",
+    "systematic-scoping-review",
+    "qec",
+    "qml",
+    "utility-atlas",
+    "reproducibility"
+  ],
+  "creators": [
+    {
+      "name": "Nguyen, Minh Tuan",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    },
+    {
+      "name": "Bui, Phi Hung",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    }
+  ]
+}

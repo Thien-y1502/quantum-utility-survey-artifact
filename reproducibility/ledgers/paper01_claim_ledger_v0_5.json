@@ -1,0 +1,83 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "version": "0.5",
+  "date": "2026-10-16",
+  "reviewer_identity": "Assistant analytical checks; accountable human verification and approval not recorded here.",
+  "claims": [
+    {
+      "id": "C1", "type": "theoretical", "status": "DERIVED",
+      "text": "For h>0, the scalar time-monotone step-three image with pure-control pauses allowed is exactly characterized by nonnegative variance and the sharp ordered-moment inequality.",
+      "scope": "Free rank-two step-three group; one signed control, nondecreasing physical time; not the strictly continuous physical-time graph image without boundary pulses.",
+      "evidence": [{"type": "proof", "ref": "research/30_internal_paper01_scalar_step3_causal_cone_theory_v0_3.md, Sections 3-5", "strength": "DIRECT"}],
+      "manuscript_allowed": true, "allowed_sections": ["abstract", "introduction", "theory", "conclusion"],
+      "stronger_prohibited_wording": ["full quantum signature cone", "first Cartan reachable set"]
+    },
+    {
+      "id": "C2", "type": "algorithmic", "status": "DERIVED",
+      "text": "Every feasible target has the explicit four-factor realization; for autonomous finite-dimensional GKSL drift and a signed Hamiltonian control, all four factors are CPTP in exact arithmetic.",
+      "scope": "Ideal boundary pulses, exact feasible moments; no minimality, finite-amplitude hardware or signed dissipative-control guarantee.",
+      "evidence": [{"type": "proof", "ref": "research/30_internal_paper01_scalar_step3_causal_cone_theory_v0_3.md, Sections 5-7", "strength": "DIRECT"}, {"type": "experiment", "ref": "outputs/paper01_step3_compiler_audit_v0_5/summary.json", "strength": "NUMERICAL_FALSIFIER_ONLY"}],
+      "manuscript_allowed": true, "allowed_sections": ["abstract", "theory", "methods", "conclusion"]
+    },
+    {
+      "id": "C3", "type": "theoretical", "status": "DERIVED",
+      "text": "The exact scalar compiler obeys the explicit interaction-picture local remainder bound C9 and global bound C10; the original canonical-rough convergence conclusion follows without assuming globally bounded linear vector fields.",
+      "scope": "Finite-dimensional autonomous GKSL/Hamiltonian pair; induced Hermitian trace norm; canonical scalar limit; feasible unmodified coordinates and exact arithmetic.",
+      "evidence": [{"type": "proof", "ref": "research/38_internal_paper01_v0_5_proof_access_cost_corrections.md, C1-C10", "strength": "DIRECT"}, {"type": "experiment", "ref": "outputs/paper01_step3_access_audit_v0_5/summary.json", "strength": "EXACT_FINITE_ALGEBRA_FALSIFIER"}, {"type": "experiment", "ref": "outputs/paper01_step3_remainder_audit_v0_5/summary.json", "strength": "NUMERICAL_FALSIFIER_ONLY"}],
+      "manuscript_allowed": true, "allowed_sections": ["theory", "discussion", "conclusion"],
+      "stronger_prohibited_wording": ["arbitrary enhanced rough path", "diamond-norm theorem", "measured continuum convergence order", "new generic rough-path theorem"]
+    },
+    {
+      "id": "C4", "type": "comparative", "status": "OBSERVED",
+      "text": "The frozen finite-grid suite has a seed-clustered omnibus error-reduction estimate of approximately 11.38-fold against PL4, with the reported 95% interval approximately 9.75 to 13.18-fold.",
+      "scope": "The specific mean-log10 paired-ratio estimand and seed-cluster bootstrap in the frozen analysis; five systems, three H values, five meshes and 30 seeds; same raw input, equal factor count, different summaries.",
+      "evidence": [{"type": "experiment", "ref": "outputs/paper01_step3_confirmatory_v0_3/cluster_forensics_v0_3_2.json", "strength": "DIRECT"}],
+      "contradicting_evidence": ["20 of 2250 individual paired comparisons reverse", "reference resolution rule failed for continuum claims", "NPI smooth comparison has two finest-cell losses"],
+      "manuscript_allowed": true, "allowed_sections": ["results", "discussion"],
+      "stronger_prohibited_wording": ["universal improvement", "same-information-oracle superiority", "quantum advantage", "continuum ranking"]
+    },
+    {
+      "id": "C5", "type": "complexity_resource", "status": "OBSERVED",
+      "text": "The inclusive CPU timing audit gives a descriptive median step3/PL4 ratio of 1.4370921148775224 over 270 paired cells, from 1620 timing rows.",
+      "scope": "Single-machine in-memory input preparation, moment/bin extraction, word construction, exponentials and composition; driver generation, references, metrics and disk I/O excluded. Repetitions are timing repeats, not independent scientific units.",
+      "evidence": [{"type": "experiment", "ref": "outputs/paper01_step3_cost_audit_v0_5/summary.json", "strength": "DIRECT"}],
+      "manuscript_allowed": true, "allowed_sections": ["methods", "results", "discussion"],
+      "stronger_prohibited_wording": ["runtime parity", "speedup", "hardware resource advantage"]
+    },
+    {
+      "id": "C6", "type": "theoretical", "status": "DERIVED",
+      "text": "The four-bin summary and the full scalar step-three signature do not determine one another.",
+      "scope": "The explicit rational path pairs in the correction note; both methods still receive the same raw grid in the benchmark.",
+      "evidence": [{"type": "proof", "ref": "research/38_internal_paper01_v0_5_proof_access_cost_corrections.md, Section 6", "strength": "EXACT_COUNTEREXAMPLES"}, {"type": "experiment", "ref": "work/paper01_step3_access_audit_v0_5.py", "strength": "EXACT_RATIONAL_CHECK"}],
+      "manuscript_allowed": true, "allowed_sections": ["methods", "discussion"]
+    },
+    {
+      "id": "C7", "type": "novelty_positioning", "status": "PARTIALLY_SUPPORTED",
+      "text": "No exact collision with the specified cone/constructive realization has been identified within the recorded 33-work search boundary; the bounded-control Cartan work remains the closest geometric antecedent.",
+      "scope": "Bounded search through 2026-10-15, with a limited 2026-10-16 source recheck; not exhaustive absence proof, not an upgrade based on the new proof repair.",
+      "evidence": [{"type": "literature", "ref": "research/31_internal_paper01_step3_closest_work_equivalence_audit_v0_3.md", "strength": "BOUNDED_SEARCH"}, {"type": "literature", "ref": "data/search/paper01_correction_source_log_v0_5.json", "strength": "LIMITED_REFRESH"}],
+      "manuscript_allowed": true, "allowed_sections": ["related_work", "discussion"],
+      "stronger_prohibited_wording": ["proven novel", "first ever", "Nature-ready", "Q1 guaranteed", "new mathematical foundation for all quantum science"]
+    },
+    {
+      "id": "C8", "type": "descriptive", "status": "OBSERVED",
+      "text": "A fresh-environment same-machine rerun reproduces all compared scientific fields of 11250 primary rows and 450 reference rows; timing fields were excluded from equality comparison.",
+      "scope": "Primary experiment only; no independent laboratory, hardware or whole-study replication is implied.",
+      "evidence": [{"type": "experiment", "ref": "outputs/paper01_step3_clean_env_confirmatory_replay_v0_4/scientific_replay_comparison.json", "strength": "DIRECT"}],
+      "manuscript_allowed": true, "allowed_sections": ["methods", "reproducibility"]
+    },
+    {
+      "id": "C9", "type": "robustness_generalization", "status": "REJECTED",
+      "text": "The experiments establish a continuum convergence rate or universal continuum ranking.",
+      "scope": "Rejected by the frozen reference-resolution criterion.",
+      "evidence": [{"type": "experiment", "ref": "outputs/paper01_step3_resolution_ladder_v0_3/summary.json", "strength": "DIRECT_NEGATIVE"}],
+      "manuscript_allowed": false
+    },
+    {
+      "id": "C10", "type": "deployment_practicality", "status": "UNVERIFIED",
+      "text": "The ideal word is implementable on finite-amplitude hardware with a practical quantum advantage.",
+      "scope": "No hardware/pulse-synthesis experiment has been executed.",
+      "evidence": [], "manuscript_allowed": false
+    }
+  ]
+}

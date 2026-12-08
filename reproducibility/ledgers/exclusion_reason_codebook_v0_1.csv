@@ -1,0 +1,16 @@
+reason_code,stage,meaning,final_exclusion,pi_adjudication_required
+DUPLICATE_WORK_FAMILY,DEDUPLICATION,"Duplicate query hit or metadata record for the same work family",TRUE,FALSE
+SUPERSEDED_VERSION,DEDUPLICATION,"Preprint or earlier version superseded by a stronger publication version without a distinct needed result",TRUE,TRUE
+METADATA_IDENTITY_MISMATCH,CORE_CANDIDATE,"DOI does not match discovered title/year/work identity",FALSE,TRUE
+CORE_Q3_Q4,CORE_CANDIDATE,"Q3/Q4 venue is ineligible for the central evidence core by protocol",TRUE,TRUE
+VENUE_QUALITY_UNRESOLVED,CORE_CANDIDATE,"Ranking source/year or flagship status not resolved",FALSE,TRUE
+OUT_OF_SCOPE_TOPIC,TITLE_ABSTRACT,"Record does not address quantum science/technology or a registered cross-layer question",TRUE,TRUE
+ABSTRACT_UNAVAILABLE,TITLE_ABSTRACT,"Abstract is absent; decision deferred to full text",FALSE,TRUE
+NO_LEGAL_FULLTEXT_YET,FULLTEXT,"No readable legal full text found through current routes",FALSE,TRUE
+PDF_PARSE_OR_OCR_REQUIRED,FULLTEXT,"Retrieved PDF cannot yet be reliably parsed",FALSE,TRUE
+NO_DIRECT_SEMANTIC_SUPPORT,SEMANTIC,"Full text does not directly support the candidate claim",TRUE,TRUE
+SECONDARY_WHEN_PRIMARY_REQUIRED,SEMANTIC,"Secondary source proposed where an inspectable primary source is required",TRUE,TRUE
+INCOMPARABLE_SETTING,SEMANTIC,"Assumptions, resources, dataset, hardware, or comparator are incompatible with the proposed synthesis",TRUE,TRUE
+RETRACTION_OR_MATERIAL_CORRECTION,SEMANTIC,"Retraction or material correction invalidates the intended use",TRUE,TRUE
+INSUFFICIENT_METHOD_DETAIL,SEMANTIC,"Method or evidence is too underspecified for the intended technical claim",TRUE,TRUE
+FOUNDATIONAL_CONTEXT_ONLY,FINAL,"Valid source retained in context/foundation layer rather than the central core",FALSE,TRUE

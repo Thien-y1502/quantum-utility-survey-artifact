@@ -1,0 +1,17 @@
+domain_code,domain_label,mapped_work_families,central_fulltext_work_families
+MATH,Mathematical foundations,242,21
+PHYSICS,Physics & quantum info,238,20
+HARDWARE_CONTROL,Hardware & control,200,21
+QEC_FTQC,QEC & fault tolerance,182,22
+ALGORITHMS,Algorithms & complexity,231,27
+QML_QDL,QML & QDL,221,31
+AI_FOR_QUANTUM,AI for Quantum,226,31
+SIMULATION,Quantum simulation,223,17
+NETWORKS,Networks & distributed,153,18
+QKD_SECURITY,QKD & security,173,10
+SENSING,Sensing & metrology,136,9
+SOFTWARE,Software & compilers,233,27
+TRANSLATION,Translation & apps,221,17
+EVIDENCE,Evidence & benchmarking,248,20
+CLASSICAL_FRONTIER,Classical frontier,255,22
+STANDARDS,Standards & certification,254,21

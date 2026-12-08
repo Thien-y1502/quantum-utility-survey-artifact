@@ -1,0 +1,275 @@
+[
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Superconducting circuits",
+    "col_2": "Fast microwave gates, lithographic integration, tunable couplers, dispersive readout.",
+    "col_3": "Relaxation, dephasing, leakage, frequency crowding, crosstalk, cryogenic wiring, repeated calibration.",
+    "col_4": "Parallel calibrated layers, leakage-resilient cycles, decoder/control latency, energy and refrigeration, sustained logical workloads [r029_Krantz2019_quantum,r008_Source2025_Quantum]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Trapped ions",
+    "col_2": "High-fidelity internal states, all-to-all interactions within modules, optical measurement, reconfigurable gate patterns.",
+    "col_3": "Motional mode growth, laser stability, optical complexity, gate duration, heating, module interconnect.",
+    "col_4": "Parallelism under mode crowding, modular logical routing, optical-link availability, sustained multi-module correction [r147_Brown2016_Codesigning,r264_Grzesiak2020_Efficient]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Neutral atoms",
+    "col_2": "Large reconfigurable arrays, Rydberg interactions, parallel control, transport, natural erasure signals.",
+    "col_3": "Atom loss, imaging, rearrangement, laser stability, repeated cycle timing, local addressability.",
+    "col_4": "Repeated logical correction without postselection, loss-aware decoding, factory operations, long-horizon array availability [r021_Bluvstein2024_Logical,r073_Evered2023_Highfidelity]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Photonic systems",
+    "col_2": "Room-temperature propagation, networking compatibility, measurement-driven processing, frequency and temporal modes.",
+    "col_3": "Source probability, indistinguishability, loss, switching, detector efficiency, feedforward, large resource states.",
+    "col_4": "Measured component-to-factory resource propagation, loss-correlated failure, modular scheduling, utility beyond link-level demonstrations [r032_Luo2023_Recent,r038_Bourassa2021_Blueprint]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Semi-conductor spins",
+    "col_2": "Small footprint, semiconductor fabrication, local electrical control, potential dense integration.",
+    "col_3": "Device variability, charge noise, cryogenic control, exchange calibration, long-range coupling, readout uniformity.",
+    "col_4": "Yield-aware architecture, cryogenic classical interfaces, correlated control, larger repeated code cycles [r129_Takeda2022_Quantum,r159_Vandersypen2017_Interfacing]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Color centers",
+    "col_2": "Optical interfaces, local spin registers, memory and communication separation.",
+    "col_3": "Material variability, photon collection, spectral diffusion, entanglement rate, local gate and readout error.",
+    "col_4": "Logical benefit beyond physical constituents, multi-node rate, scalable nanophotonics, repeated encoded operation [r060_Pompili2021_Realization,r104_Abobeih2022_Faulttolerant]."
+  },
+  {
+    "matrix_category": "Hardware Modality",
+    "entity": "Continuous-variable optics",
+    "col_2": "Deterministic Gaussian transformations, temporal multiplexing, cluster states, photonic communication compatibility.",
+    "col_3": "Finite squeezing, loss, non-Gaussian states, GKP quality, mode matching, fast feedforward.",
+    "col_4": "Experimentally validated fault-tolerant threshold, factory throughput, analog-information decoding, end-to-end loss budget [r080_Larsen2021_FaultTolerant]."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Surface code",
+    "col_2": "Local checks on a two-dimensional layout, with increasing distance, support below-threshold suppression.",
+    "col_3": "Large overhead, routing, lattice surgery, correlated noise, leakage, and real-time decoding.",
+    "col_4": "Measured logical suppression exists [r008_Source2025_Quantum]; complete logical workloads and factories remain the decisive test."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Color code",
+    "col_2": "Transversal or code-specific logical operations can reduce selected logical-gate overhead.",
+    "col_3": "Check weight, decoding, hardware connectivity, preparation, and finite-size behavior.",
+    "col_4": "Break-even preparation and logical operations were demonstrated in atom arrays [r021_Bluvstein2024_Logical]; repeated universal correction remains open."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "qLDPC",
+    "col_2": "Finite-rate families seek more logical qubits per physical qubit and improved asymptotic overhead.",
+    "col_3": "Nonlocal or higher-degree connectivity, check scheduling, decoder complexity, circuit-level noise.",
+    "col_4": "High modeled thresholds and low overhead were derived [r037_Bravyi2024_Highthreshold]; hardware and routing validation are required."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Subsystem codes",
+    "col_2": "Gauge degrees of freedom can simplify measurements or fault-tolerant operations.",
+    "col_3": "Additional qubits, gauge fixing, decoder interfaces, circuit scheduling, correlated faults.",
+    "col_4": "Architecture-specific comparison must include total measurement, routing, and classical control cost rather than the nominal check weight."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Bosonic and cat codes",
+    "col_2": "Redundant oscillator states can suppress or bias dominant error channels before outer coding.",
+    "col_3": "State preparation, nonlinear control, photon loss, dephasing, leakage from code space, oscillator-ancilla faults.",
+    "col_4": "Strong modeled gains exist for squeezed-cat protection [r236_Xu2023_Autonomous]; measured logical workloads and concatenation overhead are required."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "GKP and surface-GKP",
+    "col_2": "A grid encoding convert small-displacement noise into correctable shifts and can be concatenated with qubit-like codes.",
+    "col_3": "Finite squeezing, non-Gaussian state generation, loss, analog decoding, oscillator control.",
+    "col_4": "A 12.7~dB modeled threshold was derived in a CV architecture [r080_Larsen2021_FaultTolerant]; experimental end-to-end validation is absent."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Erasure-aware codes",
+    "col_2": "Known error locations can be corrected at higher rates than unlocated Pauli errors.",
+    "col_3": "Reliable flagging, conversion overhead, false negatives, correlated loss, hardware reset.",
+    "col_4": "Neutral-atom error conversion raised a simulated threshold [r120_Wu2022_Erasure]; measured conversion and full-cycle performance are required."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Repetition codes",
+    "col_2": "A restricted bit- or phase-flip channel can be studied at large distance with simple syndrome structure.",
+    "col_3": "Only one error component is protected; correlated events and leakage can still be exposed.",
+    "col_4": "Long runs reveal scaling and rare-event structure [r008_Source2025_Quantum,r176_Miao2023_Overcoming]; no universal logical qubit follows."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Small-flag constructions",
+    "col_2": "Ancilla flags can detect dangerous propagated faults using only a limited number of additional qubits.",
+    "col_3": "Circuit-specific coverage, measurement fidelity, real-time feedforward, extension to larger codes.",
+    "col_4": "Flagged logical operations were implemented in diamond [r104_Abobeih2022_Faulttolerant]; net logical fidelity remained below the physical reference."
+  },
+  {
+    "matrix_category": "QEC Family",
+    "entity": "Photonic fusion and cluster codes",
+    "col_2": "Large entangled resource states and fusion measurements support measurement-based fault-tolerant processing.",
+    "col_3": "Loss, probabilistic sources, multiplexing, switching, delay, detector behavior, resource-factory scale.",
+    "col_4": "Detailed blueprints exist [r038_Bourassa2021_Blueprint]; component uncertainty must be validated in an integrated logical experiment."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Phase estimation",
+    "col_2": "Eigenphase or energy to precision $\\epsilon$.",
+    "col_3": "State overlap, controlled evolution, coherent depth, ancillas, repetitions, fault-tolerant rotations.",
+    "col_4": "Best classical eigensolver or simulation under equivalent state and matrix access."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Hamiltonian simulation",
+    "col_2": "Approximate $e^{-iHt}$ or selected observables.",
+    "col_3": "Hamiltonian representation, norm, time, precision, product or polynomial degree, compilation, error correction.",
+    "col_4": "Tensor networks, Krylov, Monte Carlo, neural states, sparse linear algebra, domain solvers."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "VQE",
+    "col_2": "Approximate energy or observable through a variational state.",
+    "col_3": "Ansatz bias, optimizer calls, Hamiltonian terms, shot allocation, mitigation, drift, active-space error.",
+    "col_4": "Coupled cluster, DMRG, selected configuration interaction, tensor networks, and classical surrogates."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "QAOA",
+    "col_2": "Sample bit strings or approximate a combinatorial objective.",
+    "col_3": "Depth, graph mapping, parameter training, shots, approximation ratio, compilation, tuning, instance distribution.",
+    "col_4": "Exact solvers at small scale, approximation algorithms, local search, simulated annealing, modern heuristics."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Annealing",
+    "col_2": "Low-energy configuration of an encoded objective.",
+    "col_3": "Embedding, chains, schedule, freeze-out, repetitions, gauge selection, hybrid decomposition.",
+    "col_4": "Parallel tempering, simulated annealing, tabu, integer programming, problem-specific heuristics."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Quantum linear algebra",
+    "col_2": "Prepare or sample information from a transformed vector.",
+    "col_3": "Matrix access, condition number, sparsity, state loading, precision, output extraction, block encoding.",
+    "col_4": "Preconditioned iterative methods, randomized numerical linear algebra, structured solvers."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Quantum kernels",
+    "col_2": "Estimate pairwise similarity or train a kernel predictor.",
+    "col_3": "Encoding, kernel concentration, pair count, shots, noise, regularization, data size.",
+    "col_4": "Random features, scalable kernels, deep features, Gaussian processes, task-specific embeddings."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Variational generative models",
+    "col_2": "Produce samples approximating a target distribution.",
+    "col_3": "Training stability, mode coverage, gradient estimation, shots, validity, sample throughput.",
+    "col_4": "Autoregressive, diffusion, flow, energy-based, tensor-network, and domain-specific generators."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Quantum-native classifiers",
+    "col_2": "Infer a label or property from copies of a quantum state or channel.",
+    "col_3": "Copy complexity, measurement adaptivity, source preparation, labeling, destructive readout, verification.",
+    "col_4": "Classical shadows or measurement records under the same physically available access."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Error decoder",
+    "col_2": "Map syndrome history to correction or logical-frame update.",
+    "col_3": "Logical error, tail latency, memory, drift, confidence, unseen correlated faults, deployment power.",
+    "col_4": "Minimum-weight, belief-propagation, tensor-network, union-find, and model-based decoders."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Quantum control",
+    "col_2": "Produce pulses or actions achieving a target gate, state, or stabilized behavior.",
+    "col_3": "Model mismatch, bandwidth, safety, calibration samples, transfer, drift, intervention cost.",
+    "col_4": "Optimal control, robust control, adaptive filtering, system identification, heuristic calibration."
+  },
+  {
+    "matrix_category": "Algorithm & Learning",
+    "entity": "Network routing",
+    "col_2": "Schedule entanglement generation and deliver end-to-end states.",
+    "col_3": "Probabilistic links, memory expiry, purification, multiplexing, stale state, fairness, classical messages.",
+    "col_4": "Stochastic scheduling, queueing, multi-commodity routing, operations-research baselines."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Chemistry and materials",
+    "col_2": "Energy or observable error at scientifically relevant system size.",
+    "col_3": "Basis and active-space error, preparation, measurement, logical resources, classical many-body frontier.",
+    "col_4": "Held-out observables, uncertainty, and comparison with the best method for the studied physical regime [r026_Sajjan2022_Quantum,r270_Clinton2024_Towards]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Optimization",
+    "col_2": "Time-to-target solution quality over a declared instance distribution.",
+    "col_3": "Encoding, decomposition, tuning, sampling, feasibility, repeated runs, classical preprocessing.",
+    "col_4": "Matched solver portfolios and sensitivity to instance structure [r049_Yarkoni2022_Quantum]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Finance",
+    "col_2": "Decision value under latency, risk, regulation, and tail-accuracy constraints.",
+    "col_3": "Data loading, auditability, market shift, rare events, integration, strong high-performance baselines.",
+    "col_4": "Historical replay followed by prospective shadow evaluation [r006_Herman2023_Quantum]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Digital health",
+    "col_2": "Clinical discrimination, calibration, decision benefit, or workflow improvement.",
+    "col_3": "External cohorts, privacy, fairness, missing data, prospective design, safety, interpretability.",
+    "col_4": "Locked-model multi-site evaluation against a production clinical pipeline [r083_Gupta2025_systematic]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Sensing",
+    "col_2": "Field estimation error or information gain under equal physical resources.",
+    "col_3": "Loss, calibration, dynamic range, estimator bias, environment, dead time, prior information.",
+    "col_4": "Blind field comparison under equal aperture, energy, time, and maintenance [r200_Barbieri2022_Optical]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Quantum communication",
+    "col_2": "Delivered entanglement or secret-key service with rate, fidelity, latency, and availability.",
+    "col_3": "Memories, synchronization, trusted nodes, authentication, routing, denial of service, maintenance.",
+    "col_4": "Sustained service trial with versioned security and component profiles [r045_Azuma2023_Quantum,r075_Diamanti2016_Practical]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Scientific simulation",
+    "col_2": "Prediction of observables or regimes unavailable during calibration.",
+    "col_3": "Model discrepancy, validation, classical frontier, measurement, finite size, hardware drift.",
+    "col_4": "Preregistered held-out prediction and independent cross-platform replication [r138_Altman2021_Quantum]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Industrial workflow",
+    "col_2": "Cost, energy, throughput, reliability, or quality improvement in an integrated process.",
+    "col_3": "Interfaces, queueing, staff, maintenance, data governance, fallback, opportunity cost.",
+    "col_4": "Prospective controlled deployment against a modernized classical workflow [r143_Bova2021_Commercial]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Software infrastructure",
+    "col_2": "Reproducible execution, portability, debugging, and maintenance across changing hardware.",
+    "col_3": "Compiler drift, calibration provenance, nondeterminism, scarce access, dependency versions.",
+    "col_4": "Independent rerun from executable provenance and conformance traces [r014_Murillo2025_Quantum]."
+  },
+  {
+    "matrix_category": "Application Translation",
+    "entity": "Standards and certification",
+    "col_2": "Interoperable interfaces and evidence semantics across vendors and laboratories.",
+    "col_3": "Premature rigidity, incompatible metrics, uncertainty, backward compatibility, rapid hardware change.",
+    "col_4": "Independent implementations passing versioned conformance suites [r226_vanDeventer2022_Towards]."
+  }
+]

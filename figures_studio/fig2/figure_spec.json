@@ -1,0 +1,13 @@
+{
+  "figure_id": "fig2",
+  "title": "Quantum full-stack circular evidence atlas",
+  "research_question": "RQ0 (Eight-Domain Cross-Layer Topology)",
+  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig2_overwheel_atlas.csv",
+  "source_sha256": "f23f45c1134037bfebe0876d82d8952b20d63ad93d79c437937933b39503a78a",
+  "palette": "Okabe-Ito",
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ]
+}

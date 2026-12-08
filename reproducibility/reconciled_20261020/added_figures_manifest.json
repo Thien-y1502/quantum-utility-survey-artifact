@@ -1,0 +1,48 @@
+{
+  "status": "GENERATED_REQUIRES_VISUAL_REVIEW",
+  "matplotlib": "3.11.1",
+  "numpy": "2.5.1",
+  "model": "analytic finite-dimensional examples",
+  "sampling": "none; uncertainty bars not applicable to deterministic curves",
+  "matlab": "NOT_EXECUTED; these exported figures are Python previews",
+  "dimensions_inches": {
+    "joint_state": [
+      6.7,
+      2.9
+    ],
+    "composition": [
+      6.7,
+      2.8
+    ]
+  },
+  "files": [
+    {
+      "name": "fig_joint_state_preview.pdf",
+      "sha256": "bda6b0d44688d093cff45acbabc5d2e34906932a5be2f1e1af4eca4edea218da"
+    },
+    {
+      "name": "fig_joint_state_preview.svg",
+      "sha256": "d7599702c320ed3ae82e6cf1261371fbcaa51a01652c7910d68e8d0d8db76a66"
+    },
+    {
+      "name": "fig_joint_state_preview.png",
+      "sha256": "fd3d3797c00721a295eaa10be2b5967c4d32b1c394e88344622914a515eee5e5"
+    },
+    {
+      "name": "fig_composition_preview.pdf",
+      "sha256": "1bd23b1ebd0f997f01642fdc6c33e5e4a9757c2fe935de0354204ca762528188"
+    },
+    {
+      "name": "fig_composition_preview.svg",
+      "sha256": "29bc5ecbdfe2e894df04298a0d63a3655bb976e651aeab0934828cd8cbe951cd"
+    },
+    {
+      "name": "fig_composition_preview.png",
+      "sha256": "73399648a8301cc4ccf581dcfee0ba8ec1f688660e9da474fb27c38d1dd382c0"
+    }
+  ],
+  "accessible_description": {
+    "joint_state": "Local states stay maximally mixed. ZZ correlation stays one even at the separable endpoint. XX increases with coherence; the minimum partial-transpose eigenvalue becomes negative.",
+    "composition": "Both channels give the same X-minus probability after one use. At twenty uses the coherent probability reaches one while the stochastic probability is about 0.1097; the coherent curve returns to zero at forty uses."
+  }
+}

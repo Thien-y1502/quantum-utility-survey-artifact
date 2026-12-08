@@ -1,0 +1,86 @@
+[
+  {
+    "programme": "Noise-to-logical modeling",
+    "starting_object": "Timestamped physical and syndrome data.",
+    "early_milestone": "Predict held-out logical behavior across calibration windows.",
+    "decisive_milestone": "Uncertainty-aware logical workload prediction.",
+    "stop_or_rescope_signal": "Residual correlations remain unmodeled or prediction fails under routine drift."
+  },
+  {
+    "programme": "Real-time QEC",
+    "starting_object": "Code, syndrome circuit, decoder, and controller.",
+    "early_milestone": "Deadline-respecting correction with tail-latency record.",
+    "decisive_milestone": "Sustained logical workload exceeding physical and mitigated routes.",
+    "stop_or_rescope_signal": "Tail failure or control overhead removes logical suppression."
+  },
+  {
+    "programme": "Fault-tolerant architecture",
+    "starting_object": "Logical instruction set and workload.",
+    "early_milestone": "Complete schedule with routing and factories.",
+    "decisive_milestone": "Verified execution within a full failure and resource budget.",
+    "stop_or_rescope_signal": "Factory, routing, energy, or wall-clock cost exceeds the utility envelope."
+  },
+  {
+    "programme": "Quantum-native learning",
+    "starting_object": "Physical quantum state, channel, or stream.",
+    "early_milestone": "Quantum-specific mechanism surviving ablation.",
+    "decisive_milestone": "Matched-resource separation or new scientific prediction.",
+    "stop_or_rescope_signal": "Classical shadows, tensor networks, or equal-access models erase the effect."
+  },
+  {
+    "programme": "AI for Quantum",
+    "starting_object": "Calibration, control, decoding, or design task.",
+    "early_milestone": "Improvement in downstream hardware or logical metric.",
+    "decisive_milestone": "Safe sustained closed-loop operation under drift.",
+    "stop_or_rescope_signal": "Shift, tail latency, unsafe action, or intervention cost exceeds the baseline."
+  },
+  {
+    "programme": "Quantum simulation",
+    "starting_object": "Physical model and held-out observable.",
+    "early_milestone": "Calibrated prediction with complete uncertainty.",
+    "decisive_milestone": "Independent prediction in a classically inaccessible verified regime.",
+    "stop_or_rescope_signal": "Model discrepancy or improved classical methods cover the target region."
+  },
+  {
+    "programme": "Distributed computing",
+    "starting_object": "Remote processors and entanglement link.",
+    "early_milestone": "Repeatable nonlocal operation with resource trace.",
+    "decisive_milestone": "Error-managed distributed workload exceeding monolithic or classical coordination.",
+    "stop_or_rescope_signal": "Link rate, memory, or synchronization dominates any modular benefit."
+  },
+  {
+    "programme": "Quantum network service",
+    "starting_object": "Node, memory, link, protocol, and demand.",
+    "early_milestone": "Calibrated multi-node service tuple from Equation~Eq.(eq:network-service).",
+    "decisive_milestone": "Sustained rate-fidelity-latency-availability objective.",
+    "stop_or_rescope_signal": "Service target fails under measured component distributions."
+  },
+  {
+    "programme": "QKD deployment",
+    "starting_object": "Composable protocol and measured devices.",
+    "early_milestone": "Versioned proof-to-device profile with finite-key operation.",
+    "decisive_milestone": "Red-team and operational assurance across the lifecycle.",
+    "stop_or_rescope_signal": "Device behavior violates the proof model or availability becomes unacceptable."
+  },
+  {
+    "programme": "Quantum sensing",
+    "starting_object": "Quantum probe, estimator, and instrument.",
+    "early_milestone": "Laboratory gain under equal probe resources.",
+    "decisive_milestone": "Blind field gain with calibration and maintenance included.",
+    "stop_or_rescope_signal": "Loss, bias, dead time, or dynamic range removes the gain."
+  },
+  {
+    "programme": "Domain application",
+    "starting_object": "Operational decision and classical workflow.",
+    "early_milestone": "Quantum component crosses a technical threshold.",
+    "decisive_milestone": "Prospective value after integration, risk, and cost.",
+    "stop_or_rescope_signal": "Proxy improvement does not transfer to the domain endpoint."
+  },
+  {
+    "programme": "Standards and reproducibility",
+    "starting_object": "Evidence object, interface, or metric.",
+    "early_milestone": "Two independent compatible implementations.",
+    "decisive_milestone": "Cross-platform reproduction and conformance.",
+    "stop_or_rescope_signal": "The profile encodes one transient platform or cannot reproduce a conclusion."
+  }
+]

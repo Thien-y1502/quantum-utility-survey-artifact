@@ -1,0 +1,28 @@
+{
+  "stem": "fig6",
+  "preset": "springer_snjnl",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T17:50:17.913997+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig6.pdf",
+      "sha256": "594845defa4909a8e61dc6f25a5c26911c62860e072eabd1c0502f75010c3698"
+    },
+    "svg": {
+      "file": "fig6.svg",
+      "sha256": "e5e06204906ebfa644defa007d1a83d8579e6ad41774d4eec5e5570bccf78939"
+    },
+    "png": {
+      "file": "fig6.png",
+      "sha256": "56de758b0b547586437863459d965f39499262980f7cbb7065bfa61c8f80bde3"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "d136cea43f05ab24cf4b1e9467f22d9c4e6177bfffb647d34aec23cb7f727b4e"
+    }
+  ],
+  "notes": "V2 cmr10 Springer channel composition divergence with ortho_callout."
+}

@@ -1,0 +1,115 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "assumptions": [
+    {
+      "id": "A1",
+      "statement": "The system algebra is the full finite-dimensional matrix algebra M_d(C) with fixed d < infinity.",
+      "proof_role": ["T0", "T1", "T2", "T3", "T4", "T5"],
+      "domain_meaning": "The first theorem stack concerns finite-level quantum systems and bounded superoperators only.",
+      "testable": false,
+      "plausibility_evidence": "This is an explicit scope restriction rather than an empirical assumption.",
+      "violation_consequence": "Unbounded-domain, topology, closure, and complete-order arguments require a separate theory.",
+      "stress_test": "Check all proofs for hidden dimension-uniform or infinite-dimensional wording.",
+      "relaxation_path": "Treat finite-dimensional C-star direct sums first, then bounded generators on operator algebras, before unbounded cases."
+    },
+    {
+      "id": "A2",
+      "statement": "The drift and rough directions are autonomous bounded linear superoperators.",
+      "proof_role": ["T0", "T1", "T2", "T4", "T5"],
+      "domain_meaning": "History-dependent, nonlinear, time-dependent, and state-normalized filters are outside the initial classification.",
+      "testable": false,
+      "plausibility_evidence": "Required for the current constant-control generator and cocycle proof route.",
+      "violation_consequence": "CP of the origin-to-time map may not imply CP of all increments and constant-slope reductions may fail.",
+      "stress_test": "Construct a time-dependent or nonlinear positive flow that escapes the autonomous classification.",
+      "relaxation_path": "Extend to measurable time-dependent cone/edge fields after the autonomous theorem is settled."
+    },
+    {
+      "id": "A3",
+      "statement": "The driver is a geometric p-rough path with 2 <= p < 3 and admits smooth geometric approximants.",
+      "proof_role": ["T0", "T1", "T3", "T4", "T5"],
+      "domain_meaning": "The driver carries first-level increments and second-level signed area in the geometric convention.",
+      "testable": false,
+      "plausibility_evidence": "This is the standard domain of the proposed step-two construction.",
+      "violation_consequence": "Non-geometric bracket corrections may add drift outside the CP generator cone.",
+      "stress_test": "Apply an Ito/non-geometric lift and inspect the induced correction for complete positivity.",
+      "relaxation_path": "Add a bracket-dependent admissibility theorem for non-geometric drivers."
+    },
+    {
+      "id": "A4",
+      "statement": "The classification quantifies over every geometric rough driver, including smooth controls with arbitrary signed slopes.",
+      "proof_role": ["T1", "T2"],
+      "domain_meaning": "This is a universal robustness theorem, not a theorem for one fixed stochastic law.",
+      "testable": false,
+      "plausibility_evidence": "The signed-control reduction is the source of the cone-edge necessity.",
+      "violation_consequence": "For a restricted law or one-sided driver, dissipative rough directions may be admissible and the necessity theorem changes.",
+      "stress_test": "Restrict the control support to a cone and compute the larger admissible tangent wedge.",
+      "relaxation_path": "Develop support-dependent and law-dependent classifications as downstream work."
+    },
+    {
+      "id": "A5",
+      "statement": "Complete positivity is required for every propagator increment, not only for the state reached from one initial density matrix.",
+      "proof_role": ["T1", "T2"],
+      "domain_meaning": "Physicality is ancilla-stable and compositional at the map level.",
+      "testable": true,
+      "plausibility_evidence": "Quantum-channel consistency requires complete positivity on all extensions.",
+      "violation_consequence": "State-level positivity can admit directions excluded by the complete-positive generator cone.",
+      "stress_test": "Search for positive but not completely positive smooth controls and apply an ancilla witness.",
+      "relaxation_path": "State a separate k-positive or state-restricted theory rather than weakening CP silently."
+    },
+    {
+      "id": "A6",
+      "statement": "The Itô-Lyons solution map converges in a finite-dimensional superoperator norm strong enough for closure of the CP cone.",
+      "proof_role": ["T1", "T4"],
+      "domain_meaning": "Smooth CP propagators have a well-defined CP rough limit.",
+      "testable": true,
+      "plausibility_evidence": "Standard finite-dimensional RDE continuity for linear vector fields.",
+      "violation_consequence": "The sufficiency direction and operational stability theorem fail.",
+      "stress_test": "Verify regularity hypotheses and compute continuity constants for the chosen norm.",
+      "relaxation_path": "Use a weaker topology only if CP closure and composition remain valid."
+    },
+    {
+      "id": "A7",
+      "statement": "A completely positive bijection of M_d with completely positive inverse is a congruence map, and a continuous one-parameter group admits a congruence generator A_K.",
+      "proof_role": ["T1", "T2"],
+      "domain_meaning": "The lineality of the CP-generator cone contains no additional directions beyond reversible congruences.",
+      "testable": false,
+      "plausibility_evidence": "An elementary Kraus/Choi-rank derivation is recorded in the theory sandbox and is consistent with finite-dimensional invertible-CP-map results.",
+      "violation_consequence": "The proposed edge classification is false or incomplete.",
+      "stress_test": "Audit the rank-one Choi argument, the nonzero Kraus-pair step, and differentiable phase selection; search for a counterexample to the same-space CP-inverse classification.",
+      "relaxation_path": "State the theorem directly in terms of the abstract edge if the congruence classification cannot be established."
+    },
+    {
+      "id": "A8",
+      "statement": "Exact matrix exponentials and exact arithmetic are used in the structural CP/CPTP argument for the split log-ODE step.",
+      "proof_role": ["T5"],
+      "domain_meaning": "Finite-precision implementation is a separate certification problem.",
+      "testable": true,
+      "plausibility_evidence": "Products of exact CP or CPTP maps preserve the corresponding property.",
+      "violation_consequence": "Rounding and approximate exponentials can introduce small Choi negativity or trace error.",
+      "stress_test": "Evaluate Choi margins and trace errors across precision, stiffness, and dimension.",
+      "relaxation_path": "Add certified exponentials, backward-error bounds, or a minimal structure-restoring projection."
+    },
+    {
+      "id": "A9",
+      "statement": "Any physical instrument interpretation requires a specified reference probability law, normalization martingale, causality, and multi-time consistency in addition to pathwise CP.",
+      "proof_role": ["T6"],
+      "domain_meaning": "Colored or fractional paths are not automatically measurement records.",
+      "testable": true,
+      "plausibility_evidence": "Quantum filtering and non-Markovian trajectory prior work distinguishes pathwise evolution from physical probability.",
+      "violation_consequence": "Outcome probabilities may fail to normalize or lack a continuous-measurement interpretation.",
+      "stress_test": "Compute trace drift and test the martingale/change-of-measure conditions for each proposed driver law.",
+      "relaxation_path": "Keep the theory at the CP/CPTP pathwise layer when no instrument law is available."
+    },
+    {
+      "id": "A10",
+      "statement": "For the semimartingale second-level dictionary, the instantaneous covariance matrix Q is real, symmetric, and positive semidefinite.",
+      "proof_role": ["T7"],
+      "domain_meaning": "Q can serve as a physical covariance and, for Hamiltonian directions, as a Kossakowski matrix.",
+      "testable": true,
+      "plausibility_evidence": "Quadratic covariation matrices of real continuous semimartingales are positive semidefinite.",
+      "violation_consequence": "The cross-Kraus map need not be completely positive and the induced correction need not be a valid GKSL dissipator.",
+      "stress_test": "Use an indefinite symmetric Q and compute a Choi or Kossakowski negativity witness.",
+      "relaxation_path": "Allow an indefinite correction only when an independently specified drift compensates it so that the total generator remains in the CP cone."
+    }
+  ]
+}

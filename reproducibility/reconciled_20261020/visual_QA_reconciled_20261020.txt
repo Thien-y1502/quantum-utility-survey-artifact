@@ -1,0 +1,29 @@
+KIỂM TRA TRỰC QUAN CÓ GIỚI HẠN — 20/10/2026
+
+PDF kiểm tra:
+SHA-256 ff4a666b9f841a333e0592c6b96f031b61bf8eefcc3e42ce8d55b8038ad9989e
+120 trang; biên dịch Tectonic; không có overfull hbox trong lượt TeX cuối.
+Còn 168 cảnh báo underfull; không coi số cảnh báo là số lỗi khoa học.
+
+Đã xem PNG của bản cuối ở chiều lớn 1500 px cho các trang:
+3: đối chiếu antecedent Metric–Noise–Resource.
+7: sơ đồ tuyển chọn, 160 + 7 nguồn chưa có toàn văn, caption và mũi tên.
+25: hình trạng thái–kênh, chú giải đã chuyển khỏi đường biên và caption.
+32: điều kiện định lý tổng quát hóa QML và giới hạn suy diễn.
+56: surface-SC/repetition-SC và blueprint GKP/squeezed-vacuum.
+58: văn bản chuyển tiếp sang bảng kết quả thuật toán.
+59: hàng QSVT đã nằm đúng bốn cột.
+65: hàng generalization với logarithm và residual-change.
+79: hàng đầu bảng gap-atlas đã có đủ năm cột.
+
+Không thấy chữ/hình bị cắt hoặc chồng lấn ở các trang đã nêu sau chỉnh sửa.
+Sơ đồ PRISMA đã tăng khoảng cách giữa nhánh không ưu tiên và nhánh không tải
+được; màu không phải tín hiệu duy nhất vì mỗi ô có số và nhãn.
+Đã thống nhất nhãn chú thích thành Figure, không còn Fig. do class mặc định.
+Đã xem cả PNG riêng của hình trạng thái–kênh sau khi tái sinh bằng Python.
+Màu kết hợp nét liền/nét đứt và dấu tròn/vuông, phổ giữ cả trị riêng âm.
+
+Đây là kiểm tra của trợ lý trên màn hình, KHÔNG phải chứng nhận tiếp cận,
+kiểm tra in thử, review độc lập, hoặc kiểm tra toàn bộ 120 trang.
+Các trang khác và phong cách văn bản toàn bài chưa được xác nhận ở đợt này.
+Không có kết quả thực thi MATLAB trong hồ sơ.

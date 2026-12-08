@@ -1,0 +1,23 @@
+﻿stage,substage,count,status,definition
+IDENTIFICATION,SEARCH_RESULT_RECORDS_ALL_SOURCES,3041,FROZEN_V1,OpenAlex query hits + Crossref query hits + Firecrawl results + local-library index rows before within-source consolidation
+DEDUPLICATION,WITHIN_SOURCE_REPEATED_HITS_CONSOLIDATED,241,FROZEN_V1,Repeated OpenAlex/Crossref query hits consolidated before the multi-source merge
+DEDUPLICATION,SOURCE_RECORDS_ENTERING_GLOBAL_MERGE,2800,FROZEN_V1,OpenAlex 1179 + Crossref 684 + Firecrawl 640 + local library 297
+DEDUPLICATION,GLOBAL_EXACT_DUPLICATE_RECORDS_MERGED,242,FROZEN_V1,"Exact DOI, arXiv ID, or normalized-title equality across multi-source inputs; fuzzy duplicates deferred"
+DEDUPLICATION,TOTAL_REPEATED_OR_DUPLICATE_ROWS_REMOVED,483,FROZEN_V1,Within-source repeated hits plus exact duplicates removed during the global merge
+DEDUPLICATION,UNIQUE_WORK_FAMILIES,2558,FROZEN_V1,Conservative work-family count after exact merging
+PRIORITIZATION,BALANCED_HUMAN_REVIEW_QUEUE,600,AWAITING_HUMAN_REVIEW,Coverage-balanced prereview queue; not final inclusion
+PRIORITIZATION,DISCOVERY_HOLDING_POOL,1958,NOT_EXCLUDED,Not yet promoted to the 600-record queue; retained for saturation checks
+IDENTITY,CROSSREF_PASS,425,VERIFIED_METADATA_ONLY,DOI resolves and title/year are consistent
+IDENTITY,CROSSREF_REVIEW_OR_MISMATCH,4,HUMAN_CHECK_REQUIRED,Resolved DOI with discrepancy
+IDENTITY,NO_DOI_OR_UNRESOLVED,171,HUMAN_CHECK_REQUIRED,No DOI or Crossref could not resolve it
+VENUE,SJR_2024_Q1_Q2_MATCH,402,PRIORITIZATION_ONLY,SJR 2024 snapshot; not a current-2026 quartile claim
+VENUE,SJR_2024_Q3_Q4,10,CORE_EXCLUSION_SUGGESTION,Requires human confirmation; excluded from central evidence under user protocol
+VENUE,UNRESOLVED_OR_CONFERENCE,188,HUMAN_CHECK_REQUIRED,Includes possible conferences and unmatched journals
+TITLE_ABSTRACT,HUMAN_SCREENING_DECISIONS,0,PENDING,No machine routing suggestion is counted as a final screening decision
+REPORT_RETRIEVAL,REPORTS_SOUGHT,300,FROZEN_PRIORITY_COHORT,Top 300 Q1/Q2 metadata-pass priority records
+REPORT_RETRIEVAL,REPORTS_WITH_PDF_PATH,100,FROZEN_V1,Local user-supplied or legally retrieved PDF
+REPORT_RETRIEVAL,REPORTS_NOT_RETRIEVED,200,ACCESS_LIMITED,No legal PDF path obtained in current pass
+FULLTEXT,READABLE_IN_V1_COHORT,100,PAGE_TEXT_AVAILABLE,Readable text with page markers; not semantic inclusion
+FULLTEXT,UNIQUE_READABLE_UNION_V0_V1,135,PAGE_TEXT_AVAILABLE,Unique readable works across pilot and v1 extraction
+EVIDENCE,PAGE_LOCATED_CANDIDATE_PASSAGES,1577,UNVERIFIED,Keyword-routed passages awaiting semantic review
+INCLUSION,FINAL_INCLUDED_STUDIES,0,NOT_YET_DETERMINED,Cannot be set before dual review and adjudication

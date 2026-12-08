@@ -1,0 +1,36 @@
+{
+  "status": "WORKING_CHECKPOINT_NOT_SUBMISSION_READY",
+  "build": "PASS",
+  "pages": 120,
+  "bibliography": 138,
+  "numbered_equation_labels": 26,
+  "overfull_hbox_warnings": 0,
+  "underfull_warnings": 168,
+  "warning_count_basis": "Final TeX pass only, not repeated console passes",
+  "located_content_pages": {
+    "joint entanglement": [
+      27
+    ],
+    "Matched one-use": [
+      29
+    ],
+    "relative root-mean-square": [
+      31
+    ],
+    "decoder throughput and completion latency": [
+      86
+    ]
+  },
+  "main_sha256": "a2a7ff704360c11f96cf9499ced4594213a1ddd37701dcb0299a6019988529c5",
+  "pdf_sha256": "ff4a666b9f841a333e0592c6b96f031b61bf8eefcc3e42ce8d55b8038ad9989e",
+  "historical_retrieval_accounting": "PASS",
+  "not_certified": [
+    "all-source semantic audit",
+    "novelty",
+    "complete PRISMA reporting and human provenance",
+    "MATLAB execution",
+    "all-page visual review",
+    "all-prose style compliance",
+    "journal fit or acceptance"
+  ]
+}

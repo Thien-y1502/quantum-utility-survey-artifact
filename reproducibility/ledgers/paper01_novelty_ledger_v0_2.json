@@ -1,0 +1,153 @@
+{
+  "project_id": "QSS-PAPER01-FOUNDATION",
+  "version": "0.2",
+  "status_date": "2026-10-15",
+  "candidate_contribution": "Internal candidate only: an explicit monotone-time step-two signature compiler with a rank-adaptive closed-polygon residual realization, followed by an exactly CPTP quantum word under autonomous GKSL drift and Hamiltonian-only signed controls.",
+  "technical_obstruction": "The joint logarithm needed to retain time-control rough area can leave the completely-positive cone, while a conservative drift split can discard the same area and lose order; therefore the target signature must be realized by a physical word rather than exponentiated as one unconstrained effective generator.",
+  "new_technical_object": "A monotone-time signature compiler: a map from (h,x,A) with h>0 and skew A to a finite sequence of augmented increments with nonnegative total time, exactly matching first and second signature levels, and admitting an exactly CPTP quantum realization.",
+  "mechanism": "Three base increments reproduce the first level and time-control area. Their induced spatial area is subtracted, and the residual skew matrix is factored by congruence against the order form of an odd closed polygon. Hamiltonian signed-control factors are unitary channels and the single positive-time GKSL factor is CPTP, so their composition is CPTP.",
+  "algorithmic_consequence": "A degree-two rough increment can be represented using three base factors plus rank(R)+1 residual factors, hence at most m+4 factors, while retaining the full step-two response and avoiding the non-CP joint-log update in the stated finite-dimensional model.",
+  "gap_types": [
+    "physicality_order_obstruction",
+    "monotone_time_exact_realization",
+    "rank_adaptive_word_length",
+    "rough_stability_gap",
+    "matched_budget_evidence_gap",
+    "higher_level_signature_image_gap"
+  ],
+  "closest_work_groups": {
+    "signature_realization_and_inversion": [
+      "Friz and Victoir, arXiv:math/0602345",
+      "Chang et al., arXiv:1612.04454",
+      "Rauscher et al., arXiv:2310.10619",
+      "signature inversion works arXiv:2304.01862 and arXiv:1112.0452",
+      "Flint and Lyons, arXiv:1505.01298"
+    ],
+    "signature_algebra_and_varieties": [
+      "arXiv:1804.08325",
+      "arXiv:2407.20405",
+      "arXiv:2602.13011",
+      "arXiv:1809.01588",
+      "arXiv:2512.14218"
+    ],
+    "positive_controls_and_splittings": [
+      "Gichev, arXiv:math/0003203",
+      "Podobryaev, arXiv:2203.02267",
+      "Hofstatter and Koch, arXiv:1709.08473",
+      "Chin, arXiv:physics/0312005"
+    ],
+    "rough_and_quantum_dynamics": [
+      "Boutaib, arXiv:2201.12541",
+      "Li and Gao, arXiv:2512.00674",
+      "dynamic-decoupling warning, arXiv:1710.11133",
+      "quantum-control reference, arXiv:1506.04311"
+    ],
+    "hamiltonian_engineering_and_integrators": [
+      "Beschastnyi, Patel and Tinoco, arXiv:2609.18911",
+      "structure-preserving quantum integrators arXiv:2103.01194, arXiv:2409.08898, arXiv:2408.14105, arXiv:2511.12012, arXiv:2407.03576, arXiv:1205.1379, and arXiv:1409.6184"
+    ]
+  },
+  "collision_searches": [
+    {
+      "type": "exact_and_terminology",
+      "query_family": "monotone-time exact step-two signature realization; time-augmented signature compiler; positive-time Chen word; closed polygon skew area realization",
+      "outcome": "No exact full-stack collision was located inside the documented search boundary. Absence is not treated as proof of novelty; exact-real polygon literature remains an open risk."
+    },
+    {
+      "type": "mathematical_equivalence",
+      "query_family": "signature inversion, free nilpotent reachability, signature varieties, skew-matrix congruence, closed polygon area, positive control semigroups",
+      "outcome": "Generic signature realization, unconstrained inversion and rank constraints are established. The candidate cannot claim these components; only their monotone-time CPTP coupling remains potentially differentiating."
+    },
+    {
+      "type": "representation",
+      "query_family": "convex hull adjoint orbit Hamiltonian simulation; average Hamiltonian; pulse engineering; completely positive channel products",
+      "outcome": "A direct 2026 collision was found for generic convex-hull/adjoint-orbit Hamiltonian engineering in arXiv:2609.18911. All such novelty wording was removed."
+    },
+    {
+      "type": "objective_and_update_rule",
+      "query_family": "CPTP high-order integrator, Kraus integrator, W-map, low-rank Lindblad integrator, log-ODE quantum channel",
+      "outcome": "High-order CPTP integration is prior art. The candidate may not claim first structure preservation or superior accuracy without matched-budget evidence."
+    },
+    {
+      "type": "historical_and_cross_domain",
+      "query_family": "positive coefficient splitting no-go, commutator-free exponential products, rough Magnus expansion, signature cumulants, stochastic Lie group integrators",
+      "outcome": "The physicality-order tension is connected to established positive-splitting barriers and Magnus/signature expansions; the exact compiler must be framed as a constrained realization result, not discovery of the general obstruction."
+    }
+  ],
+  "novelty_falsification": {
+    "reparameterization": "PARTIAL_PASS: the monotone-time constraint is not removed by a coordinate relabeling, but the residual polygon factorization uses standard skew congruence.",
+    "application_only_change": "CONDITIONAL_PASS: the algebraic compiler is not merely a quantum application, yet its significance depends on a quantum consequence that generic signature realization alone does not provide.",
+    "module_composition": "HIGH_RISK: base matching, polygon realization and CPTP composition are individually elementary or known; a broader theorem or sharp consequence is needed to prevent a reviewer from viewing the result as assembly.",
+    "stronger_backbone": "NOT_APPLICABLE_TO_THEOREM; must be controlled in experiments.",
+    "extra_data": "NOT_APPLICABLE_TO_THEOREM; must be controlled in experiments.",
+    "compute_parameter_confounding": "OPEN: factor count, matrix exponentials and pulse variation must be matched against competitors."
+  },
+  "formal_chain": {
+    "obstruction": "joint-log retention of rough time-control area may violate CP; a safe split can omit that area",
+    "technical_object": "monotone-time exact step-two signature compiler",
+    "mechanism": "three-factor time-area match plus rank-adaptive closed residual polygon",
+    "algorithmic_consequence": "bounded-factor exactly CPTP product with degree-two response preservation",
+    "falsifiable_predictions": [
+      "The compiler residuals vanish to floating-point tolerance for arbitrary algebraically admissible (h,x,A) with h>0.",
+      "Its quantum word remains CPTP while a constructed joint-log update has a negative Choi eigenvalue.",
+      "Under natural rough scaling, accumulated endpoint error follows the rate implied by the proved local remainder and stability constants.",
+      "Any claimed efficiency advantage disappears if matched-budget physical baselines equal or beat its error-cost curve."
+    ]
+  },
+  "feasibility_checks": [
+    {
+      "check": "exact_level_two_compilation",
+      "status": "EXECUTED_PASS",
+      "evidence": "work/paper01_redesign_signature_word_sandbox.py; 1000 randomized cases, residuals at numerical tolerance."
+    },
+    {
+      "check": "residual_rank_stage_bound",
+      "status": "PROOF_PASS_NARROW_SCOPE",
+      "evidence": "research/27_internal_paper01_redesign_proof_convergence_cost_v0_2.md; applies only to the residual closed-polygon subproblem."
+    },
+    {
+      "check": "compiled_word_cptp",
+      "status": "PROOF_AND_NUMERICAL_PASS_BOUNDED_MODEL",
+      "evidence": "Finite-dimensional autonomous GKSL drift plus Hamiltonian-only signed controls."
+    },
+    {
+      "check": "same_s2_full_endpoint",
+      "status": "REJECTED_AS_GENERAL_CLAIM",
+      "evidence": "Only equality through Dyson-Chen degree two plus a third-order remainder is retained."
+    },
+    {
+      "check": "rough_global_convergence",
+      "status": "CONDITIONAL_NOT_FROZEN",
+      "evidence": "Local BV estimate exists; global rough theorem and constants remain open."
+    },
+    {
+      "check": "competitive_accuracy_cost",
+      "status": "NOT_SUPPORTED",
+      "evidence": "Exploratory tests are insufficient and did not show uniform dominance."
+    },
+    {
+      "check": "full_step_three_characterization",
+      "status": "NOT_ACHIEVED",
+      "evidence": "work/paper01_redesign_moment_cone_sandbox.py covers only a one-drift-letter quotient."
+    }
+  ],
+  "reviewer_one_verdict": "CONTINUE: correctness core passes; rough convergence and novelty remain conditional.",
+  "reviewer_two_verdict": "MAJOR REVISION: top-venue significance and competitive evidence are not established.",
+  "documented_search_boundary": "Foundational through 2026-10-15. Thirty closest primary works are compared at method level in research/26_internal_paper01_redesign_equivalence_audit_v0_2.md, extending the original 46-record literature ledger. Searches covered terminology, history, mathematical equivalence, representation, objective, update rule, positive-control and cross-domain splitting literatures.",
+  "unresolved_collision_risks": [
+    "An exact closed-polygon skew-area realization or word-length theorem may exist under symplectic, control, cubature or geometric-integration terminology.",
+    "The three-base-increment formula may be an unremarked special case of a general monotone signature inversion theorem.",
+    "Recent 2025-2026 works have limited forward-citation coverage.",
+    "A reviewer may regard the candidate as a composition of known ingredients unless a stronger hierarchy, optimality theorem or decisive application is closed."
+  ],
+  "audit_artifacts": [
+    "research/25_internal_paper01_redesign_candidate_v0_2.md",
+    "research/26_internal_paper01_redesign_equivalence_audit_v0_2.md",
+    "research/27_internal_paper01_redesign_proof_convergence_cost_v0_2.md",
+    "research/28_internal_paper01_redesign_two_pass_redteam_v0_2.md",
+    "work/paper01_redesign_signature_word_sandbox.py",
+    "work/paper01_redesign_moment_cone_sandbox.py"
+  ],
+  "release_status": "BLOCKED_PENDING_THEORY_EXPERIMENT_AND_SECOND_REVIEW_RERUN",
+  "decision": "CONTINUE_DEVELOPMENT_DO_NOT_WRITE"
+}

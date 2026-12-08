@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-20",
+  "project": "Quantum Survey; not Paper01 or the private doctoral programme",
+  "release_state": "NOT_READY",
+  "venue": "DEFERRED_BY_USER",
+  "venue_is_not_a_blocker_to_master_revision": true,
+  "completed_this_pass": [
+    "Reconciled 300 priority records into 133 assessed, 160 historical retrieval failures/non-PDF responses, and 7 with no location in the recorded map.",
+    "Preserved 33 earlier successful retrievals despite later failure statuses; original 132-source selection unchanged.",
+    "Corrected the Caro generalization scaling and stated locality, loss, sampling, encoding, logarithmic and residual-change boundaries.",
+    "Separated surface-SC threshold and repetition-SC logical-error constructions.",
+    "Corrected photonic hybrid-cluster architecture attribution in three locations.",
+    "Separated synthetic tomography results from hardware evidence.",
+    "Corrected the evidence type of the numerical qLDPC threshold.",
+    "Repaired missing column separators in the QSVT result row and first gap-atlas row.",
+    "Added the published Metric-Noise-Resource antecedent as an auxiliary contextual reference, not a new core-corpus record.",
+    "Bound 17 targeted source-result inspections to source hashes and manuscript-row hashes.",
+    "Retained one main.tex and preserved all original references."
+  ],
+  "evidence_limits": {
+    "targeted_source_result_checks": 17,
+    "result_table_rows": 82,
+    "targeted_checks_are_not_full_row_certification": true,
+    "systematic_frontier_cutoff": "2026-10-09",
+    "targeted_comparison_search_date": "2026-10-20",
+    "targeted_search_is_not_all_domain_refresh": true,
+    "matlab_execution": "NOT_TESTED",
+    "human_dual_review": "NOT_ESTABLISHED_BY_AVAILABLE_RETURN_RECORDS",
+    "all_page_visual_review": "NOT_TESTED"
+  },
+  "remaining_scientific_work": [
+    {
+      "gate": "G2/G4 closest-work boundary",
+      "status": "UNRESOLVED",
+      "evidence": "The MNR antecedent already supplies full-stack resource optimization. Benchmarking syntheses discovered in the targeted search require complete method-level comparison.",
+      "next_action": "Complete source-level comparison and domain-complete update, keeping preprints separate from the frozen journal corpus."
+    },
+    {
+      "gate": "G13 claim-to-source support",
+      "status": "IN_PROGRESS",
+      "evidence": "The present source inspections found real omissions and misattributions; the other result and mathematical-bridge statements cannot be certified by DOI validation alone.",
+      "next_action": "Continue sentence- and result-level checks, prioritizing quantified claims, theorem conditions and cross-domain transfers."
+    },
+    {
+      "gate": "G7/G12 reporting and provenance",
+      "status": "IN_PROGRESS",
+      "evidence": "Retrieval accounting is reconciled, but historical failed requests have incomplete per-attempt URLs/timestamps and available review returns describe AI-assisted coding.",
+      "next_action": "Document the limits of retrospective replay, prepare a privacy-safe evidence archive, and obtain accountable author confirmation without inventing missing history."
+    }
+  ],
+  "human_decisions_reserved": [
+    "Scientific approval and acceptance of claims",
+    "Authorship, affiliations, declarations and disclosure",
+    "Target journal and public release",
+    "Submission"
+  ],
+  "not_claimed": [
+    "Breakthrough or first-ever full-stack framework",
+    "Complete coverage of quantum science",
+    "All 82 rows semantically verified",
+    "Executed MATLAB experiments",
+    "Two independent human reviews",
+    "Guaranteed Q1 or Nature-family acceptance"
+  ],
+  "continuation_source": "main.tex in this directory; previous checkpoint directories remain unchanged",
+  "build_truth": "See release_checks.json for actual PDF hashes and executed build results"
+}

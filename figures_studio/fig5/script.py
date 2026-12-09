@@ -19,17 +19,18 @@ xx = np.array([float(r["XX"]) for r in rows])
 zz = np.array([float(r["ZZ"]) for r in rows])
 lmin = np.array([float(r["min_partial_transpose_eigenvalue"]) for r in rows])
 
-fig, ax = plt.subplots(1, 2, figsize=(7.0, 3.65))
-fig.subplots_adjust(wspace=0.30, top=0.72, bottom=0.17, left=0.10, right=0.98)
+fig, ax = plt.subplots(1, 2, figsize=(6.5, 3.60))
+fig.subplots_adjust(wspace=0.33, top=0.73, bottom=0.17, left=0.10, right=0.98)
 
 ax[0].plot(eta, xx, color=qk.OI["blue"], ls="-", marker="o", markevery=20, ms=4.2, lw=1.8, label=r"$\langle X \otimes X \rangle = \eta$")
 ax[0].plot(eta, zz, color=qk.OI["orange"], ls="--", marker="s", markevery=20, ms=4.2, lw=1.8, label=r"$\langle Z \otimes Z \rangle = 1$")
-ax[0].set(xlim=(0, 1), ylim=(-0.05, 1.15),
+ax[0].set(xlim=(-0.04, 1.04), ylim=(-0.05, 1.15),
+          xticks=[0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
           xlabel=r"Coherence multiplier $\eta$",
           ylabel="Joint expectation")
-ax[0].set_title("(a) Basis-dependent correlation", pad=32)
+ax[0].set_title("(a) Basis-dependent correlation")
 qk.style_axes(ax[0])
-ax[0].legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=8.6, columnspacing=0.6, frameon=True)
+qk.place_panel_top_legend(ax[0], ncol=2, fontsize=8.5, pad=5.5, columnspacing=0.55)
 
 ax[1].plot(eta, lmin, color=qk.OI["blue"], ls="-", marker="o", markevery=20, ms=4.2, lw=1.8,
            label=r"$\lambda_{\min}(\omega_\eta^{T_B}) = -\eta/2$")
@@ -38,7 +39,7 @@ ax[1].scatter([0.0], [0.0], color=qk.OI["orange"], zorder=5, s=44)
 qk.add_clean_lateral_callout(
     ax[1],
     xy=(0.0, 0.0),
-    xytext=(0.45, -0.10),
+    xytext=(0.14, -0.36),
     text=r"Separable ($\eta=0$)",
     color=qk.OI["orange"],
     side="right",
@@ -46,12 +47,13 @@ qk.add_clean_lateral_callout(
     fontsize=8.8,
     bold=True,
 )
-ax[1].set(xlim=(-0.03, 1.0), ylim=(-0.56, 0.08),
+ax[1].set(xlim=(-0.04, 1.04), ylim=(-0.56, 0.08),
+          xticks=[0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
           xlabel=r"Coherence multiplier $\eta$",
           ylabel="Minimum eigenvalue")
-ax[1].set_title("(b) Partial-transpose witness", pad=32)
+ax[1].set_title("(b) Partial-transpose witness")
 qk.style_axes(ax[1])
-ax[1].legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=8.6, columnspacing=0.6, frameon=True)
+qk.place_panel_top_legend(ax[1], ncol=2, fontsize=8.5, pad=5.5, columnspacing=0.55)
 
 qk.export_figure(
     fig, HERE, "fig5",

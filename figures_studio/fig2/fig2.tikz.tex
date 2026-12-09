@@ -19,83 +19,88 @@
 \definecolor{oiSlate}{HTML}{2C3E50}
 \definecolor{oiSlateBg}{HTML}{F4F6F8}
 
-\newcommand{\btitle}[1]{{\rmfamily\fontsize{9.6}{11.2}\selectfont\bfseries #1}}
+\newcommand{\btitle}[1]{{\rmfamily\fontsize{9.4}{11.0}\selectfont\bfseries #1}}
 
 \begin{document}
 \begin{tikzpicture}[
-  font=\rmfamily\fontsize{9.5}{11.0}\selectfont,
+  font=\rmfamily\fontsize{9.2}{10.8}\selectfont,
   >=Stealth,
   line cap=round,
   line join=round,
   oarr/.style={->, line width=1.15pt, rounded corners=3pt},
   darr/.style={<->, line width=1.05pt, rounded corners=3pt},
-  lblpill/.style={
+  lblplain/.style={
     font=\rmfamily\fontsize{8.8}{10.2}\selectfont\bfseries,
-    fill=white, inner sep=2.5pt, rounded corners=1.5pt, align=center
+    inner sep=2pt, align=center
   },
   box/.style={
     draw=#1, fill=#1Bg, line width=1.05pt, rounded corners=3.5pt,
-    inner sep=5.5pt, align=center
+    inner sep=5.0pt, align=center
   },
   hdr/.style={
-    font=\rmfamily\fontsize{10.2}{11.8}\selectfont\bfseries, anchor=center
+    font=\rmfamily\fontsize{10.0}{11.6}\selectfont\bfseries, anchor=center
   },
   ringframe/.style={
     draw=#1, fill=#1Bg!26!white, line width=1.10pt, dashed, rounded corners=5pt,
-    inner sep=10pt
+    inner sep=9pt
   }
 ]
 
-% Left Band: Layers 1-4 (Physical -> Logical -> Algorithmic -> Learning)
-\node[box=oiBlue, text width=4.55cm, minimum height=1.22cm] (L1) at (0, 0) {
+% Strictly mirror-symmetric around x = 0 so (auditbar.north) -- (core.south) is 0.00 deg vertical!
+\node[box=oiPurple, line width=1.55pt, text width=3.90cm, minimum height=3.30cm, anchor=center] (core)
+  at (0, 0) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Core Mathematical,}\\[1pt]
+  \btitle{Information \& Resource}\\[1pt]
+  \btitle{Substrate}\\[5pt]
+  Hilbert spaces, CPTP maps,\\
+  entropy \& Fisher geometry,\\
+  block \mbox{encodings}, tensor rank,\\
+  and resource monotones
+};
+
+% Left Band: Layers 1-4 (anchor=east at x = -3.05cm, uniform height 1.32cm)
+\node[box=oiBlue, text width=4.35cm, minimum height=1.32cm, anchor=east] (L1) at (-3.05cm, 2.64cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{1. Hardware, Control \& Drift}\\[2pt]
   Lindblad control, leakage, calibration
 };
-\node[box=oiGreen, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L1] (L2) {
+\node[box=oiGreen, text width=4.35cm, minimum height=1.32cm, anchor=east] (L2) at (-3.05cm, 0.88cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{2. QEC \& Fault Tolerance}\\[2pt]
   Stabilizers, decoders, factories ($\mathbf{R}_{\mathrm{FT}}$)
 };
-\node[box=oiPurple, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L2] (L3) {
+\node[box=oiPurple, text width=4.35cm, minimum height=1.32cm, anchor=east] (L3) at (-3.05cm, -0.88cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{3. Algorithms \& Simulation}\\[2pt]
   QSVT, chemistry, inclusive $C_{\mathrm{total}}$
 };
-\node[box=oiGold, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L3] (L4) {
+\node[box=oiGold, text width=4.35cm, minimum height=1.32cm, anchor=east] (L4) at (-3.05cm, -2.64cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{4. QML, QDL \& AI-for-Quantum}\\[2pt]
   Kernels, barren plateaus, control guards
 };
 
-% Center Concentric Core Substrate (vertically centered between L1 and L4!)
-\coordinate (midLeftY) at ($(L1.north)!0.50!(L4.south)$);
-\coordinate (coreX) at ($(L1.east) + (3.25cm, 0)$);
-\node[box=oiPurple, line width=1.55pt, text width=3.95cm, minimum height=3.15cm, anchor=center] (core)
-  at (coreX |- midLeftY) {
-  \btitle{Core Mathematical,}\\[1pt]
-  \btitle{Information \& Resource}\\[1pt]
-  \btitle{Substrate}\\[6pt]
-  Hilbert spaces, CPTP maps,\\
-  entropy \& Fisher geometry,\\
-  block encodings, tensor rank,\\
-  and resource monotones
-};
-
-% Right Band: Layers 5-8 (Sensing -> Networks -> Software -> Classical Frontier)
-\coordinate (rightX) at ($(core.east) + (1.28cm, 0)$);
-\node[box=oiOrange, text width=4.55cm, minimum height=1.22cm, anchor=west] (L5)
-  at (rightX |- L1.center) {
+% Right Band: Layers 5-8 (anchor=west at x = +3.05cm, EXACT same height 1.32cm)
+\node[box=oiOrange, text width=4.35cm, minimum height=1.32cm, anchor=west] (L5) at (3.05cm, 2.64cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{5. Sensing \& Metrology}\\[2pt]
   Fisher bounds under equal aperture/loss
 };
-\node[box=oiPurple, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L5] (L6) {
+\node[box=oiPurple, text width=4.35cm, minimum height=1.32cm, anchor=west] (L6) at (3.05cm, 0.88cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{6. Networks, QKD \& Security}\\[2pt]
   Bell-pair service $\mathcal{S}$, composable secrecy
 };
-\node[box=oiSlate, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L6] (L7) {
+\node[box=oiSlate, text width=4.35cm, minimum height=1.32cm, anchor=west] (L7) at (3.05cm, -0.88cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{7. Software \& Standards}\\[2pt]
-  Circuit IR, provenance, conformance
+  Circuit IR, \mbox{provenance}, conformance
 };
-\node[box=oiBlue, text width=4.55cm, minimum height=1.22cm, below=0.45cm of L7] (L8) {
+\node[box=oiBlue, text width=4.35cm, minimum height=1.32cm, anchor=west] (L8) at (3.05cm, -2.64cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{8. Evidence \& Classical Frontier}\\[2pt]
-  Tensor networks, dequantization, surrogates
+  Tensor networks, \mbox{dequantization}, surrogates
 };
 
 % Orthogonal distribution buses from Core Hub -> Left Band (L1..L4) and Core Hub -> Right Band (L5..L8)
@@ -116,34 +121,33 @@
 \draw[oarr, oiBlue] (busR |- L7.center) -- (L7.west);
 \draw[oarr, oiBlue] (busR |- L8.center) -- (L8.west);
 
-% Orthogonal bidirectional cross-layer perimeter links along outer left & outer right gutters
-\coordinate (outL) at ($(L1.west) + (-0.42cm, 0)$);
-\coordinate (outR) at ($(L5.east) + (0.42cm, 0)$);
+% Wider outer gutters (0.58cm) so all horizontal entry stubs are >= 5.8mm straight!
+\coordinate (outL) at ($(L1.west) + (-0.58cm, 0)$);
+\coordinate (outR) at ($(L5.east) + (0.58cm, 0)$);
 \draw[darr, oiOrange, dashed] (L1.west) -- (outL |- L1.center) -- (outL |- L4.center) -- (L4.west);
-\draw[darr, oiOrange, dashed] (L2.west) -- (outL |- L2.center);
-\draw[darr, oiOrange, dashed] (L3.west) -- (outL |- L3.center);
+\draw[oarr, oiOrange, dashed] (outL |- L2.center) -- (L2.west);
+\draw[oarr, oiOrange, dashed] (outL |- L3.center) -- (L3.west);
 
 \draw[darr, oiOrange, dashed] (L5.east) -- (outR |- L5.center) -- (outR |- L8.center) -- (L8.east);
-\draw[darr, oiOrange, dashed] (L6.east) -- (outR |- L6.center);
-\draw[darr, oiOrange, dashed] (L7.east) -- (outR |- L7.center);
+\draw[oarr, oiOrange, dashed] (outR |- L6.center) -- (L6.east);
+\draw[oarr, oiOrange, dashed] (outR |- L7.center) -- (L7.east);
 
-% Bottom Concentric Falsification & Reproducibility Audit Spine
+% Symmetric Bottom Spine centered strictly at x = 0!
 \path let \p1=(L1.west), \p2=(L5.east), \n1={\x2-\x1-13pt} in
-  node[box=oiSlate, text width=\n1, minimum height=1.05cm, anchor=north west] (auditbar)
-  at ($(L4.south west) + (0, -0.68cm)$) {
+  node[box=oiSlate, text width=\n1, minimum height=1.05cm, anchor=north] (auditbar)
+  at (0, -3.98cm) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
   \btitle{Outer Cross-Layer Audit \& Falsification Loop (G0--G9)}\\[2pt]
-  Domain value $\to$ inclusive resources $\to$ matched classical comparator $\to$ independent reproduction $\to$ operational utility
+  Domain value $\to$ inclusive resources $\to$ matched classical \mbox{comparator} $\to$ independent reproduction $\to$ operational utility
 };
 
-% Orthogonal return arrows from L4, L8, and auditbar back to Core
+% Strictly vertical return arrows (ZERO diagonal slant!) + adjacent label (no shaft cut!)
 \draw[oarr, oiSlate, dashed] (L4.south) -- (L4.south |- auditbar.north);
 \draw[oarr, oiSlate, dashed] (L8.south) -- (L8.south |- auditbar.north);
-\draw[oarr, oiOrange, dashed] (auditbar.north) -- (core.south);
-\node[lblpill, text=oiOrange, draw=oiOrange!60, line width=0.5pt]
-  at ($(auditbar.north)!0.50!(core.south)$) {Falsification return};
+\draw[oarr, oiOrange, dashed] (auditbar.north) -- (core.south)
+  node[midway, right=4pt, lblplain, text=oiOrange] {Falsification\\return};
 
-% Outer concentric title & frame
-\node[hdr, text=oiSlate] (T2) at ($(core.north |- L1.north) + (0, 0.58cm)$)
+\node[hdr, text=oiSlate] (T2) at (0, 3.88cm)
   {Layered Concentric Quantum Full-Stack Evidence \& Cross-Layer Audit Architecture};
 
 \begin{scope}[on background layer]

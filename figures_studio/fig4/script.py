@@ -33,8 +33,8 @@ idx = np.array([int(r["output_rz_or_idx"]) for r in spec])
 ev_ad = np.array([float(r["amplitude_damping"]) for r in spec])
 ev_tr = np.array([float(r["transpose"]) for r in spec])
 
-fig, axs = plt.subplots(2, 2, figsize=(7.0, 6.75))
-fig.subplots_adjust(hspace=0.68, wspace=0.30, top=0.89, bottom=0.09, left=0.10, right=0.98)
+fig, axs = plt.subplots(2, 2, figsize=(6.5, 6.25))
+fig.subplots_adjust(hspace=0.58, wspace=0.32, top=0.90, bottom=0.09, left=0.11, right=0.98)
 
 a = axs[0, 0]
 a.plot(gx, gz, color=qk.OI["blue"], lw=1.8, label="Input Bloch boundary")
@@ -46,38 +46,38 @@ for t in np.linspace(0, 2 * np.pi, 8, endpoint=False):
                arrowprops={"arrowstyle": "-|>", "color": qk.OI["grey"], "lw": 0.8})
 a.set(xlabel=r"Bloch coordinate $r_x$", ylabel=r"Bloch coordinate $r_z$",
       xlim=(-1.22, 1.22), ylim=(-1.25, 1.22))
-a.set_title(r"(a) Bloch section ($r_y=0$, $\gamma=0.55$)", pad=30)
+a.set_title(r"(a) Bloch section ($r_y=0$, $\gamma=0.55$)")
 a.set_aspect("equal")
 qk.style_axes(a)
-a.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=8.5, columnspacing=0.6, handlelength=1.4, frameon=True)
+qk.place_panel_top_legend(a, ncol=2, fontsize=8.5, pad=5.0, columnspacing=0.6, handlelength=1.4)
 
 a = axs[0, 1]
 a.axhline(0.0, color=qk.OI["slate"], lw=0.9, ls=":")
-a.plot(idx - 0.08, ev_ad, "o", color=qk.OI["blue"], ms=6.2, label="Amplitude damping (CPTP)")
-a.plot(idx + 0.08, ev_tr, "s", color=qk.OI["orange"], ms=6.2, label="Transpose (non-CP)")
+a.plot(idx - 0.08, ev_ad, "o", color=qk.OI["blue"], ms=6.0, label="Amp. damping (CPTP)")
+a.plot(idx + 0.08, ev_tr, "s", color=qk.OI["orange"], ms=6.0, label="Transpose (non-CP)")
 a.set(xlabel="Ordered eigenvalue index", ylabel=r"Eigenvalue of $C = J/2$",
       xticks=[1, 2, 3, 4], ylim=(-0.65, 0.85))
-a.set_title("(b) Reference-system validity", pad=42)
+a.set_title("(b) Reference-system validity")
 qk.style_axes(a)
-a.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=1, fontsize=8.6, frameon=True)
+qk.place_panel_top_legend(a, ncol=2, fontsize=8.5, pad=5.0, columnspacing=0.5, handlelength=1.2, handletextpad=0.25)
 
 a = axs[1, 0]
 a.plot(gamma, px, color=qk.OI["blue"], ls="-", marker="o", markevery=20, ms=4.2, lw=1.75, label=r"$p_{X+}$ ($X$ basis)")
 a.plot(gamma, pz, color=qk.OI["orange"], ls="--", marker="s", markevery=20, ms=4.2, lw=1.75, label=r"$p_{Z1}$ ($Z$ basis)")
 a.set(xlabel=r"Decay probability $\gamma$", ylabel="Born outcome probability",
-      xlim=(0, 1), ylim=(-0.04, 1.08))
-a.set_title(r"(c) Measurement choice on $|+\rangle$", pad=30)
+      xlim=(-0.04, 1.04), ylim=(-0.05, 1.08), xticks=[0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
+a.set_title(r"(c) Measurement choice on $|+\rangle$")
 qk.style_axes(a)
-a.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=8.6, columnspacing=0.6, frameon=True)
+qk.place_panel_top_legend(a, ncol=2, fontsize=8.5, pad=5.0, columnspacing=0.6)
 
 a = axs[1, 1]
 a.plot(gamma, dx, color=qk.OI["blue"], ls="-", marker="o", markevery=20, ms=4.2, lw=1.75, label=r"$D_x$: $|+\rangle, |-\rangle$")
 a.plot(gamma, dz, color=qk.OI["orange"], ls="--", marker="s", markevery=20, ms=4.2, lw=1.75, label=r"$D_z$: $|0\rangle, |1\rangle$")
 a.set(xlabel=r"Decay probability $\gamma$", ylabel="Trace distance",
-      xlim=(0, 1), ylim=(-0.04, 1.08))
-a.set_title("(d) Input-pair discrimination", pad=30)
+      xlim=(-0.04, 1.04), ylim=(-0.05, 1.08), xticks=[0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
+a.set_title("(d) Input-pair discrimination")
 qk.style_axes(a)
-a.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=8.6, columnspacing=0.6, frameon=True)
+qk.place_panel_top_legend(a, ncol=2, fontsize=8.5, pad=5.0, columnspacing=0.6)
 
 qk.export_figure(
     fig, HERE, "fig4",

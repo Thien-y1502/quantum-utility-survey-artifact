@@ -19,7 +19,7 @@
 
 \begin{document}
 \begin{tikzpicture}[
-  font=\rmfamily\fontsize{9.5}{11.0}\selectfont,
+  font=\rmfamily\fontsize{9.4}{11.0}\selectfont,
   >=Stealth,
   line cap=round,
   line join=round,
@@ -37,68 +37,81 @@
   }
 ]
 
-% Main vertical flow (left column)
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm] (m1) at (0,0) {
-  \btitle{Identification rows ($n = 3{,}041$)}\\[1.5pt]
-  OpenAlex, Crossref, targeted search, and local library
+% Main vertical flow (left column) — generous 0.50cm row gap + hyphenpenalty=10000
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm] (m1) at (0,0) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Identification rows (\mbox{$n = 3{,}041$})}\\[1.5pt]
+  OpenAlex, Crossref, \mbox{targeted} search, and local library
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm, below=0.38cm of m1] (m2) {
-  \btitle{Global merge pool ($n = 2{,}800$)}\\[1.5pt]
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm, below=0.50cm of m1] (m2) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Global merge pool (\mbox{$n = 2{,}800$})}\\[1.5pt]
   Within-source consolidation ($241$ repeated hits merged)
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm, below=0.38cm of m2] (m3) {
-  \btitle{Unique work families ($n = 2{,}558$)}\\[1.5pt]
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm, below=0.50cm of m2] (m3) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Unique work families (\mbox{$n = 2{,}558$})}\\[1.5pt]
   Exact DOI, repository ID, and title deduplication
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.06cm, below=0.38cm of m3] (m4) {
-  \btitle{Map-level screening ($n = 2{,}558$)}\\[1.5pt]
-  $600$ dual AI passes ($\kappa=0.448$) + $1{,}958$ rule map
+\node[box=oiBlue, text width=6.60cm, minimum height=1.06cm, below=0.50cm of m3] (m4) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Map-level screening (\mbox{$n = 2{,}558$})}\\[1.5pt]
+  $600$ dual AI passes (\mbox{$\kappa = 0.448$}) + $1{,}958$ rule map
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm, below=0.38cm of m4] (m5) {
-  \btitle{Map-retained families ($n = 2{,}231$)}\\[1.5pt]
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm, below=0.50cm of m4] (m5) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Map-retained families (\mbox{$n = 2{,}231$})}\\[1.5pt]
   $2{,}193$ direct retained + $38$ cross-domain bridges
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm, below=0.38cm of m5] (m6) {
-  \btitle{Prioritized full-text queue ($n = 300$)}\\[1.5pt]
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm, below=0.50cm of m5] (m6) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Prioritized full-text queue (\mbox{$n = 300$})}\\[1.5pt]
   Selected by role, readability, and SJR triage
 };
-\node[box=oiBlue, text width=6.80cm, minimum height=1.02cm, below=0.38cm of m6] (m7) {
-  \btitle{Full-text assessed ($n = 133$)}\\[1.5pt]
+\node[box=oiBlue, text width=6.60cm, minimum height=1.04cm, below=0.50cm of m6] (m7) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Full-text assessed (\mbox{$n = 133$})}\\[1.5pt]
   Source-level verification and bridge extraction
 };
-\node[box=oiGreen, line width=1.40pt, text width=6.80cm, minimum height=1.08cm, below=0.38cm of m7] (m8) {
-  \btitle{Central synthesis corpus ($n = 132$)}\\[1.5pt]
+\node[box=oiGreen, line width=1.40pt, text width=6.60cm, minimum height=1.08cm, below=0.50cm of m7] (m8) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Central synthesis corpus (\mbox{$n = 132$})}\\[1.5pt]
   $6$ anchors, $59$ core candidates, $67$ context ($122$ Q1 / $10$ Q2)
 };
 
-% Straight downward arrows
 \foreach \a/\b in {m1/m2, m2/m3, m3/m4, m4/m5, m5/m6, m6/m7, m7/m8} {
   \draw[oarr, oiBlue] (\a.south) -- (\b.north);
 }
 
-% Right-side orthogonal exclusion / deferral boxes aligned identically with m2, m3, m4, m5, m6, m7!
-\node[box=oiOrange, text width=5.25cm, minimum height=1.02cm, right=0.85cm of m2] (e2) {
-  \btitle{Within-source repeats ($n = 241$)}\\[1.5pt]
+% Right-side boxes widened to 5.80cm with >= 5mm vertical clearance and no mid-word hyphens!
+\node[box=oiOrange, text width=5.80cm, minimum height=1.04cm, right=0.80cm of m2] (e2) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Within-source \mbox{repeats} (\mbox{$n = 241$})}\\[1.5pt]
   Removed prior to global merge
 };
-\node[box=oiOrange, text width=5.25cm, minimum height=1.02cm, right=0.85cm of m3] (e3) {
-  \btitle{Exact duplicates ($n = 242$)}\\[1.5pt]
+\node[box=oiOrange, text width=5.80cm, minimum height=1.04cm, right=0.80cm of m3] (e3) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Exact duplicates (\mbox{$n = 242$})}\\[1.5pt]
   Collapsed into unique work families
 };
-\node[box=oiOrange, text width=5.25cm, minimum height=1.06cm, right=0.85cm of m4] (e4) {
-  \btitle{Map-level exclusions ($n = 327$)}\\[1.5pt]
+\node[box=oiOrange, text width=5.80cm, minimum height=1.06cm, right=0.80cm of m4] (e4) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Map-level exclusions (\mbox{$n = 327$})}\\[1.5pt]
   Out-of-scope records excluded at map tier
 };
-\node[box=oiOrange, text width=5.25cm, minimum height=1.02cm, right=0.85cm of m5] (e5) {
-  \btitle{Not prioritized ($n = 1{,}931$)}\\[1.5pt]
+\node[box=oiOrange, text width=5.80cm, minimum height=1.04cm, right=0.80cm of m5] (e5) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Not prioritized (\mbox{$n = 1{,}931$})}\\[1.5pt]
   Retained in landscape map outside queue
 };
-\node[box=oiOrange, text width=5.25cm, minimum height=1.02cm, right=0.85cm of m6] (e6) {
-  \btitle{Unavailable / deferred ($n = 167$)}\\[1.5pt]
+\node[box=oiOrange, text width=5.80cm, minimum height=1.04cm, right=0.80cm of m6] (e6) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Unavailable / \mbox{deferred} (\mbox{$n = 167$})}\\[1.5pt]
   Combined unresolved access/deferral bin
 };
-\node[box=oiOrange, text width=5.25cm, minimum height=1.02cm, right=0.85cm of m7] (e7) {
-  \btitle{Excluded after check ($n = 1$)}\\[1.5pt]
+\node[box=oiOrange, text width=5.80cm, minimum height=1.04cm, right=0.80cm of m7] (e7) {
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Excluded after check (\mbox{$n = 1$})}\\[1.5pt]
   Removed during full-text appraisal
 };
 
@@ -108,14 +121,15 @@
 
 % Footer note spanning flush width from m8.west to e7.east
 \path let \p1=(m8.west), \p2=(e7.east), \n1={\x2-\x1-13pt} in
-  node[box=oiSlate, text width=\n1, minimum height=0.85cm, anchor=north west] (fn)
+  node[box=oiSlate, text width=\n1, minimum height=0.88cm, anchor=north west] (fn)
   at ($(m8.south west) + (0, -0.45cm)$) {
-  \btitle{Methodological Disclosure:}\; Two AI-assisted passes coded $600$ titles/abstracts ($\kappa=0.448$) and $1{,}958$ families via conservative map rules;\\
+  \hyphenpenalty=10000\exhyphenpenalty=10000
+  \btitle{Methodological Disclosure:}\; Two AI-assisted passes coded $600$ \mbox{titles}/abstracts (\mbox{$\kappa = 0.448$}) and $1{,}958$ families via conservative map rules;\\
   independent record-by-record dual-human adjudication was not performed, and supplementary textbook/guideline refs are excluded from counts.
 };
 
 \coordinate (e2top) at (e2.east |- m1.north);
-\node[hdr, text=oiSlate] (T3) at ($(m1.north west)!0.50!(e2top) + (0, 0.52cm)$)
+\node[hdr, text=oiSlate] (T3) at ($(m1.north west)!0.50!(e2top) + (0, 0.50cm)$)
   {Automation-Assisted Scoping Selection Flow (3,041 Identification Rows to 132 Central Sources)};
 
 \begin{scope}[on background layer]

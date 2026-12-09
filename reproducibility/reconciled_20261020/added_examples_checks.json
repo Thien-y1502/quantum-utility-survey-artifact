@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "scope": "Finite numerical checks of explicitly stated analytic examples only",
-  "python": "3.14.3",
-  "numpy": "2.5.1",
+  "python": "3.15.2",
+  "numpy": "2.5.4",
   "checks": 28384,
   "tolerance": 1e-11,
   "max_absolute_residual": 1.3766765505351941e-14,

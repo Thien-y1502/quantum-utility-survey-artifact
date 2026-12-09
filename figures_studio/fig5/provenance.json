@@ -2,20 +2,20 @@
   "stem": "fig5",
   "preset": "springer_snjnl",
   "style_version": "V2_LaTeX_Serif_Ortho",
-  "generated_utc": "2026-12-08T17:48:22.432795+00:00",
+  "generated_utc": "2026-12-09T03:10:19.753586+00:00",
   "dpi_png": 600,
   "outputs": {
     "pdf": {
       "file": "fig5.pdf",
-      "sha256": "c89d284da56c60fcb60fe61359a57df3371b202a1cb543cd5ed16e5221b51c35"
+      "sha256": "6d322fabffc57033f86f4e7ade3183518da63f28c6e732e394427d0add091d43"
     },
     "svg": {
       "file": "fig5.svg",
-      "sha256": "9a5c0d4ede99711ec13463accd91a45bd329a4db7d67c8b5a6a43661ddbce281"
+      "sha256": "01659517c53648edd8fa529c3fe9abb8893f69b0fa664936ba6e09b29ba60295"
     },
     "png": {
       "file": "fig5.png",
-      "sha256": "f5cb706f124ba7505e554f31315609ccdb92eb30ff6eee20e6ac81a89d133156"
+      "sha256": "24fd5233596fbe413076602cf4198045c61f3153a46a44e9f1c2adf66547a910"
     }
   },
   "source_csvs": [
@@ -24,5 +24,5 @@
       "sha256": "0b77c4a61d2f81ae8c21746bc87ab55b33cbe6d9aa1dc294885fdca2042daaae"
     }
   ],
-  "notes": "V2 cmr10 Springer dephased Bell-state witness with ortho_callout."
+  "notes": "V2 cmr10 Springer dephased Bell-state witness with external top legends."
 }

@@ -1,4 +1,4 @@
-# Quantum Utility Full-Stack Evidence Map and Bottleneck Atlas
+# Quantum Utility Full-Stack Evidence Map and Bottleneck Atlas: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 

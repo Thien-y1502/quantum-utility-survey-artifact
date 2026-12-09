@@ -2,20 +2,20 @@
   "stem": "fig4",
   "preset": "springer_snjnl",
   "style_version": "V2_LaTeX_Serif_Ortho",
-  "generated_utc": "2026-12-08T17:48:19.738327+00:00",
+  "generated_utc": "2026-12-09T03:10:17.443772+00:00",
   "dpi_png": 600,
   "outputs": {
     "pdf": {
       "file": "fig4.pdf",
-      "sha256": "b99018663a93bcad4c24a9de0f4d32076abdc98aa00b7d1072d7ba7c909d0a04"
+      "sha256": "8d7f5f87d52d0065f1abfc9ba4078361156ea1cb0bb545ccee5408d1b52fcace"
     },
     "svg": {
       "file": "fig4.svg",
-      "sha256": "2909401aab9bb3a01cf08e459cc618a87dcdb56a97320dae0afff822aafca2e5"
+      "sha256": "baf086f69d2ed4c08fb0185e2d4638ac7a7815acb39baf9795ace9bd2276e61b"
     },
     "png": {
       "file": "fig4.png",
-      "sha256": "e4f8d32aab5452ab25f2ede32261095b8d65891665a58192e7d7ad3cfe141508"
+      "sha256": "105d58356352b5cf22d256206577170be911bc4a4a3a682e1c2cef8e2344858b"
     }
   },
   "source_csvs": [
@@ -24,5 +24,5 @@
       "sha256": "cae0d3c0aa45c34558ba7537c1f16c8a388e1bf6058c7048784e5fba1c15a5c3"
     }
   ],
-  "notes": "V2 cmr10 Springer single-qubit worked example."
+  "notes": "V2 cmr10 Springer single-qubit worked example with external top legends."
 }

@@ -2,7 +2,7 @@
 
 **Research Question:** RQ1 (PRISMA-ScR Corpus Consolidation & Screening Transparency)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `e0825b610fd4ad15a005dc179282a93e823c12ef65341508c7e95a69365b94d6`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `e0825b610fd4ad15a005dc179282a93e823c12ef65341508c7e95a69365b94d6`)
 
 **Rows:** 12
 

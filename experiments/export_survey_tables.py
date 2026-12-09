@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 from typing import Dict, List
 
-BASE = Path(r"<LOCAL_WORKSPACE_REDACTED>")
+BASE = Path(r"<LOCAL_PATH_SCRUBBED>")
 SRC_TEX = BASE / "overleaf_package" / "main.tex"
 OUT_DIR = BASE / "experiments" / "results"
 

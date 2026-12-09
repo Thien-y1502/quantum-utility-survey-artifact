@@ -2,7 +2,7 @@
   "figure_id": "fig4",
   "title": "Worked single-qubit state-channel-observation chain",
   "research_question": "RQ2 (Admissibility, Complete Positivity, and Measurement Choice)",
-  "source_csv": "D:\\AI_WORK\\Fix_paper\\Q1_UPGRADE_202612\\14_J40_Quantum_Survey\\reproducibility\\fig4_state_channel_worked.csv",
+  "source_csv": "<LOCAL_PATH_SCRUBBED>",
   "source_sha256": "cae0d3c0aa45c34558ba7537c1f16c8a388e1bf6058c7048784e5fba1c15a5c3",
   "palette": "Okabe-Ito",
   "formats": [

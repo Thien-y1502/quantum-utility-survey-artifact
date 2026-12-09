@@ -6,12 +6,8 @@
   "license": "MIT",
   "version": "1.0.0",
   "keywords": [
-    "quantum-computing",
-    "systematic-scoping-review",
-    "qec",
-    "qml",
-    "utility-atlas",
-    "reproducibility"
+    "reproducibility",
+    "scientific-computing"
   ],
   "creators": [
     {

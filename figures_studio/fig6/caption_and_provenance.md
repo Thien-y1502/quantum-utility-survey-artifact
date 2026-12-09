@@ -2,7 +2,7 @@
 
 **Research Question:** RQ2 (One-Use Equivalence vs Multi-Use Composition Divergence)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `d136cea43f05ab24cf4b1e9467f22d9c4e6177bfffb647d34aec23cb7f727b4e`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `d136cea43f05ab24cf4b1e9467f22d9c4e6177bfffb647d34aec23cb7f727b4e`)
 
 **Rows:** 41
 

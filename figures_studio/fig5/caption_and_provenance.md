@@ -2,7 +2,7 @@
 
 **Research Question:** RQ2 (Local Marginals vs Joint Correlations and Entanglement Witness)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `0b77c4a61d2f81ae8c21746bc87ab55b33cbe6d9aa1dc294885fdca2042daaae`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `0b77c4a61d2f81ae8c21746bc87ab55b33cbe6d9aa1dc294885fdca2042daaae`)
 
 **Rows:** 101
 

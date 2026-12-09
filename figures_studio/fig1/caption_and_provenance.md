@@ -2,7 +2,7 @@
 
 **Research Question:** RQ0 (Synthesis Grammar & Evidence Chain)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `a06ee1e6e18cdfaab7dbce8d4de8228aadd3558684d9c5b3a225ad9159a7871b`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `a06ee1e6e18cdfaab7dbce8d4de8228aadd3558684d9c5b3a225ad9159a7871b`)
 
 **Rows:** 9
 

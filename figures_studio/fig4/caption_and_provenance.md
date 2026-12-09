@@ -2,7 +2,7 @@
 
 **Research Question:** RQ2 (Admissibility, Complete Positivity, and Measurement Choice)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `cae0d3c0aa45c34558ba7537c1f16c8a388e1bf6058c7048784e5fba1c15a5c3`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `cae0d3c0aa45c34558ba7537c1f16c8a388e1bf6058c7048784e5fba1c15a5c3`)
 
 **Rows:** 466
 

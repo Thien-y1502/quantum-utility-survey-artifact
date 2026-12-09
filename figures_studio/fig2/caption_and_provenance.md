@@ -2,7 +2,7 @@
 
 **Research Question:** RQ0 (Eight-Domain Cross-Layer Topology)
 
-**Source Data:** `<LOCAL_WORKSPACE_REDACTED>` (SHA-256: `f23f45c1134037bfebe0876d82d8952b20d63ad93d79c437937933b39503a78a`)
+**Source Data:** `<LOCAL_PATH_SCRUBBED>` (SHA-256: `f23f45c1134037bfebe0876d82d8952b20d63ad93d79c437937933b39503a78a`)
 
 **Rows:** 9
 
